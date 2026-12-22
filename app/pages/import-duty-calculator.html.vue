@@ -15,17 +15,17 @@ useHead(getPageHead(page.value));
 </script>
 
 <template>
-  <div v-if="page" :data-content-id="page.id">
+  <div v-if="page" class="customs" :data-content-id="page.id">
     <WhatsAppButton v-bind="page.whatsapp" />
     <PageHero :hero="page.hero" :title="page.title" />
-    <div class="site-container grid gap-10 py-12 lg:grid-cols-[minmax(0,1fr)_330px] lg:py-20">
+    <div class="site-container grid gap-14 py-14 lg:grid-cols-[minmax(0,1fr)_23rem] lg:py-24">
       <div class="min-w-0">
         <ContentBlocks :blocks="blocks.slice(0, 2)" />
         <ImportDutyCalculator class="my-8" />
         <p v-if="disclaimer" class="content-text"><InlineText :text="disclaimer" /></p>
         <ContentBlocks :blocks="blocks.slice(2)" class="mt-10" />
       </div>
-      <aside id="quote-form" class="scroll-mt-24 lg:self-start"><QuoteForm v-if="page.form" v-bind="page.form" /></aside>
+      <aside id="quote-form" class="scroll-mt-28 lg:sticky lg:bottom-8 lg:self-end"><QuoteForm v-if="page.form" v-bind="page.form" class="sheet" /></aside>
     </div>
   </div>
 </template>

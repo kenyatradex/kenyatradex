@@ -1,6 +1,6 @@
 <template>
   <div
-    class="min-h-screen bg-[linear-gradient(180deg,var(--color-background)_0%,var(--color-surface-raised)_100%)] text-[var(--color-text-primary)]"
+    class="min-h-screen bg-[var(--color-background)] text-[var(--color-ink)]"
   >
     <a
       href="#main-content"
