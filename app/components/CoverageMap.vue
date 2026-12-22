@@ -1,13 +1,13 @@
 <script setup lang="ts">
 /**
- * Where he delivers, with the way there. The routes run through the towns his overland page names (Malaba, Gatuna, Nimule);
- * outlines are Natural Earth's, public domain, drawn once into eastAfrica.json.
+ * Where he delivers, with the way there from Mombasa, as his overland page describes it. Tanzania has no line: he says the
+ * Central Corridor starts at Dar es Salaam, not Mombasa. Outlines are Natural Earth's, public domain, drawn once into eastAfrica.json.
  */
 import map from "~/data/eastAfrica.json";
 
 const props = defineProps<{ id?: string; eyebrow?: string; title?: string; countries: string[] }>();
 
-type Code = keyof typeof map.routes;
+type Code = keyof typeof map.countries;
 const CODES: Array<[RegExp, Code]> = [
   [/Kenya/, "KE"],
   [/Uganda/, "UG"],
@@ -34,6 +34,7 @@ const signs = computed(() =>
 );
 
 const picked = ref<Code>("UG");
+const way = computed(() => (map.routes as Partial<Record<Code, string>>)[picked.value]);
 const box = useTemplateRef("box");
 const seen = ref(false);
 onMounted(() => {
@@ -89,10 +90,10 @@ onMounted(() => {
         <rect class="fade" x="-270" y="-70" width="430" :height="(map.size[1] ?? 0) + 140" fill="url(#map-fade)" />
         <path class="lake" :d="map.lake" />
         <path v-for="(route, code) in map.routes" :key="code" class="road" :d="route" />
-        <g :key="`${picked}${seen}`" class="trip">
-          <path class="way" :d="map.routes[picked]" pathLength="1" />
-          <path class="dashes" :d="map.routes[picked]" />
-          <g class="truck" :style="{ offsetPath: `path('${map.routes[picked]}')` }">
+        <g v-if="way" :key="`${picked}${seen}`" class="trip">
+          <path class="way" :d="way" pathLength="1" />
+          <path class="dashes" :d="way" />
+          <g class="truck" :style="{ offsetPath: `path('${way}')` }">
             <rect x="-15" y="-7" width="22" height="14" rx="1.5" fill="#d3131d" stroke="#fff" stroke-width="2" />
             <rect x="9" y="-6" width="8" height="12" rx="2" fill="#fff" stroke="#0a1030" stroke-width="2" />
           </g>
