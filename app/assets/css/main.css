@@ -20,6 +20,7 @@
   --ui-error: oklch(57% 0.22 27);
   --ui-success: oklch(51% 0.15 148);
   --site-width: 1180px;
+  --header-height: 4.5rem;
   --reading-width: 780px;
   --site-gutter: clamp(1rem, 4vw, 2rem);
 }
