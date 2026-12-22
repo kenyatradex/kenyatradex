@@ -2,117 +2,174 @@
   "path": "/overland-transport.html",
   "slug": "overland-transport",
   "title": "Overland Transport from Mombasa | East Africa Road Freight",
-  "description": "Overland transport from Mombasa and Nairobi to Uganda, Rwanda, Burundi, DRC, South Sudan and Tanzania via regional corridors.",
+  "description": "Road freight from Mombasa and Nairobi: truck selection, loading, route planning and delivery coordination, with tracking and liability terms checked before booking.",
   "canonical": "https://kenyatradex.africa/overland-transport.html",
-  "image": "/images/overland-transport-hero-1200.jpg",
+  "image": "/images/overland-transport-hero-1200.webp",
   "hero": {
-    "eyebrow": "",
+    "eyebrow": "Road Freight Coordination | Route-specific Planning",
     "heading": "Overland transport from Mombasa and Nairobi for regional cargo delivery across East Africa.",
-    "lead": "Kenya Tradex coordinates overland transport from Mombasa and Nairobi with 10+ partner transporters, 24/7 GPS tracking, and regional cargo delivery to Uganda (3-4 days), Rwanda (5-6 days), Burundi (7 days), DRC (6-7 days), and South Sudan (7-8 days) via the Northern and Central Corridors.",
-    "image": "/images/overland-transport-hero-1200.jpg",
-    "imageAlt": "Overland transport from Mombasa and Nairobi for regional cargo delivery across East Africa."
+    "lead": "Kenya Tradex coordinates physical truck movement from Mombasa and Nairobi, matching cargo weight, dimensions and handling needs to the vehicle, loading plan and delivery route. Equipment availability, tracking access, carrier terms and timing are confirmed for the booking.",
+    "paragraphs": [
+      "**Updated November 8, 2026** | Published by [Kenya Tradex Logistics Team](/about.html#editorial-team)"
+    ],
+    "actions": [
+      {
+        "label": "Request a transport quote",
+        "href": "#quote-form"
+      },
+      {
+        "label": "Learn more",
+        "href": "#details"
+      }
+    ],
+    "image": "/images/overland-transport-hero-1200.webp",
+    "imageAlt": "Overland transport truck on East African road corridor for regional cargo delivery"
   },
   "blocks": [
     {
-      "type": "text",
-      "title": "Overland transport from Mombasa and Nairobi for regional cargo delivery across East Africa.",
-      "body": "Kenya Tradex coordinates overland transport from Mombasa and Nairobi with 10+ partner transporters, 24/7 GPS tracking, and regional cargo delivery to Uganda (3-4 days), Rwanda (5-6 days), Burundi (7 days), DRC (6-7 days), and South Sudan (7-8 days) via the Northern and Central Corridors.",
+      "type": "continued",
       "paragraphs": [
-        "Updated April 20, 2026 | Reviewed by Kenya Tradex regional transport team"
+        "Truck selection",
+        "Tracking options",
+        "Licensed clearing",
+        "East Africa coverage",
+        "Related services: [Clearing & Forwarding](/clearing-forwarding.html) | [Ocean Freight](/ocean-freight.html) | [Warehousing](/warehousing.html) | [Transit Cargo](/transit-cargo-uganda-rwanda-drc-south-sudan.html) | [Air Freight](/air-freight.html)"
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Overland transport support for inland and cross-border cargo",
-      "body": "Kenya Tradex coordinates overland transport from Mombasa and Nairobi with 10+ partner transporters across East Africa. Our partners operate modern fleets with 24/7 GPS tracking , experienced drivers, and full carrier liability coverage. We specialize in transit cargo along the Northern Corridor (to Uganda, South Sudan) and Central Corridor (to Rwanda, Burundi, DRC).",
-      "items": [
-        "Full Truckload (FTL) – Dedicated trucks for large shipments",
-        "Less-than-Truckload (LTL) – Cost-effective consolidation for smaller cargo",
-        "24/7 GPS Real-Time Tracking – Full visibility of your shipment from pickup to delivery",
-        "Experienced Drivers – Familiar with EAC routes and border procedures",
-        "Carrier Liability Available – Comprehensive coverage through partner carriers",
-        "Transit Bond Coordination – Seamless customs clearance at borders",
-        "Refrigerated Trucks (Reefers) – For perishable goods (on request)"
+      "id": "details",
+      "paragraphs": [
+        "Road freight planning covers the truck, equipment, loading, route and delivery handover. Mombasa is the gateway to the [Northern Corridor](https://www.ttcanc.org/corridor-infrastructure/road-network/); the [Central Corridor starts at Dar es Salaam](https://centralcorridor-ttfa.org/overview/). For customs-controlled routing, destination-agent documents and bond closure, see [transit cargo from Mombasa](/transit-cargo-uganda-rwanda-drc-south-sudan.html). A truck booking alone does not complete the customs transit file."
+      ],
+      "cards": [
+        {
+          "title": "Truck",
+          "body": "Cargo Suitability"
+        },
+        {
+          "title": "GPS",
+          "body": "Confirm Access"
+        },
+        {
+          "title": "Route",
+          "body": "Specific Timing"
+        },
+        {
+          "title": "Terms",
+          "body": "Carrier Liability"
+        }
       ]
     },
     {
-      "type": "list",
-      "title": "Routes & Transit Times",
+      "type": "continued",
       "items": [
-        "Mombasa → Kampala (Uganda): 3-4 days via Northern Corridor through Malaba / Busia border",
-        "Mombasa → Kigali (Rwanda): 5-6 days via Central Corridor through Rusumo / Gatuna border",
-        "Mombasa → Bujumbura (Burundi): 7 days via Central Corridor through Rusumo border",
-        "Mombasa → Goma/Lubumbashi (DRC): 6-7 days via Central Corridor through Rusumo / Kasumbalesa border",
-        "Mombasa → Juba (South Sudan): 7-8 days via Northern Corridor through Nimule border"
+        "**Full Truckload (FTL)** – Select a dedicated truck against payload, dimensions, axle limits and loading access, subject to availability.",
+        "**Less-than-Truckload (LTL)** – Assess compatible cargo, consolidation availability and handling requirements before confirming a movement.",
+        "**Tracking and Updates** – Confirm the selected vehicle's GPS capability, reporting frequency and customer access before booking.",
+        "**Driver and Route Briefing** – Align border instructions, cargo restraints, access restrictions and delivery contacts before dispatch.",
+        "**Carrier Liability Review** – Confirm limits, exclusions and claims terms; carrier liability is not the same as all-risks cargo insurance.",
+        "**Dispatch Readiness** – Coordinate loading only when release documents and any required customs transit instructions are in place.",
+        "**Refrigerated Trucks (Reefers)** – Check equipment availability, temperature range, loading and monitoring requirements for the proposed route."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
+      "title": "Route alternatives and timing checks",
+      "paragraphs": [
+        "UG",
+        "Uganda Planning",
+        "RW",
+        "Rwanda Planning",
+        "BI",
+        "Burundi Planning",
+        "DRC",
+        "Destination-specific",
+        "SS",
+        "South Sudan Planning",
+        "Tanzania"
+      ],
+      "items": [
+        "**Mombasa → Kampala (Uganda):** Northern Corridor planning via Malaba or Busia; check release readiness, border conditions and the final delivery address before estimating time.",
+        "**Mombasa → Kigali (Rwanda):** A Northern Corridor option runs through Uganda and Gatuna or Kagitumba. Rusumo is the Tanzania–Rwanda crossing, not an alternative name for Gatuna.",
+        "**Mombasa → Bujumbura (Burundi):** Assess the Northern Corridor option through Uganda and Rwanda. A Dar es Salaam-origin alternative belongs to the Central Corridor and needs a separate plan.",
+        "**DRC destination planning:** Goma or Bukavu requires an eastern-DRC route review; Lubumbashi requires a separate southern-DRC assessment. Kasumbalesa is not a universal DRC border, and one transit time cannot cover all three cities.",
+        "**Mombasa → Juba (South Sudan):** Assess the Northern Corridor route through Uganda and Nimule, including security and receiving-site readiness. All route examples are planning alternatives, not guaranteed services or schedules."
+      ]
+    },
+    {
+      "type": "section",
       "title": "Road freight cargo types commonly supported",
       "items": [
-        "General cargo: Cartons, pallets, retail stock, packaged commercial goods and mixed cargo loads",
-        "Machinery and equipment: Cargo requiring structured inland handling and route-aware delivery planning",
-        "Refrigerated (Reefer) cargo: Temperature-sensitive goods, fresh produce, and perishables",
-        "Industrial and project cargo: Inland transport planning for heavier or more complex cargo moving beyond the port or warehouse stage"
+        "**General cargo:** Cartons, pallets, retail stock, packaged commercial goods and mixed cargo loads",
+        "**Machinery and equipment:** Cargo requiring structured inland handling and route-aware delivery planning",
+        "**Refrigerated (Reefer) cargo:** Temperature-sensitive goods subject to suitable equipment, temperature requirements and route confirmation",
+        "**Industrial and project cargo:** Inland transport planning for heavier or more complex cargo moving beyond the port or warehouse stage"
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "How the overland transport process works",
       "items": [
-        "Step 1: Request a quote with cargo details and destination",
-        "Step 2: We connect you with the best partner transporter for your route",
-        "Step 3: Cargo pickup and transit bond processing",
-        "Step 4: Real-time GPS tracking through our partner's system",
-        "Step 5: Border clearance and final delivery confirmation"
+        "**Step 1:** Share cargo weight, dimensions, packaging, pickup and delivery addresses, loading access and required timing.",
+        "**Step 2:** Confirm the transporter, truck type, equipment, route, quote inclusions and carrier liability terms.",
+        "**Step 3:** Check release readiness, loading arrangements and any required customs instructions before dispatch.",
+        "**Step 4:** Use the agreed tracking or reporting arrangement and escalate border, road or delivery changes.",
+        "**Step 5:** Record proof of delivery, unloading and, for carrier containers, the agreed empty-return handover."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Overland transport questions",
-      "items": [
-        "How long does overland transport take from Mombasa to Uganda? \nOverland transport from Mombasa to Kampala (Uganda) typically takes 3-4 days via the Northern Corridor through the Malaba or Busia border crossings.",
-        "What routes do you use for regional delivery? \nKenya Tradex uses the Northern Corridor (Mombasa to Uganda, South Sudan) and the Central Corridor (Mombasa to Rwanda, Burundi, DRC) with key border crossings including Malaba, Busia, Rusumo, Gatuna, Kasumbalesa, and Nimule.",
-        "Do you offer GPS tracking for overland shipments? \nYes. Kenya Tradex provides 24/7 GPS tracking for all overland shipments, giving you full visibility from pickup to final delivery.",
-        "Do you have refrigerated trucks for perishable cargo? \nYes. Refrigerated trucks (Reefers) are available on request for temperature-sensitive goods, fresh produce, and perishables."
-      ]
-    },
-    {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "Related services: Clearing & Forwarding | Ocean Freight | Warehousing | Transit Cargo | Air Freight",
-        "How long does overland transport take from Mombasa to Uganda? Overland transport from Mombasa to Kampala (Uganda) typically takes 3-4 days via the Northern Corridor through the Malaba or Busia border crossings.",
-        "What routes do you use for regional delivery? Kenya Tradex uses the Northern Corridor (Mombasa to Uganda, South Sudan) and the Central Corridor (Mombasa to Rwanda, Burundi, DRC) with key border crossings including Malaba, Busia, Rusumo, Gatuna, Kasumbalesa, and Nimule.",
-        "Do you offer GPS tracking for overland shipments? Yes. Kenya Tradex provides 24/7 GPS tracking for all overland shipments, giving you full visibility from pickup to final delivery.",
-        "Do you have refrigerated trucks for perishable cargo? Yes. Refrigerated trucks (Reefers) are available on request for temperature-sensitive goods, fresh produce, and perishables.",
-        "Share the cargo and route details and our team will review the most suitable overland transport arrangement for the shipment."
+      "id": "faq",
+      "faq": [
+        {
+          "question": "How long does overland transport take from Mombasa to Uganda?",
+          "answer": "A shipment-specific estimate is needed after checking release readiness, truck availability, border conditions and the delivery address. Malaba and Busia are Northern Corridor planning alternatives for Kampala; the road journey is not the same as total time from vessel discharge to delivery."
+        },
+        {
+          "question": "What routes do you use for regional delivery?",
+          "answer": "Mombasa is the Northern Corridor gateway, including routes through Uganda towards Rwanda, Burundi, eastern DRC and South Sudan. The Central Corridor starts at Dar es Salaam, not Mombasa. Route examples are planning alternatives subject to border, security and booking checks, not guaranteed services."
+        },
+        {
+          "question": "Do you offer GPS tracking for overland shipments?",
+          "answer": "Tracking availability, reporting frequency and customer access depend on the selected transporter and vehicle. Confirm these before booking; continuous live access is not assumed for every shipment."
+        },
+        {
+          "question": "Do you have refrigerated trucks for perishable cargo?",
+          "answer": "Refrigerated transport may be arranged subject to equipment and route availability. Provide the temperature range, packaging, loading requirements and monitoring needs so suitability can be confirmed before booking."
+        }
       ]
     }
   ],
-  "faq": [
+  "sidebar": [
     {
-      "question": "How long does overland transport take from Mombasa to Uganda?",
-      "answer": "Overland transport from Mombasa to Kampala (Uganda) typically takes 3-4 days via the Northern Corridor through the Malaba or Busia border crossings."
+      "type": "section",
+      "title": "Request a transport quote",
+      "level": 3,
+      "id": "quote-form",
+      "paragraphs": [
+        "Share weight, dimensions, packaging, loading access, pickup and delivery addresses, and timing so our team can review truck suitability and quote inclusions."
+      ]
     },
     {
-      "question": "What routes do you use for regional delivery?",
-      "answer": "Kenya Tradex uses the Northern Corridor (Mombasa to Uganda, South Sudan) and the Central Corridor (Mombasa to Rwanda, Burundi, DRC) with key border crossings including Malaba, Busia, Rusumo, Gatuna, Kasumbalesa, and Nimule."
-    },
-    {
-      "question": "Do you offer GPS tracking for overland shipments?",
-      "answer": "Yes. Kenya Tradex provides 24/7 GPS tracking for all overland shipments, giving you full visibility from pickup to final delivery."
-    },
-    {
-      "question": "Do you have refrigerated trucks for perishable cargo?",
-      "answer": "Yes. Refrigerated trucks (Reefers) are available on request for temperature-sensitive goods, fresh produce, and perishables."
+      "type": "section",
+      "title": "Contact Kenya Tradex",
+      "level": 3,
+      "paragraphs": [
+        "[+254 721 596 259](tel:+254721596259)",
+        "[+254 786 850 801 (WhatsApp)](https://wa.me/254786850801)",
+        "[info@kenyatradex.africa](mailto:info@kenyatradex.africa)",
+        "Mombasa and Nairobi, Kenya"
+      ]
     }
   ],
   "form": {
-    "id": "overland-transport-form",
-    "pageName": "Overland Transport from Mombasa Inquiry",
-    "title": "Request Kenya Tradex support",
-    "intro": "Share the cargo file basics and Kenya Tradex will respond with the next practical step.",
+    "id": "overland-form",
+    "pageName": "Overland Transport Inquiry",
+    "title": "Request a transport quote",
+    "intro": "Share weight, dimensions, packaging, loading access, pickup and delivery addresses, and timing so our team can review truck suitability and quote inclusions.",
     "submitLabel": "Send quote request",
     "successMessage": "Request received. Kenya Tradex will respond shortly.",
     "fields": [
@@ -137,12 +194,247 @@
         "placeholder": "(254) ___ ___ ___"
       },
       {
+        "name": "origin",
+        "label": "Origin point",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Origin point *",
+          "Mombasa",
+          "Nairobi",
+          "Other location in Kenya"
+        ]
+      },
+      {
+        "name": "destination",
+        "label": "Destination market",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Destination market *",
+          "Kenya",
+          "Uganda (Kampala)",
+          "Rwanda (Kigali)",
+          "Burundi (Bujumbura)",
+          "DRC (Goma/Lubumbashi)",
+          "South Sudan (Juba)",
+          "Other"
+        ]
+      },
+      {
+        "name": "cargo_type",
+        "label": "Cargo type",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Cargo type *",
+          "General cargo",
+          "Machinery or equipment",
+          "Refrigerated / Temperature-sensitive",
+          "Project cargo",
+          "Other"
+        ]
+      },
+      {
         "name": "message",
         "label": "Cargo details",
         "type": "textarea",
-        "placeholder": "Cargo details: type, volume, origin, destination, timing and any document or border requirements. *",
+        "placeholder": "Cargo details: type, volume, pickup point, destination, timing and any border or handling requirements. *",
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "Quote via WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20overland%20transport%20support"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Overland Transport from Mombasa | East Africa Road Freight",
+      "og:description": "Road freight from Mombasa and Nairobi: truck selection, loading, route planning and delivery coordination, with tracking and liability terms checked before booking.",
+      "og:url": "https://kenyatradex.africa/overland-transport.html",
+      "og:image": "https://kenyatradex.africa/images/overland-transport-hero-1200.webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Overland Transport from Mombasa | East Africa Road Freight",
+      "twitter:description": "Road freight from Mombasa and Nairobi: truck selection, loading, route planning and delivery coordination, with tracking and liability terms checked before booking.",
+      "twitter:image": "https://kenyatradex.africa/images/overland-transport-hero-1200.webp"
+    },
+    "article": {
+      "article:modified_time": "2026-11-08"
+    },
+    "meta": {
+      "author": "Kenya Tradex",
+      "geo.region": "KE",
+      "geo.placename": "Mombasa, Kenya",
+      "geo.position": "-4.0435;39.6682",
+      "ICBM": "-4.0435, 39.6682"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://kenyatradex.africa/#organization",
+        "name": "Kenya Tradex",
+        "alternateName": "Kenya Tradex Logistics",
+        "url": "https://kenyatradex.africa/",
+        "logo": "/images/kenya-tradex-logo.png",
+        "email": "info@kenyatradex.africa",
+        "telephone": "+254721596259",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Kenya"
+          },
+          {
+            "@type": "Country",
+            "name": "Uganda"
+          },
+          {
+            "@type": "Country",
+            "name": "Rwanda"
+          },
+          {
+            "@type": "Country",
+            "name": "Burundi"
+          },
+          {
+            "@type": "Country",
+            "name": "Democratic Republic of the Congo"
+          },
+          {
+            "@type": "Country",
+            "name": "South Sudan"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/overland-transport.html#service",
+        "name": "Overland Transport Services from Mombasa and Nairobi",
+        "provider": {
+          "@id": "https://kenyatradex.africa/#organization"
+        },
+        "serviceType": [
+          "Overland transport",
+          "Road freight",
+          "Full truckload (FTL)",
+          "Less-than-truckload (LTL)",
+          "Truck and equipment planning",
+          "Route and loading coordination",
+          "Regional cargo delivery",
+          "Refrigerated transport (Reefers)"
+        ],
+        "areaServed": [
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan",
+          "Tanzania"
+        ],
+        "description": "Kenya Tradex coordinates physical truck movement from Mombasa and Nairobi, matching cargo weight, dimensions and handling needs to the vehicle, loading plan and delivery route. Equipment availability, tracking access, carrier terms and timing are confirmed for the booking."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How long does overland transport take from Mombasa to Uganda?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A shipment-specific estimate is needed after checking release readiness, truck availability, border conditions and the delivery address. Malaba and Busia are Northern Corridor planning alternatives for Kampala; the road journey is not the same as total time from vessel discharge to delivery."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What routes do you use for regional delivery?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mombasa is the Northern Corridor gateway, including routes through Uganda towards Rwanda, Burundi, eastern DRC and South Sudan. The Central Corridor starts at Dar es Salaam, not Mombasa. Route examples are planning alternatives subject to border, security and booking checks, not guaranteed services."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer GPS tracking for overland shipments?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tracking availability, reporting frequency and customer access depend on the selected transporter and vehicle. Confirm these before booking; continuous live access is not assumed for every shipment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you have refrigerated trucks for perishable cargo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Refrigerated transport may be arranged subject to equipment and route availability. Provide the temperature range, packaging, loading requirements and monitoring needs so suitability can be confirmed before booking."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://kenyatradex.africa/overland-transport.html#webpage",
+        "url": "https://kenyatradex.africa/overland-transport.html",
+        "name": "Overland Transport from Mombasa | East Africa Road Freight",
+        "dateModified": "2026-11-08",
+        "mainEntity": {
+          "@id": "https://kenyatradex.africa/overland-transport.html#service"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Overland Transport",
+            "item": "https://kenyatradex.africa/overland-transport.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.8",
+    "order": 6
   }
 }

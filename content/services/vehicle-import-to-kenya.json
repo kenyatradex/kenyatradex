@@ -4,147 +4,274 @@
   "title": "Vehicle & Car Import to Kenya | Used Car Shipping | Kenya Tradex",
   "description": "Vehicle and car import to Kenya from Japan, UAE, UK and South Africa with shipping, customs clearance and registration support.",
   "canonical": "https://kenyatradex.africa/vehicle-import-to-kenya.html",
-  "image": "/images/vehicle-import-hero-1200.jpg",
+  "image": "/images/vehicle-import-hero-1200.webp",
   "hero": {
-    "eyebrow": "",
+    "eyebrow": "Vehicle Import to Kenya",
     "heading": "Vehicle and car import to Kenya with shipping, customs clearance and registration support.",
     "lead": "Kenya Tradex helps importers move vehicles to Kenya from Japan, UAE, the UK and South Africa with shipping coordination, QISJ inspection support, customs clearance at Mombasa, duty guidance and delivery through Kenya and selected regional destinations.",
-    "image": "/images/vehicle-import-hero-1200.jpg",
-    "imageAlt": "Vehicle and car import to Kenya with shipping, customs clearance and registration support."
+    "paragraphs": [
+      "**Updated November 8, 2026** | Published by [Kenya Tradex Customs Team](/about.html#editorial-team) | Technical review: [B. A. Collins](/about.html#founder-expertise)"
+    ],
+    "actions": [
+      {
+        "label": "Get import quote",
+        "href": "#quote-form"
+      },
+      {
+        "label": "Learn more",
+        "href": "#details"
+      }
+    ],
+    "image": "/images/vehicle-import-hero-1200.webp",
+    "imageAlt": "Vehicle import to Kenya - shipping container and car at Mombasa port"
   },
   "blocks": [
     {
-      "type": "text",
-      "title": "Vehicle and car import to Kenya with shipping, customs clearance and registration support.",
-      "body": "Kenya Tradex helps importers move vehicles to Kenya from Japan, UAE, the UK and South Africa with shipping coordination, QISJ inspection support, customs clearance at Mombasa, duty guidance and delivery through Kenya and selected regional destinations.",
+      "type": "continued",
+      "id": "details",
       "paragraphs": [
-        "Updated April 20, 2026 | Reviewed by Kenya Tradex vehicle import team"
+        "Related services: [Clearing & Forwarding](/clearing-forwarding.html) | [Import Duty Calculator](/import-duty-calculator.html) | [Ocean Freight](/ocean-freight.html) | [Shipping from Dubai](/shipping-from-dubai-to-kenya.html) | [Customs Exemption Processing](/customs-exemption-processing-kenya.html) | [Vehicle Import Guide](/blog/import-vehicles-to-kenya-2026.html)"
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Vehicle import requirements, duties and process in Kenya",
-      "body": "Kenya remains one of East Africa's largest markets for imported vehicles. Whether you're importing a car from Japan, a 4x4 from UAE, or a commercial vehicle from South Africa, Kenya Tradex helps manage the shipping, compliance, customs, inspection and registration steps required before the vehicle reaches the road legally.",
       "paragraphs": [
-        "Looking to ship other goods? See our ocean freight services , our South Africa vehicle import guide , or shipping from Dubai ."
+        "Kenya remains one of East Africa's largest markets for imported vehicles. Whether you're importing a car from Japan, a 4x4 from UAE, or a commercial vehicle from South Africa, Kenya Tradex helps manage the shipping, compliance, customs, inspection and registration steps required before the vehicle reaches the road legally.",
+        "Looking to ship other goods? See our [ocean freight services](/ocean-freight.html), our [South Africa vehicle import guide](/import-car-from-south-africa-to-kenya.html), or [shipping from Dubai](/shipping-from-dubai-to-kenya.html)."
       ],
-      "items": [
-        "Vehicle Shipping: Roll-on/Roll-off (RoRo) or container shipping from Japan, UAE, UK, and South Africa.",
-        "QISJ Pre-Shipment Inspection: Coordination with QISJ for vehicle inspection at origin before shipping.",
-        "Customs Clearance: Full KRA processing at Mombasa port - import duty, excise duty, VAT, and IDF fees based on engine capacity.",
-        "Door-to-Door Delivery: We deliver vehicles to Nairobi, Kampala, Kigali, and other regional destinations after customs clearance.",
-        "NTSA Registration: Road registration and number plate acquisition support."
+      "cards": [
+        {
+          "title": "RHD",
+          "body": "Must be Right-Hand Drive for used imports"
+        },
+        {
+          "title": "35%",
+          "body": "Passenger-car duty illustration"
+        },
+        {
+          "title": "8yr",
+          "body": "Max Age for Used Vehicle Imports"
+        },
+        {
+          "title": "3-6",
+          "body": "Weeks Total Process"
+        }
       ]
     },
     {
-      "type": "list",
-      "title": "Popular Vehicle Import Markets",
-      "body": "Japan exports the most vehicles to Kenya. Japanese used cars are known for quality, low mileage, and competitive pricing. Transit: 20-30 days to Mombasa. Popular models: Toyota, Nissan, Honda, Subaru, Mazda.",
+      "type": "continued",
+      "items": [
+        "**Vehicle Shipping:** Roll-on/Roll-off (RoRo) or container shipping from Japan, UAE, UK, and South Africa.",
+        "**Pre-Shipment Inspection:** Coordination with the appointed inspection provider for the export country, including QISJ where applicable.",
+        "**Customs Clearance:** Valuation and classification review at Mombasa, with import duty, vehicle-specific excise, VAT, IDF and RDL considered separately.",
+        "**Door-to-Door Delivery:** We deliver vehicles to Nairobi, Kampala, Kigali, and other regional destinations after customs clearance.",
+        "**NTSA Registration:** Road registration and number plate acquisition support."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Popular Vehicle Import Markets"
+    },
+    {
+      "type": "section",
+      "title": "Japan (Most Popular)",
+      "level": 4,
       "paragraphs": [
-        "UAE offers fast shipping (7-12 days) and access to 4x4 vehicles, SUVs, and desert-ready vehicles. Dubai's car markets have diverse stock. Popular models: Toyota Land Cruiser, Nissan Patrol, Lexus.",
-        "UK exports quality vehicles including luxury cars and commercial vehicles. Transit: 20-30 days. Note: Only Right-Hand Drive vehicles are permitted in Kenya.",
+        "Japan exports the most vehicles to Kenya. Japanese used cars are known for quality, low mileage, and competitive pricing. Transit: 20-30 days to Mombasa. Popular models: Toyota, Nissan, Honda, Subaru, Mazda."
+      ],
+      "links": [
+        {
+          "label": "Get Japan import quote",
+          "href": "#quote-form"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "United Arab Emirates",
+      "level": 4,
+      "paragraphs": [
+        "UAE offers fast shipping (7-12 days) and access to 4x4 vehicles, SUVs, and desert-ready vehicles. Dubai's car markets have diverse stock. Popular models: Toyota Land Cruiser, Nissan Patrol, Lexus."
+      ],
+      "links": [
+        {
+          "label": "Get UAE import quote",
+          "href": "#quote-form"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "United Kingdom",
+      "level": 4,
+      "paragraphs": [
+        "UK exports quality vehicles including luxury cars and commercial vehicles. Transit: 20-30 days. Note: Only Right-Hand Drive vehicles are permitted in Kenya."
+      ],
+      "links": [
+        {
+          "label": "Get UK import quote",
+          "href": "#quote-form"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "South Africa",
+      "level": 4,
+      "paragraphs": [
         "Short transit time (7-14 days) and no language barriers. South African vehicles are already Right-Hand Drive. Popular for SUVs, bakkies (pickups), and commercial vehicles."
       ],
-      "items": [
-        "Japan (Most Popular): Japan exports the most vehicles to Kenya. Japanese used cars are known for quality, low mileage, and competitive pricing. Transit: 20-30 days to Mombasa. Popular models: Toyota, Nissan, Honda, Subaru, Mazda.",
-        "United Arab Emirates: UAE offers fast shipping (7-12 days) and access to 4x4 vehicles, SUVs, and desert-ready vehicles. Dubai's car markets have diverse stock. Popular models: Toyota Land Cruiser, Nissan Patrol, Lexus.",
-        "United Kingdom: UK exports quality vehicles including luxury cars and commercial vehicles. Transit: 20-30 days. Note: Only Right-Hand Drive vehicles are permitted in Kenya.",
-        "South Africa: Short transit time (7-14 days) and no language barriers. South African vehicles are already Right-Hand Drive. Popular for SUVs, bakkies (pickups), and commercial vehicles."
+      "links": [
+        {
+          "label": "South Africa import guide",
+          "href": "/import-car-from-south-africa-to-kenya.html"
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Kenya Vehicle Import Requirements",
       "items": [
-        "Right-Hand Drive (RHD) Only: Kenya only permits Right-Hand Drive vehicles. Left-Hand Drive vehicles are not allowed, regardless of age or condition.",
-        "Maximum Age: Used passenger vehicles must not exceed 8 years from the year of manufacture.",
-        "QISJ Pre-Shipment Inspection: All vehicles must be inspected at origin by QISJ (Quality Inspection Services Japan). A valid QISJ certificate is required for customs clearance in Kenya.",
-        "KEBS Local Inspection Surcharge: If a vehicle arrives without a QISJ inspection certificate, KEBS charges a 5% surcharge for local inspection. Pre-shipment inspection is strongly recommended to avoid additional costs.",
-        "NTSA Registration: All vehicles must be registered with National Transport and Safety Authority before road use.",
-        "Avoiding Problem Vehicles: Be cautious when buying from markets like Dubai where accident-repaired vehicles are common. Always request a pre-purchase inspection report before committing to a purchase."
+        "**Right-Hand Drive (RHD):** Plan ordinary used passenger-car purchases around the RHD requirement. Confirm any category-specific exception with the responsible authority before buying.",
+        "**Maximum Age:** Used passenger vehicles must not exceed 8 years from the year of manufacture.",
+        "**Pre-Shipment Inspection:** Confirm the KEBS-appointed inspection arrangement for the country of export, including QISJ where applicable, and obtain the required roadworthiness evidence before shipping.",
+        "**Inspection gaps:** A missing certificate is not automatically resolved by paying a standard surcharge. Confirm admissibility, document validation, destination-inspection approval and applicable charges before shipment.",
+        "**NTSA Registration:** All vehicles must be registered with National Transport and Safety Authority before road use.",
+        "**Pre-purchase checks:** Review ownership, chassis identity, service and accident history, registration documents and an independent condition report in every origin market."
       ]
     },
     {
-      "type": "text",
+      "type": "section",
       "title": "Import Taxes and Duties",
-      "body": "Kenya imposes several taxes on imported vehicles. Import duty and excise duty are determined by engine capacity and fuel type:",
       "paragraphs": [
-        "* Rates are subject to change. Contact Kenya Tradex for a detailed cost estimate based on your specific vehicle."
+        "The passenger-car illustration below separates import duty from engine- and fuel-dependent excise, VAT and levies. Commercial vehicles, motorcycles and other tariff categories require their own classification review; this is not a universal vehicle-rate table."
+      ],
+      "table": {
+        "head": [
+          "Charge",
+          "Rate",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "Import Duty",
+            "35%",
+            "Customs value - passenger-car illustration; confirm the exact tariff category"
+          ],
+          [
+            "Excise Duty",
+            "20%",
+            "Customs Value + Import Duty - petrol/diesel engines up to 1500cc"
+          ],
+          [
+            "Excise Duty",
+            "25%",
+            "Customs Value + Import Duty - above 1500cc up to 3000cc petrol / 2500cc diesel"
+          ],
+          [
+            "Excise Duty",
+            "35%",
+            "Customs Value + Import Duty - engines above 3000cc (petrol) / above 2500cc (diesel)"
+          ],
+          [
+            "VAT",
+            "16%",
+            "CIF + Import Duty + Excise Duty"
+          ],
+          [
+            "IDF Fee",
+            "2.5%",
+            "Customs Value"
+          ],
+          [
+            "RDL",
+            "2%",
+            "Customs Value"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "continued",
+      "paragraphs": [
+        "\\* The calculator uses 20% excise for hybrids and 10% for fully electric cars. Inspection, registration, shipping and release charges are separate. Send the vehicle details and applicable valuation ruling for a file-specific review; KRA determines the final assessment."
+      ],
+      "links": [
+        {
+          "label": "Calculate Import Duty",
+          "href": "/import-duty-calculator.html"
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "How to import a vehicle to Kenya",
       "items": [
-        "Step 1: Purchase your Right-Hand Drive vehicle and obtain original logbook and invoice from the seller. Be cautious of accident-repaired vehicles, especially from markets like Dubai.",
-        "Step 2: Book a pre-shipment inspection with QISJ (Quality Inspection Services Japan). A valid QISJ certificate is required for smooth customs clearance and avoids a 5% KEBS surcharge for local inspection.",
-        "Step 3: Book shipping through Kenya Tradex. Choose RoRo or container shipping based on your vehicle and budget.",
-        "Step 4: Kenya Tradex applies for KRA Import Declaration Form (IDF) before cargo arrives.",
-        "Step 5: Customs clearance at Mombasa port - Kenya Tradex handles duty payments and documentation. Present your QISJ certificate to avoid the KEBS local inspection surcharge.",
-        "Step 6: NTSA road registration and door-to-door delivery to Nairobi, Kampala, Kigali, or your preferred location."
+        "**Step 1:** Confirm eligibility and seller ownership before purchase; match the chassis/VIN to the original registration or export documents and invoice.",
+        "**Step 2:** Confirm the appointed inspection route for the origin country, arrange the required inspection and retain the certificate and export paperwork before booking freight.",
+        "**Step 3:** Book shipping through Kenya Tradex. Choose RoRo or container shipping based on your vehicle and budget.",
+        "**Step 4:** Kenya Tradex applies for KRA Import Declaration Form (IDF) before cargo arrives.",
+        "**Step 5:** Coordinate valuation, taxes, the required inspection evidence and customs/terminal release before collection.",
+        "**Step 6:** NTSA road registration and door-to-door delivery to Nairobi, Kampala, Kigali, or your preferred location."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Vehicle import questions",
-      "items": [
-        "Can I import a used car to Kenya? \nYes, but only Right-Hand Drive vehicles are permitted. Left-Hand Drive vehicles are not allowed in Kenya regardless of age. Used vehicles must be under 8 years old and require a valid QISJ inspection certificate. Kenya Tradex handles the entire import process from origin to door-to-door delivery.",
-        "What are the import duties for cars in Kenya? \nKenya charges a flat import duty of 35% of the customs value for all vehicles, regardless of engine capacity. Additionally, imported vehicles attract Excise duty (20-35% depending on engine size and fuel type), VAT (16%), and IDF fees. Contact Kenya Tradex for a detailed cost estimate.",
-        "How long does it take to import a car to Kenya? \nImport time varies by origin: Japan takes 20-30 days, UAE 7-12 days, UK 20-30 days, and South Africa 7-14 days. After arrival at Mombasa, customs clearance typically takes 3-7 days. Total process: 3-6 weeks depending on origin and documentation readiness.",
-        "What documents do I need to import a vehicle to Kenya? \nRequired documents include: Original Bill of Lading, Commercial Invoice, Packing List, KRA Import Declaration Form (IDF), and a valid QISJ inspection certificate. Note: Export certificate of origin is not required. Kenya Tradex handles the customs clearance process.",
-        "Can returning residents import a vehicle duty-free? \nYes. Kenyan citizens who have resided abroad for 12 months or more may qualify for duty-free vehicle import under specific Kenya Customs conditions. Key requirements: the vehicle must have been owned and used abroad for at least 12 months prior to import; the importer must return to Kenya and clear the car through customs within 3 months of their arrival; and during the 12 months abroad, the person must not have spent more than 90 days in Kenya. Kenya Tradex assists returning residents with eligibility assessment and documentation for duty-free clearance."
+      "id": "faq",
+      "faq": [
+        {
+          "question": "Can I import a used car to Kenya?",
+          "answer": "Yes, subject to eligibility and roadworthiness requirements. Plan ordinary passenger-car imports around RHD, the eight-year manufacture-year guidance and the appointed inspection route. Check special categories and any exception before purchase."
+        },
+        {
+          "question": "What are the import duties for cars in Kenya?",
+          "answer": "Kenya charges a flat import duty of 35% of the customs value for all vehicles, regardless of engine capacity. Additionally, imported vehicles attract Excise duty (20-35% depending on engine size and fuel type), VAT (16%), and IDF fees. Contact Kenya Tradex for a detailed cost estimate."
+        },
+        {
+          "question": "How long does it take to import a car to Kenya?",
+          "answer": "Separate seller preparation, inspection, booking, sea transit, release and registration. Indicative sea windows are 20-30 days from Japan/UK, 7-12 from UAE and 7-14 from South Africa; confirm the booked service. Document or approval delays can extend the full process."
+        },
+        {
+          "question": "What documents do I need to import a vehicle to Kenya?",
+          "answer": "Typically the Bill of Lading, invoice, registration/export records, importer details, customs documents and applicable inspection certificate. KRA's origin-certificate guidance includes used-vehicle exceptions; confirm the specific route rather than applying an exception to all imports."
+        },
+        {
+          "question": "Can returning residents import a vehicle duty-free?",
+          "answer": "Yes. Kenyan citizens who have resided abroad for 12 months or more may qualify for duty-free vehicle import under specific Kenya Customs conditions. Key requirements: the vehicle must have been owned and used abroad for at least 12 months prior to import; the importer must return to Kenya and clear the car through customs within 3 months of their arrival; and during the 12 months abroad, the person must not have spent more than 90 days in Kenya. Kenya Tradex assists returning residents with eligibility assessment and documentation for duty-free clearance."
+        }
+      ]
+    }
+  ],
+  "sidebar": [
+    {
+      "type": "section",
+      "title": "Get a vehicle import quote",
+      "level": 3,
+      "id": "quote-form",
+      "paragraphs": [
+        "Share your vehicle details and we'll provide a complete import cost estimate."
       ]
     },
     {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "Related services: Clearing & Forwarding | Import Duty Calculator | Ocean Freight | Shipping from Dubai | Vehicle Import Guide",
-        "Customs Value (CIF) - all vehicles regardless of engine capacity",
-        "Customs Value + Import Duty - engines below 1500cc",
-        "Customs Value + Import Duty - engines 1500cc to 3000cc (petrol) / 1500cc to 2500cc (diesel)",
-        "Customs Value + Import Duty - engines above 3000cc (petrol) / above 2500cc (diesel)",
-        "CIF + Import Duty + Excise Duty",
-        "Customs Value (minimum USD 50)",
-        "If QISJ certificate not available (local inspection required)",
-        "Can I import a used car to Kenya? Yes, but only Right-Hand Drive vehicles are permitted. Left-Hand Drive vehicles are not allowed in Kenya regardless of age. Used vehicles must be under 8 years old and require a valid QISJ inspection certificate. Kenya Tradex handles the entire import process from origin to door-to-door delivery.",
-        "What are the import duties for cars in Kenya? Kenya charges a flat import duty of 35% of the customs value for all vehicles, regardless of engine capacity. Additionally, imported vehicles attract Excise duty (20-35% depending on engine size and fuel type), VAT (16%), and IDF fees. Contact Kenya Tradex for a detailed cost estimate.",
-        "How long does it take to import a car to Kenya? Import time varies by origin: Japan takes 20-30 days, UAE 7-12 days, UK 20-30 days, and South Africa 7-14 days. After arrival at Mombasa, customs clearance typically takes 3-7 days. Total process: 3-6 weeks depending on origin and documentation readiness.",
-        "What documents do I need to import a vehicle to Kenya? Required documents include: Original Bill of Lading, Commercial Invoice, Packing List, KRA Import Declaration Form (IDF), and a valid QISJ inspection certificate. Note: Export certificate of origin is not required. Kenya Tradex handles the customs clearance process.",
-        "Can returning residents import a vehicle duty-free? Yes. Kenyan citizens who have resided abroad for 12 months or more may qualify for duty-free vehicle import under specific Kenya Customs conditions. Key requirements: the vehicle must have been owned and used abroad for at least 12 months prior to import; the importer must return to Kenya and clear the car through customs within 3 months of their arrival; and during the 12 months abroad, the person must not have spent more than 90 days in Kenya. Kenya Tradex assists returning residents with eligibility assessment and documentation for duty-free clearance.",
-        "Share your vehicle details and we'll provide a complete import cost estimate.",
+      "type": "section",
+      "title": "Contact Kenya Tradex",
+      "level": 3,
+      "paragraphs": [
+        "[+254 721 596 259](tel:+254721596259)",
+        "[+254 786 850 801 (WhatsApp)](https://wa.me/254786850801)",
+        "[info@kenyatradex.africa](mailto:info@kenyatradex.africa)",
         "Mombasa, Kenya | Deliveries to Nairobi, Kampala, Kigali"
       ]
     }
   ],
-  "faq": [
-    {
-      "question": "Can I import a used car to Kenya?",
-      "answer": "Yes, but only Right-Hand Drive vehicles are permitted. Left-Hand Drive vehicles are not allowed in Kenya regardless of age. Used vehicles must be under 8 years old and require a valid QISJ inspection certificate. Kenya Tradex handles the entire import process from origin to door-to-door delivery."
-    },
-    {
-      "question": "What are the import duties for cars in Kenya?",
-      "answer": "Kenya charges a flat import duty of 35% of the customs value for all vehicles, regardless of engine capacity. Additionally, imported vehicles attract Excise duty (20-35% depending on engine size and fuel type), VAT (16%), and IDF fees. Contact Kenya Tradex for a detailed cost estimate."
-    },
-    {
-      "question": "How long does it take to import a car to Kenya?",
-      "answer": "Import time varies by origin: Japan takes 20-30 days, UAE 7-12 days, UK 20-30 days, and South Africa 7-14 days. After arrival at Mombasa, customs clearance typically takes 3-7 days. Total process: 3-6 weeks depending on origin and documentation readiness."
-    },
-    {
-      "question": "What documents do I need to import a vehicle to Kenya?",
-      "answer": "Required documents include: Original Bill of Lading, Commercial Invoice, Packing List, KRA Import Declaration Form (IDF), and a valid QISJ inspection certificate. Note: Export certificate of origin is not required. Kenya Tradex handles the customs clearance process."
-    },
-    {
-      "question": "Can returning residents import a vehicle duty-free?",
-      "answer": "Yes. Kenyan citizens who have resided abroad for 12 months or more may qualify for duty-free vehicle import under specific Kenya Customs conditions. Key requirements: the vehicle must have been owned and used abroad for at least 12 months prior to import; the importer must return to Kenya and clear the car through customs within 3 months of their arrival; and during the 12 months abroad, the person must not have spent more than 90 days in Kenya. Kenya Tradex assists returning residents with eligibility assessment and documentation for duty-free clearance."
-    }
-  ],
   "form": {
-    "id": "vehicle-import-to-kenya-form",
-    "pageName": "Vehicle & Car Import to Kenya Inquiry",
-    "title": "Request Kenya Tradex support",
-    "intro": "Share the cargo file basics and Kenya Tradex will respond with the next practical step.",
-    "submitLabel": "Send quote request",
+    "id": "vehicle-form",
+    "pageName": "Vehicle Import Inquiry",
+    "title": "Get a vehicle import quote",
+    "intro": "Share your vehicle details and we'll provide a complete import cost estimate.",
+    "submitLabel": "Get import quote",
     "successMessage": "Request received. Kenya Tradex will respond shortly.",
     "fields": [
       {
@@ -168,12 +295,244 @@
         "placeholder": "(254) ___ ___ ___"
       },
       {
+        "name": "origin_country",
+        "label": "Country of origin",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Vehicle origin country *",
+          "Japan",
+          "United Arab Emirates (UAE)",
+          "United Kingdom (UK)",
+          "South Africa",
+          "Other"
+        ]
+      },
+      {
+        "name": "vehicle_type",
+        "label": "Vehicle type",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Vehicle type *",
+          "Saloon/Sedan",
+          "SUV/4x4",
+          "Pickup/Bakkie",
+          "Van/Minibus",
+          "Truck/Commercial",
+          "Motorcycle",
+          "Other"
+        ]
+      },
+      {
         "name": "message",
-        "label": "Cargo details",
+        "label": "Vehicle details",
         "type": "textarea",
-        "placeholder": "Cargo details: type, volume, origin, destination, timing and any document or border requirements. *",
+        "placeholder": "Vehicle details: make, model, year, engine type (petrol/diesel), and estimated value. Also include your Kenyan location for delivery. *",
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "Quote via WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20want%20to%20import%20a%20vehicle%20to%20Kenya"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Vehicle & Car Import to Kenya | Used Car Shipping | Kenya Tradex",
+      "og:description": "Vehicle and car import to Kenya from Japan, UAE, UK and South Africa with shipping, customs clearance and registration support.",
+      "og:url": "https://kenyatradex.africa/vehicle-import-to-kenya.html",
+      "og:image": "https://kenyatradex.africa/images/vehicle-import-hero-1200.webp",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:locale": "en_KE"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Vehicle & Car Import to Kenya | Used Car Shipping | Kenya Tradex",
+      "twitter:description": "Vehicle and car import to Kenya from Japan, UAE, UK and South Africa with shipping, customs clearance and registration support."
+    },
+    "meta": {
+      "author": "Kenya Tradex",
+      "geo.region": "KE",
+      "geo.placename": "Mombasa, Kenya",
+      "geo.position": "-4.0435;39.6682",
+      "ICBM": "-4.0435, 39.6682"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://kenyatradex.africa/#organization",
+        "name": "Kenya Tradex",
+        "alternateName": "Kenya Tradex Logistics",
+        "logo": "/images/kenya-tradex-logo.png",
+        "email": "info@kenyatradex.africa",
+        "telephone": "+254721596259",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Kenya"
+          },
+          {
+            "@type": "Country",
+            "name": "Japan"
+          },
+          {
+            "@type": "Country",
+            "name": "United Arab Emirates"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom"
+          },
+          {
+            "@type": "Country",
+            "name": "South Africa"
+          },
+          {
+            "@type": "Country",
+            "name": "Uganda"
+          },
+          {
+            "@type": "Country",
+            "name": "Rwanda"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/vehicle-import-to-kenya.html#service",
+        "name": "Vehicle and Car Import to Kenya",
+        "provider": {
+          "@id": "https://kenyatradex.africa/#organization"
+        },
+        "serviceType": [
+          "Vehicle import",
+          "Used car shipping",
+          "Car customs clearance",
+          "KEBS inspection coordination",
+          "Road registration support"
+        ],
+        "areaServed": [
+          "Kenya",
+          "Japan",
+          "United Arab Emirates",
+          "United Kingdom",
+          "South Africa",
+          "Uganda",
+          "Rwanda"
+        ],
+        "description": "Kenya Tradex helps importers move vehicles to Kenya from Japan, UAE, the UK and South Africa with shipping coordination, QISJ inspection support, customs clearance at Mombasa, duty guidance and delivery through Kenya and selected regional destinations.",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://kenyatradex.africa/vehicle-import-to-kenya.html",
+          "reviewedBy": {
+            "@type": "Person",
+            "@id": "https://kenyatradex.africa/about.html#founder-expertise",
+            "name": "B. A. Collins",
+            "url": "https://kenyatradex.africa/about.html#founder-expertise",
+            "jobTitle": "Founder, Kenya Tradex"
+          }
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I import a used car to Kenya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, subject to eligibility and roadworthiness requirements. Plan ordinary passenger-car imports around RHD, the eight-year manufacture-year guidance and the appointed inspection route. Check special categories and any exception before purchase."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the import duties for cars in Kenya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kenya charges a flat import duty of 35% of the customs value for all vehicles, regardless of engine capacity. Additionally, imported vehicles attract Excise duty (20-35% depending on engine size and fuel type), VAT (16%), and IDF fees. Contact Kenya Tradex for a detailed cost estimate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does it take to import a car to Kenya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Separate seller preparation, inspection, booking, sea transit, release and registration. Indicative sea windows are 20-30 days from Japan/UK, 7-12 from UAE and 7-14 from South Africa; confirm the booked service. Document or approval delays can extend the full process."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What documents do I need to import a vehicle to Kenya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Typically the Bill of Lading, invoice, registration/export records, importer details, customs documents and applicable inspection certificate. KRA's origin-certificate guidance includes used-vehicle exceptions; confirm the specific route rather than applying an exception to all imports."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can returning residents import a vehicle duty-free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Kenyan citizens who have resided abroad for 12 months or more may qualify for duty-free vehicle import under specific Kenya Customs conditions. Key requirements: the vehicle must have been owned and used abroad for at least 12 months prior to import; the importer must return to Kenya and clear the car through customs within 3 months of their arrival; and during the 12 months abroad, the person must not have spent more than 90 days in Kenya. Kenya Tradex assists returning residents with eligibility assessment and documentation for duty-free clearance."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Vehicle Import",
+            "item": "https://kenyatradex.africa/vehicle-import-to-kenya.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.9",
+    "order": 17,
+    "image": "/images/vehicle-import-hero-1200.jpg",
+    "imageTitle": "Vehicle and car import to Kenya - used car shipping with Kenya Tradex"
   }
 }

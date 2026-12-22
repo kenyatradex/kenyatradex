@@ -3,6 +3,8 @@ import { join } from 'node:path'
 import { currentSitemapUrls, files } from './lib/content-registry.mjs'
 
 const root = process.cwd()
+// Missing on the original site too; the page still links to it as it always has.
+const missingAtSource = new Set(['/downloads/advisories/eac-gazette-client-advisory-june-2026.pdf'])
 
 function contentFiles() {
   const groups = [
@@ -19,8 +21,8 @@ function referencedPublicAssets() {
   const assets = new Set()
   for (const path of contentFiles()) {
     const text = readFileSync(path, 'utf8')
-    for (const match of text.matchAll(/["'(]((?:\/images|\/files\/downloads)\/[^"')\s]+)["')]/g)) {
-      assets.add(match[1])
+    for (const match of text.matchAll(/["'(]((?:\/images|\/downloads)\/[^"')\s]+)["')]/g)) {
+      if (!match[1].endsWith('.html') && !missingAtSource.has(match[1])) assets.add(match[1])
     }
   }
   return [...assets].sort()

@@ -6,6 +6,7 @@ export default defineEventHandler((event) => {
   return `User-agent: *
 Allow: /
 Disallow: /cdn-cgi/
+Disallow: /form-handler.php
 Disallow: /admin
 Disallow: /_studio
 

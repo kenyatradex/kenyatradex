@@ -71,14 +71,14 @@ export function getOrganizationSchemas() {
     telephone: "+254721596259",
     email: "info@kenyatradex.africa",
     identifier: [
-      { "@type": "PropertyValue", name: "KRA PIN", value: "P051396680R" },
+      { "@type": "PropertyValue", name: "KRA PIN", value: "P051***680R" },
       { "@type": "PropertyValue", name: "KIFWA Member Number", value: "M2294" },
       {
         "@type": "PropertyValue",
         name: "Customs License",
         value: "CAL/001526/24",
       },
-      { "@type": "PropertyValue", name: "KPA Number", value: "101839" },
+      { "@type": "PropertyValue", name: "KPA Number", value: "10**39" },
     ],
     areaServed: ["Kenya", "Uganda", "Rwanda", "Burundi", "Democratic Republic of the Congo", "South Sudan", "Tanzania"],
   };
@@ -91,7 +91,7 @@ export function getOrganizationSchemas() {
       "@id": withFragment(joinURL(siteUrl, "/"), "#localbusiness"),
       address: {
         "@type": "PostalAddress",
-        streetAddress: "Liwatoni Road",
+        streetAddress: "BP Plaza, 3rd Floor, Umoja Rd",
         addressLocality: "Mombasa",
         addressCountry: "KE",
       },
@@ -115,7 +115,11 @@ export function getBreadcrumbSchema(items: Array<{ name: string; item: string }>
 
 export function getEditablePageHead(page?: EditablePageLike | null) {
   const canonical = getEditablePageCanonical(page);
-  const scripts = [];
+  // Pages with stored head tags bring their own; these are for the download pages.
+  const scripts: Array<{ type: string; innerHTML: string }> = getOrganizationSchemas().map((schema) => ({
+    type: "application/ld+json",
+    innerHTML: JSON.stringify(schema),
+  }));
 
   if (page) {
     scripts.push({
@@ -151,5 +155,50 @@ export function getEditablePageHead(page?: EditablePageLike | null) {
       { name: "geo.placename", content: "Mombasa" },
     ],
     script: scripts,
+  };
+}
+
+type PageHeadLike = {
+  title: string;
+  description?: string;
+  canonical?: string;
+  head?: {
+    robots?: string;
+    og?: Record<string, string>;
+    twitter?: Record<string, string>;
+    article?: Record<string, string>;
+    meta?: Record<string, string>;
+    jsonLd?: unknown[];
+  };
+};
+
+/** Markdown front matter turns a dotted name such as "geo.region" into nested values; this puts the name back together. */
+function flatNames(tags: Record<string, unknown>, before = ""): Array<{ name: string; content: string }> {
+  return Object.entries(tags).flatMap(([key, value]) =>
+    value && typeof value === "object"
+      ? flatNames(value as Record<string, unknown>, `${before}${key}.`)
+      : [{ name: before + key, content: String(value) }],
+  );
+}
+
+/** The head tags stored with a page, sent as they are written. Search rankings depend on these, so nothing is derived here. */
+export function getPageHead(page: PageHeadLike) {
+  const { robots, og = {}, twitter = {}, article = {}, meta = {}, jsonLd = [] } = page.head || {};
+  const named = { ...meta, ...twitter };
+  const properties = { ...og, ...article };
+  return {
+    title: page.title,
+    link: page.canonical ? [{ rel: "canonical", href: page.canonical }] : [],
+    meta: [
+      ...(page.description ? [{ name: "description", content: page.description }] : []),
+      ...(robots ? [{ name: "robots", content: robots }] : []),
+      ...flatNames(named),
+      ...Object.entries(properties).map(([property, content]) => ({ property, content })),
+    ],
+    script: jsonLd.map((schema, index) => ({
+      key: `ld-${index}`,
+      type: "application/ld+json",
+      innerHTML: JSON.stringify(schema).replace(/</g, "\\u003c"),
+    })),
   };
 }

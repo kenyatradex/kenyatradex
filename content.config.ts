@@ -17,8 +17,22 @@ const heroSchema = z
     imageAlt: z.string().optional(),
     updated: z.string().optional(),
     reviewedBy: z.string().optional(),
+    paragraphs: z.array(z.string()).optional(),
+    items: z.array(z.string()).optional(),
+    actions: z.array(linkSchema).optional(),
   })
   .passthrough();
+
+const cardSchema = z.object({
+  title: z.string(),
+  body: z.string().optional(),
+  items: z.array(z.string()).optional(),
+  links: z.array(linkSchema).optional(),
+  href: z.string().optional(),
+  image: z.string().optional().editor({ input: "media" }),
+  imageAlt: z.string().optional(),
+  logos: z.array(z.object({ image: z.string().editor({ input: "media" }), imageAlt: z.string() })).optional(),
+});
 
 const blockSchema = z
   .object({
@@ -33,6 +47,24 @@ const blockSchema = z
     image: z.string().optional().editor({ input: "media" }),
     imageAlt: z.string().optional(),
     note: z.string().optional(),
+    id: z.string().optional(),
+    level: z.number().optional(),
+    ordered: z.boolean().optional(),
+    cards: z.array(cardSchema).optional(),
+    table: z.object({ head: z.array(z.string()), rows: z.array(z.array(z.string())) }).optional(),
+    faq: z.array(z.object({ question: z.string(), answer: z.string() })).optional(),
+  })
+  .passthrough();
+
+/** The page's head tags, exactly as they should be sent. Text in titles and structured data is what search engines see. */
+const headSchema = z
+  .object({
+    robots: z.string().optional(),
+    og: z.record(z.string(), z.string()).optional(),
+    twitter: z.record(z.string(), z.string()).optional(),
+    article: z.record(z.string(), z.string()).optional(),
+    meta: z.record(z.string(), z.string()).optional(),
+    jsonLd: z.array(z.any()).optional(),
   })
   .passthrough();
 
@@ -72,6 +104,7 @@ const sitemapSchema = z
     lastmod: z.string().optional(),
     changefreq: z.enum(["always", "hourly", "daily", "weekly", "monthly", "yearly", "never"]).optional(),
     priority: z.union([z.string(), z.number()]).optional(),
+    image: z.string().optional(),
     imageTitle: z.string().optional(),
     order: z.number().optional(),
   })
@@ -95,7 +128,12 @@ const editablePageSchema = z
     canonical: z.string().optional(),
     image: z.string().optional().editor({ input: "media" }),
     hero: heroSchema.optional(),
+    heroBlocks: z.array(blockSchema).optional(),
     blocks: z.array(blockSchema).optional(),
+    sidebar: z.array(blockSchema).optional(),
+    contents: z.array(linkSchema).optional(),
+    whatsapp: z.object({ label: z.string(), href: z.string() }).optional(),
+    head: headSchema.optional(),
     faq: z.array(z.object({ question: z.string(), answer: z.string() })).optional(),
     form: formSchema.optional(),
     related: z.array(linkSchema).optional(),
@@ -127,6 +165,9 @@ export default defineContentConfig({
             address: z.string(),
             whatsapp: z.string(),
           }),
+          /** The button at the end of the menu, and the pages that have their own. */
+          headerButton: linkSchema.optional(),
+          headerButtons: z.array(linkSchema.extend({ path: z.string() })).optional(),
           navLinks: z.array(linkSchema),
           services: z.array(linkSchema),
           moreServiceLinks: z.array(linkSchema),
@@ -161,6 +202,14 @@ export default defineContentConfig({
         lead: z.string().optional(),
         category: z.string().optional(),
         author: z.string().optional(),
+        byline: z.array(z.string()).optional(),
+        contents: z.array(linkSchema).optional(),
+        whatsapp: z.object({ label: z.string(), href: z.string() }).optional(),
+        notes: z.array(z.string()).optional(),
+        canonical: z.string().optional(),
+        head: headSchema.optional(),
+        sitemap: sitemapSchema.optional(),
+        imageAlt: z.string().optional(),
         image: z.string().optional().editor({ input: "media" }),
         date: z.string().optional(),
         updated: z.string().optional(),

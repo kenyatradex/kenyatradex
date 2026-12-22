@@ -4,105 +4,159 @@
   "title": "Project Logistics East Africa | Heavy Lift & Oversized Cargo",
   "description": "Project logistics in East Africa for heavy lift cargo, oversized machinery, mining equipment and complex site deliveries via Mombasa.",
   "canonical": "https://kenyatradex.africa/project-logistics.html",
-  "image": "/images/project-logistics-hero.jpg",
+  "image": "/images/project-logistics-hero-1200.webp",
   "hero": {
-    "eyebrow": "",
+    "eyebrow": "Heavy Lift & Oversized Cargo | Up to 200+ Tons",
     "heading": "Project logistics in East Africa for heavy lift cargo, oversized equipment and complex site deliveries.",
     "lead": "Kenya Tradex delivers end-to-end project logistics solutions for heavy lift (20-200+ tons), oversized cargo, mining equipment, wind turbines, oil and gas infrastructure, and industrial plant relocation across East Africa.",
-    "image": "/images/project-logistics-hero.jpg",
-    "imageAlt": "Project logistics in East Africa for heavy lift cargo, oversized equipment and complex site deliveries."
+    "paragraphs": [
+      "**Updated November 8, 2026** | Published by [Kenya Tradex Logistics Team](/about.html#editorial-team)"
+    ],
+    "actions": [
+      {
+        "label": "Request a project quote",
+        "href": "#quote-form"
+      },
+      {
+        "label": "Learn more",
+        "href": "#details"
+      }
+    ],
+    "image": "/images/project-logistics-hero-1200.webp",
+    "imageAlt": "Heavy lift crane and oversized cargo - Kenya Tradex project logistics for mining, energy and infrastructure across East Africa"
   },
   "blocks": [
     {
-      "type": "text",
-      "title": "Project logistics in East Africa for heavy lift cargo, oversized equipment and complex site deliveries.",
-      "body": "Kenya Tradex delivers end-to-end project logistics solutions for heavy lift (20-200+ tons), oversized cargo, mining equipment, wind turbines, oil and gas infrastructure, and industrial plant relocation across East Africa.",
+      "type": "continued",
       "paragraphs": [
-        "Updated April 20, 2026 | Reviewed by Kenya Tradex project cargo team"
+        "Up to 200+ tons",
+        "Heavy lift transport",
+        "Mining & oil & gas",
+        "Route surveys",
+        "Related services: [Overland Transport](/overland-transport.html) | [Clearing & Forwarding](/clearing-forwarding.html) | [Ocean Freight](/ocean-freight.html) | [Customs Consultancy](/customs-consultancy.html) | [Project Goods Bonds CB1A](/kra-customs-bonds-cb1-cb1a-cb10-kenya.html)"
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Project logistics support for heavy and complex cargo",
-      "body": "Kenya Tradex delivers end-to-end project logistics solutions for heavy lift, oversized, and time-critical cargo across East Africa. We manage every stage from port of entry to final installation site, with specialized handling for mining equipment, oil and gas infrastructure, wind turbines, and industrial machinery.",
-      "items": [
-        "Heavy Lift Cargo (20-200+ tons) – Transformers, generators, industrial presses",
-        "Oversized & Out-of-Gauge Cargo – Route surveys and permit acquisition",
-        "Mining Equipment Logistics – Excavators, crushers, conveyors, drilling rigs",
-        "Oil & Gas Logistics – Pipelines, pressure vessels, refinery components",
-        "Wind Turbine & Renewable Energy Transport – Blades, towers, nacelles",
-        "Industrial Machinery Relocation – Plant moves and factory setup",
-        "Turnkey Project Management – From port of entry to final installation"
+      "id": "details",
+      "paragraphs": [
+        "Kenya Tradex coordinates heavy and oversized cargo through release, route assessment, transport and site handover. Send packed dimensions, gross weight, centre of gravity, lifting points and drawings before equipment selection. Crane capacity, permits, unloading and any installation work require a shipment-specific engineered scope and agreed responsibilities."
+      ],
+      "cards": [
+        {
+          "title": "23+",
+          "body": "Years Expertise"
+        },
+        {
+          "title": "Heavy lift",
+          "body": "Capacity assessed per movement"
+        },
+        {
+          "title": "7",
+          "body": "Countries Served"
+        },
+        {
+          "title": "24/7",
+          "body": "Project Monitoring"
+        }
       ]
     },
     {
-      "type": "text",
-      "title": "Industries We Serve"
+      "type": "continued",
+      "items": [
+        "**Heavy Lift Cargo (20-200+ tons)** – Transformers, generators, industrial presses",
+        "**Oversized & Out-of-Gauge Cargo** – Route surveys and permit acquisition",
+        "**Mining Equipment Logistics** – Excavators, crushers, conveyors, drilling rigs",
+        "**Oil & Gas Logistics** – Pipelines, pressure vessels, refinery components",
+        "**Wind Turbine & Renewable Energy Transport** – Blades, towers, nacelles",
+        "**Industrial Machinery Relocation** – Plant moves and factory setup",
+        "**Defined site handover** - Agree access limits, receiving equipment, lifting contractor, unloading responsibility and any separately contracted installation."
+      ]
     },
     {
-      "type": "list",
+      "type": "section",
+      "title": "Industries We Serve",
+      "paragraphs": [
+        "Mining",
+        "Oil & Gas",
+        "Renewable Energy",
+        "Manufacturing",
+        "Infrastructure",
+        "Power Generation"
+      ]
+    },
+    {
+      "type": "section",
       "title": "Major Project Destinations",
       "items": [
-        "Kenya: Nairobi, Mombasa, Kisumu, Eldoret, Turkana (oil fields)",
-        "Uganda: Kampala, Jinja, Hoima (oil exploration), Kasese (mining)",
-        "Rwanda: Kigali, Rwinkwavu (mining), Lake Kivu (methane gas)",
-        "DRC: Lubumbashi (copper/cobalt), Kolwezi, Goma",
-        "South Sudan: Juba, Bentiu, Malakal (oil infrastructure)",
-        "Tanzania: Dar es Salaam, Mtwara (energy corridor)"
+        "**Kenya:** Nairobi, Mombasa, Kisumu, Eldoret, Turkana (oil fields)",
+        "**Uganda:** Kampala, Jinja, Hoima (oil exploration), Kasese (mining)",
+        "**Rwanda:** Kigali, Rwinkwavu (mining), Lake Kivu (methane gas)",
+        "**DRC:** Lubumbashi (copper/cobalt), Kolwezi, Goma",
+        "**South Sudan:** Juba, Bentiu, Malakal (oil infrastructure)",
+        "**Tanzania:** Dar es Salaam, Mtwara (energy corridor)"
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "How the project logistics process works",
       "items": [
-        "Step 1: Project assessment and route survey",
-        "Step 2: Permit acquisition and customs pre-clearance",
-        "Step 3: Ocean freight coordination to Mombasa port",
-        "Step 4: Customs clearance for project cargo",
-        "Step 5: Specialized heavy transport to site",
-        "Step 6: On-site delivery and installation support"
+        "**Step 1:** Project assessment and route survey",
+        "**Step 2:** Permit acquisition, customs pre-clearance and [CB1A project-goods bond coordination](/kra-customs-bonds-cb1-cb1a-cb10-kenya.html)",
+        "**Step 3:** Ocean freight coordination to Mombasa port",
+        "**Step 4:** Customs clearance for project cargo",
+        "**Step 5:** Specialized heavy transport to site",
+        "**Step 6:** On-site delivery and installation support"
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Project logistics questions",
-      "items": [
-        "What is project logistics? \nProject logistics involves planning and coordinating the movement of heavy, oversized or operationally complex cargo that requires special handling, route review, timing control and delivery planning for large-scale developments like mining, energy and infrastructure projects.",
-        "What types of cargo can Kenya Tradex support under project logistics? \nKenya Tradex supports project logistics for heavy equipment (20-200+ tons), oversized machinery, mining crushers and excavators, wind turbine components, oil and gas infrastructure, transformers, generators, industrial presses, and complete plant relocation.",
-        "Do you support project cargo moving beyond Kenya? \nYes. Kenya Tradex supports project cargo planning for regional delivery into Uganda, Rwanda, Burundi, the Democratic Republic of the Congo, South Sudan, and Tanzania — including major project sites like Turkana (oil fields), Hoima (Uganda oil), Lake Kivu (methane gas), and Lubumbashi (copper/cobalt mining)."
-      ]
-    },
-    {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "Related services: Overland Transport | Clearing & Forwarding | Ocean Freight | Customs Consultancy | Project Goods Bonds CB1A",
-        "What is project logistics? Project logistics involves planning and coordinating the movement of heavy, oversized or operationally complex cargo that requires special handling, route review, timing control and delivery planning for large-scale developments like mining, energy and infrastructure projects.",
-        "What types of cargo can Kenya Tradex support under project logistics? Kenya Tradex supports project logistics for heavy equipment (20-200+ tons), oversized machinery, mining crushers and excavators, wind turbine components, oil and gas infrastructure, transformers, generators, industrial presses, and complete plant relocation.",
-        "Do you support project cargo moving beyond Kenya? Yes. Kenya Tradex supports project cargo planning for regional delivery into Uganda, Rwanda, Burundi, the Democratic Republic of the Congo, South Sudan, and Tanzania — including major project sites like Turkana (oil fields), Hoima (Uganda oil), Lake Kivu (methane gas), and Lubumbashi (copper/cobalt mining).",
-        "Share the cargo and site details and our team will review the most suitable project logistics approach for the movement."
+      "id": "faq",
+      "faq": [
+        {
+          "question": "What is project logistics?",
+          "answer": "Project logistics involves planning and coordinating the movement of heavy, oversized or operationally complex cargo that requires special handling, route review, timing control and delivery planning for large-scale developments like mining, energy and infrastructure projects."
+        },
+        {
+          "question": "What types of cargo can Kenya Tradex support under project logistics?",
+          "answer": "Kenya Tradex supports project logistics for heavy equipment (20-200+ tons), oversized machinery, mining crushers and excavators, wind turbine components, oil and gas infrastructure, transformers, generators, industrial presses, and complete plant relocation."
+        },
+        {
+          "question": "Do you support project cargo moving beyond Kenya?",
+          "answer": "Yes. Kenya Tradex supports project cargo planning for regional delivery into Uganda, Rwanda, Burundi, the Democratic Republic of the Congo, South Sudan, and Tanzania — including major project sites like Turkana (oil fields), Hoima (Uganda oil), Lake Kivu (methane gas), and Lubumbashi (copper/cobalt mining)."
+        }
       ]
     }
   ],
-  "faq": [
+  "sidebar": [
     {
-      "question": "What is project logistics?",
-      "answer": "Project logistics involves planning and coordinating the movement of heavy, oversized or operationally complex cargo that requires special handling, route review, timing control and delivery planning for large-scale developments like mining, energy and infrastructure projects."
+      "type": "section",
+      "title": "Request a project quote",
+      "level": 3,
+      "id": "quote-form",
+      "paragraphs": [
+        "Share the cargo and site details and our team will review the most suitable project logistics approach for the movement."
+      ]
     },
     {
-      "question": "What types of cargo can Kenya Tradex support under project logistics?",
-      "answer": "Kenya Tradex supports project logistics for heavy equipment (20-200+ tons), oversized machinery, mining crushers and excavators, wind turbine components, oil and gas infrastructure, transformers, generators, industrial presses, and complete plant relocation."
-    },
-    {
-      "question": "Do you support project cargo moving beyond Kenya?",
-      "answer": "Yes. Kenya Tradex supports project cargo planning for regional delivery into Uganda, Rwanda, Burundi, the Democratic Republic of the Congo, South Sudan, and Tanzania — including major project sites like Turkana (oil fields), Hoima (Uganda oil), Lake Kivu (methane gas), and Lubumbashi (copper/cobalt mining)."
+      "type": "section",
+      "title": "Contact Kenya Tradex",
+      "level": 3,
+      "paragraphs": [
+        "[+254 721 596 259](tel:+254721596259)",
+        "[+254 786 850 801 (WhatsApp)](https://wa.me/254786850801)",
+        "[info@kenyatradex.africa](mailto:info@kenyatradex.africa)",
+        "Mombasa and Nairobi, Kenya"
+      ]
     }
   ],
   "form": {
-    "id": "project-logistics-form",
-    "pageName": "Project Logistics East Africa Inquiry",
-    "title": "Request Kenya Tradex support",
-    "intro": "Share the cargo file basics and Kenya Tradex will respond with the next practical step.",
+    "id": "project-form",
+    "pageName": "Project Logistics Inquiry",
+    "title": "Request a project quote",
+    "intro": "Share the cargo and site details and our team will review the most suitable project logistics approach for the movement.",
     "submitLabel": "Send quote request",
     "successMessage": "Request received. Kenya Tradex will respond shortly.",
     "fields": [
@@ -127,12 +181,222 @@
         "placeholder": "(254) ___ ___ ___"
       },
       {
+        "name": "project_type",
+        "label": "Project type",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Project type *",
+          "Mining Equipment",
+          "Oil & Gas Infrastructure",
+          "Wind Turbine / Renewable Energy",
+          "Industrial Machinery",
+          "Infrastructure / Construction",
+          "Power Generation",
+          "Other complex cargo"
+        ]
+      },
+      {
+        "name": "destination",
+        "label": "Project destination",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Project destination *",
+          "Kenya (Turkana/Nairobi/Mombasa)",
+          "Uganda (Hoima/Kampala)",
+          "Rwanda (Lake Kivu/Kigali)",
+          "Burundi",
+          "DRC (Lubumbashi/Kolwezi)",
+          "South Sudan (Juba/Bentiu)",
+          "Tanzania",
+          "Other"
+        ]
+      },
+      {
         "name": "message",
         "label": "Cargo details",
         "type": "textarea",
-        "placeholder": "Cargo details: type, volume, origin, destination, timing and any document or border requirements. *",
+        "placeholder": "Cargo details: equipment type, dimensions (L x W x H), weight (kg/tonnes), delivery site location, site access conditions, and timeline. *",
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "Quote via WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20project%20logistics%20support%20for%20heavy%20lift%20cargo"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Project Logistics East Africa | Heavy Lift & Oversized Cargo",
+      "og:description": "Project logistics in East Africa for heavy lift cargo, oversized machinery, mining equipment and complex site deliveries via Mombasa.",
+      "og:url": "https://kenyatradex.africa/project-logistics.html",
+      "og:image": "/images/project-logistics-hero.webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Project Logistics East Africa | Heavy Lift & Oversized Cargo",
+      "twitter:description": "Project logistics in East Africa for heavy lift cargo, oversized machinery, mining equipment and complex site deliveries via Mombasa.",
+      "twitter:image": "/images/project-logistics-hero.webp"
+    },
+    "meta": {
+      "author": "Kenya Tradex",
+      "geo.region": "KE",
+      "geo.placename": "Mombasa, Kenya",
+      "geo.position": "-4.0435;39.6682",
+      "ICBM": "-4.0435, 39.6682"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://kenyatradex.africa/#organization",
+        "name": "Kenya Tradex",
+        "alternateName": "Kenya Tradex Logistics",
+        "url": "https://kenyatradex.africa/",
+        "logo": "/images/kenya-tradex-logo.png",
+        "email": "info@kenyatradex.africa",
+        "telephone": "+254721596259",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Kenya"
+          },
+          {
+            "@type": "Country",
+            "name": "Uganda"
+          },
+          {
+            "@type": "Country",
+            "name": "Rwanda"
+          },
+          {
+            "@type": "Country",
+            "name": "Burundi"
+          },
+          {
+            "@type": "Country",
+            "name": "Democratic Republic of the Congo"
+          },
+          {
+            "@type": "Country",
+            "name": "South Sudan"
+          },
+          {
+            "@type": "Country",
+            "name": "Tanzania"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/project-logistics.html#service",
+        "name": "Project Logistics Services in East Africa",
+        "provider": {
+          "@id": "https://kenyatradex.africa/#organization"
+        },
+        "serviceType": [
+          "Project logistics",
+          "Heavy lift cargo (20-200+ tons)",
+          "Oversized cargo transport",
+          "Mining equipment logistics",
+          "Oil & gas logistics",
+          "Wind turbine transport",
+          "Industrial machinery relocation",
+          "Turnkey project management",
+          "Route planning",
+          "Permit coordination"
+        ],
+        "areaServed": [
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan",
+          "Tanzania"
+        ],
+        "description": "Kenya Tradex delivers end-to-end project logistics solutions for heavy lift (20-200+ tons), oversized cargo, mining equipment, wind turbines, oil and gas infrastructure, and industrial plant relocation across East Africa."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is project logistics?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Project logistics involves planning and coordinating the movement of heavy, oversized or operationally complex cargo that requires special handling, route review, timing control and delivery planning for large-scale developments like mining, energy and infrastructure projects."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What types of cargo can Kenya Tradex support under project logistics?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kenya Tradex supports project logistics for heavy equipment (20-200+ tons), oversized machinery, mining crushers and excavators, wind turbine components, oil and gas infrastructure, transformers, generators, industrial presses, and complete plant relocation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you support project cargo moving beyond Kenya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Kenya Tradex supports project cargo planning for regional delivery into Uganda, Rwanda, Burundi, the Democratic Republic of the Congo, South Sudan, and Tanzania — including major project sites like Turkana (oil fields), Hoima (Uganda oil), Lake Kivu (methane gas), and Lubumbashi (copper/cobalt mining)."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Project Logistics",
+            "item": "https://kenyatradex.africa/project-logistics.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.8",
+    "order": 10
   }
 }

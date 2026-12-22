@@ -20,7 +20,7 @@ const credentials = computed(() => site.value?.credentials || ['KRA PIN: P051***
           <div class="grid gap-1 border-t-2 border-[var(--color-brand-red)] pt-3 text-xs font-semibold text-white/65" aria-label="Operating credentials">
             <span v-for="credential in credentials" :key="credential">{{ credential }}</span>
           </div>
-          <p class="font-bold text-white/70">{{ site?.proof || '200+ cargo files handled monthly | Zero cargo-loss record to date' }}</p>
+          <p v-if="site?.proof" class="font-bold text-white/70">{{ site.proof }}</p>
         </div>
         <div class="grid content-start gap-3">
           <h4 class="font-black text-white">Services</h4>
@@ -36,6 +36,7 @@ const credentials = computed(() => site.value?.credentials || ['KRA PIN: P051***
           <a class="inline-flex min-h-11 items-center gap-2 text-white/75 no-underline hover:text-white" :href="`${contact.whatsapp}?text=Track%20BL%20No%3A`" target="_blank" rel="noopener"><Icon class="h-[1.1em] w-[1.1em] shrink-0" name="lucide:crosshair" aria-hidden="true" /> Track cargo by BL</a>
           <a class="inline-flex min-h-11 items-center gap-2 text-white/75 no-underline hover:text-white" href="https://maps.app.goo.gl/FgwAR5uw3TTwHLpTA" target="_blank" rel="noopener"><Icon class="h-[1.1em] w-[1.1em] shrink-0" name="lucide:map" aria-hidden="true" /> Find us on Google Maps</a>
           <a class="inline-flex min-h-11 items-center gap-2 text-white/75 no-underline hover:text-white" :href="`mailto:${contact.email}`"><Icon class="h-[1.1em] w-[1.1em] shrink-0" name="lucide:mail" aria-hidden="true" /> {{ contact.email }}</a>
+          <NuxtLink class="inline-flex min-h-11 items-center gap-2 text-white/75 no-underline hover:text-white" to="/#quote-form"><Icon class="h-[1.1em] w-[1.1em] shrink-0" name="lucide:send" aria-hidden="true" /> Get Quote</NuxtLink>
           <p class="inline-flex gap-2 text-white/70"><Icon class="h-[1.1em] w-[1.1em] shrink-0" name="lucide:map-pin" aria-hidden="true" /> {{ contact.address }}</p>
           <div class="flex gap-3"><a class="inline-flex min-h-11 items-center text-white/75 no-underline hover:text-white" href="/sitemap.xml">Sitemap</a><a class="inline-flex min-h-11 items-center text-white/75 no-underline hover:text-white" href="/robots.txt">Robots.txt</a></div>
         </div>

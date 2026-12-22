@@ -4,95 +4,161 @@
   "title": "KRA Customs Bonds Kenya | CB1, CB1A & CB10 Support",
   "description": "Kenya customs bond support for CB1 perishable release, CB1A project goods, CB10 temporary importation and KRA exemption processing.",
   "canonical": "https://kenyatradex.africa/kra-customs-bonds-cb1-cb1a-cb10-kenya.html",
-  "image": "/images/kra-customs-bonds-hero-1200.jpg",
+  "image": "/images/kra-customs-bonds-hero-1200.webp",
   "hero": {
     "eyebrow": "CB1, CB1A, CB10 and exemption processing",
     "heading": "KRA customs bond support in Kenya for project goods, perishables and temporary importation.",
     "lead": "Kenya Tradex helps importers prepare and coordinate customs security bond files for CB1 provisional release, CB1A project goods, CB10 temporary importation and exemption processing with the right documents, timelines and follow-up discipline.",
-    "image": "/images/kra-customs-bonds-hero-1200.jpg",
+    "paragraphs": [
+      "Updated November 8, 2026 | Technical review: [B. A. Collins](/about.html#founder-expertise) | [Kenya Tradex Customs Team](/about.html#editorial-team) | KIFWA Member No: M2294 | Customs License: CAL/001526/24 | KRA PIN: P051\\*\\*\\*680R"
+    ],
+    "actions": [
+      {
+        "label": "Review bond file on WhatsApp",
+        "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20please%20review%20my%20customs%20bond%20file%20for%20CB1%2C%20CB1A%20or%20CB10",
+        "external": true
+      },
+      {
+        "label": "View customs consultancy",
+        "href": "/customs-consultancy.html"
+      }
+    ],
+    "image": "/images/kra-customs-bonds-hero-1200.webp",
     "imageAlt": "KRA customs bond support for CB1, CB1A and CB10 in Kenya"
   },
-  "related": [
-    { "label": "Customs clearance Kenya", "href": "/customs-clearance-kenya.html" },
-    { "label": "Customs consultancy", "href": "/customs-consultancy.html" },
-    { "label": "Project logistics", "href": "/project-logistics.html" },
-    { "label": "Bonded warehouse Kenya", "href": "/customs-bonded-warehouse-kenya.html" },
-    { "label": "Transit cargo", "href": "/transit-cargo-uganda-rwanda-drc-south-sudan.html" }
-  ],
   "blocks": [
     {
-      "type": "text",
-      "title": "KRA customs bond support in Kenya for project goods, perishables and temporary importation.",
-      "body": "Kenya Tradex helps importers prepare and coordinate customs security bond files for CB1 provisional release, CB1A project goods, CB10 temporary importation and exemption processing with the right documents, timelines and follow-up discipline.",
-      "paragraphs": [
-        "Reviewed July 7, 2026 | KIFWA Member No: M2294 | Customs License: CAL/001526/24 | KRA PIN: P051***680R",
-        "Customs bond and exemption-processing support for importers using CB1, CB1A and CB10 security bonds in Kenya.",
-        "CB1, CB1A, CB10 and exemption processing support for Kenya importers."
-      ]
-    },
-    {
-      "type": "list",
+      "type": "section",
       "title": "Which Kenya customs bond do you need?",
-      "items": [
-        "CB1 security bond: Best fit: perishable items or provisional release where perfection must be completed urgently, commonly within 48 hours depending on the approval conditions.",
-        "Copy of commercial invoice.",
-        "Authority letter from the principal or importer.",
-        "Specimen signature form for the principal and guarantor or surety.",
-        "Urgent follow-up so the file is perfected before the short bond window lapses.",
-        "CB1A project goods bond: Best fit: provisional release of project goods where perfection is expected within the permitted project window, commonly 90 days.",
-        "Copy of project award, approval or exemption-support letter where available.",
-        "Copy of commercial invoice and cargo details.",
-        "Exemption letters or approvals pursued within the bond period.",
-        "CB16 project goods performance bond planning where required to perfect the CB1A position.",
-        "Master list and specimen signature form for the principal and guarantor where applicable.",
-        "CB10 temporary importation bond: Best fit: temporary importation where cargo enters Kenya for an approved temporary purpose and must later be re-exported, regularised or accounted for.",
-        "Authority letter and temporary importation basis.",
-        "Copy of invoice and cargo identification details.",
-        "Area and period of use for project-related temporary importation.",
-        "Bond validity planning, commonly up to one year and extendable where approved.",
-        "Re-export, extension or final accounting follow-up before expiry."
+      "cards": [
+        {
+          "title": "CB1 security bond",
+          "items": [
+            "Copy of commercial invoice.",
+            "Authority letter from the principal or importer.",
+            "Specimen signature form for the principal and guarantor or surety.",
+            "Urgent follow-up so the file is perfected before the short bond window lapses."
+          ],
+          "body": "**Best fit:** perishable items or provisional release where perfection must be completed urgently, commonly within 48 hours depending on the approval conditions."
+        },
+        {
+          "title": "CB1A project goods bond",
+          "items": [
+            "Copy of project award, approval or exemption-support letter where available.",
+            "Copy of commercial invoice and cargo details.",
+            "Exemption letters or approvals pursued within the bond period.",
+            "CB16 project goods performance bond planning where required to perfect the CB1A position.",
+            "Master list and specimen signature form for the principal and guarantor where applicable."
+          ],
+          "body": "**Best fit:** provisional release of project goods where perfection is expected within the permitted project window, commonly 90 days."
+        },
+        {
+          "title": "CB10 temporary importation bond",
+          "items": [
+            "Authority letter and temporary importation basis.",
+            "Copy of invoice and cargo identification details.",
+            "Area and period of use for project-related temporary importation.",
+            "Bond validity planning, commonly up to one year and extendable where approved.",
+            "Re-export, extension or final accounting follow-up before expiry."
+          ],
+          "body": "**Best fit:** temporary importation where cargo enters Kenya for an approved temporary purpose and must later be re-exported, regularised or accounted for."
+        }
       ]
     },
     {
-      "type": "text",
+      "type": "section",
       "title": "Why customs bond files need active management",
-      "body": "KRA describes customs security bonds as legal undertakings that protect customs revenue where a principal must fulfil specific conditions. In practical import work, that means the importer, guarantor, clearing agent and consignee must all understand the bond condition, validity period and proof needed to close, cancel, retire or perfect the file.",
       "paragraphs": [
-        "The risk is not only release delay. Poor follow-up can expose the bond to suspension, enforcement, extra storage cost, project disruption or future clearance difficulty. Kenya Tradex manages the file around the deadline, not only the release date."
+        "KRA describes customs security bonds as legal undertakings that protect customs revenue where a principal must fulfil specific conditions. In practical import work, that means the importer, guarantor, clearing agent and consignee must all understand the bond condition, validity period and proof needed to close, cancel, retire or perfect the file.",
+        "**The risk is not only release delay.** Poor follow-up can expose the bond to suspension, enforcement, extra storage cost, project disruption or future clearance difficulty. Kenya Tradex manages the file around the deadline, not only the release date."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Our KRA customs bond workflow",
+      "cards": [
+        {
+          "title": "Classify the bond need",
+          "body": "We identify whether the cargo is a CB1 urgent provisional-release file, a CB1A project-goods file, or a CB10 temporary-importation file."
+        },
+        {
+          "title": "Build the document pack",
+          "body": "We review the invoice, authority letter, cargo description, project award or master list where applicable, exemption trail, guarantor or surety details and import entry position."
+        },
+        {
+          "title": "Coordinate execution",
+          "body": "We align the principal, guarantor and customs filing requirements so the bond is executed, confirmed and lodged correctly for release consideration."
+        },
+        {
+          "title": "Track perfection or discharge",
+          "body": "We monitor 48-hour, 90-day or one-year timelines and follow up on exemption letters, missing proof, re-export, final accounting, cancellation or discharge before the bond becomes exposed."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "When to contact us early",
+      "level": 3,
       "items": [
-        "Classify the bond need: We identify whether the cargo is a CB1 urgent provisional-release file, a CB1A project-goods file, or a CB10 temporary-importation file.",
-        "Build the document pack: We review the invoice, authority letter, cargo description, project award or master list where applicable, exemption trail, guarantor or surety details and import entry position.",
-        "Coordinate execution: We align the principal, guarantor and customs filing requirements so the bond is executed, confirmed and lodged correctly for release consideration.",
-        "Track perfection or discharge: We monitor 48-hour, 90-day or one-year timelines and follow up on exemption letters, missing proof, re-export, final accounting, cancellation or discharge before the bond becomes exposed.",
         "Project cargo is arriving before exemption approval is complete.",
         "Perishable goods need urgent release consideration.",
         "Temporary equipment is entering Kenya for a project, event, repair or demonstration.",
         "The guarantor needs clear bond wording, specimen signature or execution guidance.",
         "The importer is unsure whether to use CB1, CB1A, CB10 or another customs route."
-      ]
-    },
-    {
-      "type": "list",
-      "title": "CB1, CB1A and CB10 at a glance",
-      "items": [
-        "CB1: Perishable cargo or provisional release requiring urgent perfection. Commonly 48 hours, subject to approval conditions. Invoice, authority letter, guarantor or surety execution details and specimen signature form.",
-        "CB1A: Project goods where provisional release is required while perfection or exemption documentation is completed. Commonly 90 days, subject to the bond approval terms. Project award or approval letter, invoice, master list where applicable, exemption application trail, guarantor details and relevant authority letters.",
-        "CB10: Temporary importation for equipment, project tools, exhibition goods, repairs or cargo intended for later re-export or accounting. Commonly planned up to one year and may be extended where approved. Authority letter, invoice, cargo identification details, temporary importation basis, area and period of use, and re-export or closure plan."
-      ]
-    },
-    {
-      "type": "list",
-      "title": "KRA exemption processing and project-goods release",
-      "body": "For project cargo, donor-funded goods, government-linked imports or qualifying exempt supplies, the bond is often only one part of the file. The importer must also manage the exemption basis, approvals, supporting documents and customs entry treatment.",
-      "paragraphs": [
-        "Kenya Tradex helps clients structure the exemption-processing trail so the CB1A or other security position does not sit open without a realistic path to perfection, cancellation or discharge.",
-        "Important: exemption approval remains with the relevant government authorities. Kenya Tradex supports document review, customs coordination and follow-up, but we do not promise approval where the legal basis, project route or supporting documents are incomplete."
       ],
+      "links": [
+        {
+          "label": "Ask the bond desk",
+          "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20customs%20bond%20advice%20for%20cargo%20arriving%20in%20Kenya",
+          "external": true
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "CB1, CB1A and CB10 at a glance",
+      "table": {
+        "head": [
+          "Bond type",
+          "Typical use",
+          "Common timing",
+          "Documents to prepare"
+        ],
+        "rows": [
+          [
+            "**CB1**",
+            "Perishable cargo or provisional release requiring urgent perfection.",
+            "Commonly 48 hours, subject to approval conditions.",
+            "Invoice, authority letter, guarantor or surety execution details and specimen signature form."
+          ],
+          [
+            "**CB1A**",
+            "Project goods where provisional release is required while perfection or exemption documentation is completed.",
+            "Commonly 90 days, subject to the bond approval terms.",
+            "Project award or approval letter, invoice, master list where applicable, exemption application trail, guarantor details and relevant authority letters."
+          ],
+          [
+            "**CB10**",
+            "Temporary importation for equipment, project tools, exhibition goods, repairs or cargo intended for later re-export or accounting.",
+            "Commonly planned up to one year and may be extended where approved.",
+            "Authority letter, invoice, cargo identification details, temporary importation basis, area and period of use, and re-export or closure plan."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "section",
+      "title": "KRA exemption processing and project-goods release",
+      "paragraphs": [
+        "For project cargo or qualifying exempt supplies, the bond secures an obligation; it does not establish exemption eligibility. See our [customs exemption guidance](/customs-exemption-processing-kenya.html) for the approval route and evidence. This page focuses on security, execution, validity, perfection and discharge.",
+        "Kenya Tradex helps clients structure the exemption-processing trail so the CB1A or other security position does not sit open without a realistic path to perfection, cancellation or discharge.",
+        "**Important:** exemption approval remains with the relevant government authorities. Kenya Tradex supports document review, customs coordination and follow-up, but we do not promise approval where the legal basis, project route or supporting documents are incomplete."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Exemption support includes",
+      "level": 3,
       "items": [
         "Reviewing the exemption basis against the cargo and consignee profile.",
         "Checking invoice, packing, transport and project documents for consistency.",
@@ -104,107 +170,173 @@
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "What strengthens an exemption file",
-      "items": [
-        "Project and authority trail: The exemption file should connect the cargo to the approved project, responsible ministry or agency, project objectives, start and end dates, funding agreement, contract and recommendation route where applicable.",
-        "Master-list discipline: For project goods, the master list should identify quantities, estimated costs and how items will be treated: consumed during the project, transferred to Government on completion, or re-exported by the contractor.",
-        "Shipment-specific proof: After master-list approval, specific exemption applications should be matched to the approved items and supported by import documents such as invoices, packing lists, bills of lading, airway bills or road consignment notes.",
+      "cards": [
+        {
+          "title": "Project and authority trail",
+          "body": "The exemption file should connect the cargo to the approved project, responsible ministry or agency, project objectives, start and end dates, funding agreement, contract and recommendation route where applicable."
+        },
+        {
+          "title": "Master-list discipline",
+          "body": "For project goods, the master list should identify quantities, estimated costs and how items will be treated: consumed during the project, transferred to Government on completion, or re-exported by the contractor."
+        },
+        {
+          "title": "Shipment-specific proof",
+          "body": "After master-list approval, specific exemption applications should be matched to the approved items and supported by import documents such as invoices, packing lists, bills of lading, airway bills or road consignment notes."
+        }
+      ]
+    },
+    {
+      "type": "continued",
+      "paragraphs": [
         "Master-list approval is not the same as automatic shipment clearance. Each shipment still needs proper customs treatment, document matching, bond control and proof that the goods are used, transferred, re-exported or otherwise accounted for as required."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "After release: cancellation, retirement and discharge",
-      "body": "Release under bond is not the end of the customs file. KRA bond procedures also require the importer or clearing agent to account for the transaction and close the exposure through the correct perfection, replenishment, cancellation, retirement or discharge process.",
-      "items": [
-        "CB1 and CB1A perfection: For provisional release files, we track the perfecting entry, exemption document where applicable, package accounting and the deadline attached to the release condition.",
-        "CB10 temporary import closure: For temporary importation, we monitor re-export, extension, regularisation or duty payment for goods not re-exported, with all packages accounted for before expiry.",
-        "C26 and discharge trail: Where required, we help prepare the cancellation or retirement pack, including the C26 cancellation voucher and supporting documents needed for the discharge letter process."
+      "paragraphs": [
+        "Release under bond is not the end of the customs file. KRA bond procedures also require the importer or clearing agent to account for the transaction and close the exposure through the correct perfection, replenishment, cancellation, retirement or discharge process."
+      ],
+      "cards": [
+        {
+          "title": "CB1 and CB1A perfection",
+          "body": "For provisional release files, we track the perfecting entry, exemption document where applicable, package accounting and the deadline attached to the release condition."
+        },
+        {
+          "title": "CB10 temporary import closure",
+          "body": "For temporary importation, we monitor re-export, extension, regularisation or duty payment for goods not re-exported, with all packages accounted for before expiry."
+        },
+        {
+          "title": "C26 and discharge trail",
+          "body": "Where required, we help prepare the cancellation or retirement pack, including the C26 cancellation voucher and supporting documents needed for the discharge letter process."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Why Kenya Tradex is strong for customs bond work",
-      "items": [
-        "Founder-led customs expertise: Kenya Tradex is guided by 23+ years of customs and logistics experience, including former KRA Customs Manager experience and senior clearing and forwarding operations leadership.",
-        "Document-first file control: We focus on the bond condition, deadline, invoice, authority letters, approvals, guarantor execution and customs entry position before release pressure escalates.",
-        "Project and temporary cargo focus: CB1A and CB10 files often involve high-value equipment, project deadlines and regional movement. We plan around release, compliance and closure, not only arrival."
+      "cards": [
+        {
+          "title": "Founder-led customs expertise",
+          "body": "Kenya Tradex is guided by 23+ years of customs and logistics experience, including former KRA Customs Manager experience and senior clearing and forwarding operations leadership."
+        },
+        {
+          "title": "Document-first file control",
+          "body": "We focus on the bond condition, deadline, invoice, authority letters, approvals, guarantor execution and customs entry position before release pressure escalates."
+        },
+        {
+          "title": "Project and temporary cargo focus",
+          "body": "CB1A and CB10 files often involve high-value equipment, project deadlines and regional movement. We plan around release, compliance and closure, not only arrival."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Common mistakes we help importers avoid",
-      "items": [
-        "Starting exemption processing too late: For CB1A project goods, the release may happen before the exemption file is perfected. A late exemption trail can expose the bond as the deadline approaches.",
-        "Confusing master-list approval with clearance: An approved master list supports the exemption route, but shipment-level applications, import documents, entry treatment and bond follow-up still need to be controlled.",
-        "Applying for CB10 after arrival: Temporary importation approval should be secured before the goods are shipped or before they arrive. Applying after arrival may breach KRA conditions and make it difficult or impossible to secure the CB10 bond.",
-        "Shipping outside the project approval: Only goods covered by the approved master list normally qualify for exemption. Additional items or late shipments should be approved through the parent ministry and National Treasury, or supported by a time extension before clearance pressure begins.",
-        "Missing perfection or temporary-import deadlines: Failure to perfect the entry, re-export temporary imports within the granted period, or seek timely extension of the perfection or temporary-importation period can expose the importer to significant fines, penalties and bond enforcement risk under the EACCMA, 2004.",
-        "Mismatched or incomplete records: Authority letters, invoices, entries, bills of lading, exemption certificates, extension approvals and correspondence should match the approved exemption file and be retained for audit, compliance review and bond discharge."
+      "cards": [
+        {
+          "title": "Starting exemption processing too late",
+          "body": "For CB1A project goods, the release may happen before the exemption file is perfected. A late exemption trail can expose the bond as the deadline approaches."
+        },
+        {
+          "title": "Confusing master-list approval with clearance",
+          "body": "An approved master list supports the exemption route, but shipment-level applications, import documents, entry treatment and bond follow-up still need to be controlled."
+        },
+        {
+          "title": "Applying for CB10 after arrival",
+          "body": "Temporary importation approval should be secured before the goods are shipped or before they arrive. Applying after arrival may breach KRA conditions and make it difficult or impossible to secure the CB10 bond."
+        },
+        {
+          "title": "Shipping outside the project approval",
+          "body": "Only goods covered by the approved master list normally qualify for exemption. Additional items or late shipments should be approved through the parent ministry and National Treasury, or supported by a time extension before clearance pressure begins."
+        },
+        {
+          "title": "Missing perfection or temporary-import deadlines",
+          "body": "Failure to perfect the entry, re-export temporary imports within the granted period, or seek timely extension of the perfection or temporary-importation period can expose the importer to significant fines, penalties and bond enforcement risk under the EACCMA, 2004."
+        },
+        {
+          "title": "Mismatched or incomplete records",
+          "body": "Authority letters, invoices, entries, bills of lading, exemption certificates, extension approvals and correspondence should match the approved exemption file and be retained for audit, compliance review and bond discharge."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
+      "title": "Customs bond FAQs",
+      "cards": [
+        {
+          "title": "Can Kenya Tradex advise which bond type applies?",
+          "body": "Yes. We review the cargo purpose, release urgency, consignee profile, project documents and expected closure route to advise whether CB1, CB1A, CB10 or another customs process is more appropriate."
+        },
+        {
+          "title": "What documents should I send first?",
+          "body": "Send the commercial invoice, bill of lading or airway bill if available, authority letter, cargo description, project or approval letter, exemption trail and any communication from KRA or the guarantor."
+        },
+        {
+          "title": "Can you guarantee KRA release under bond?",
+          "body": "No responsible agent should guarantee release. Kenya Tradex can prepare, review and coordinate the file professionally, but release depends on customs approval, document adequacy, cargo status, guarantor execution and applicable agency requirements."
+        },
+        {
+          "title": "Do CB1A project goods always need exemption letters?",
+          "body": "Project-goods files commonly require the principal to pursue the relevant exemption or approval documentation within the permitted period. The exact documents depend on the project, consignee, cargo and legal basis for the exemption."
+        },
+        {
+          "title": "Where does CB16 fit in project goods?",
+          "body": "CB16 is commonly used as a project goods performance bond. Where required, it may perfect the CB1A position after exemption or project approval is in place and helps secure compliance with the approved project-use conditions."
+        },
+        {
+          "title": "Does master-list approval clear the shipment?",
+          "body": "No. The approved master list supports the exemption basis, but shipment-specific exemption processing, import documents, customs entry treatment, bond perfection and package accounting still need to be handled correctly."
+        },
+        {
+          "title": "What happens after release under bond?",
+          "body": "The file must still be perfected, cancelled, retired or discharged depending on the bond condition. That may include a perfecting entry, proof that packages were accounted for, re-export evidence, duty payment for goods not re-exported, a C26 cancellation voucher and the discharge-letter process."
+        },
+        {
+          "title": "Can Kenya Tradex help with bond extensions?",
+          "body": "Yes. We help review the file, identify why an extension is needed, prepare supporting documents and coordinate follow-up before the perfection period or temporary importation period expires."
+        }
+      ]
+    },
+    {
+      "type": "section",
       "title": "Related services for importers",
-      "body": "Customs bonds are often connected to broader customs and cargo work. These pages may help depending on your cargo route.",
+      "paragraphs": [
+        "Customs bonds are often connected to broader customs and cargo work. These pages may help depending on your cargo route."
+      ],
       "items": [
-        "Customs clearance Kenya for import, export and transit clearance support.",
-        "Customs consultancy for duty, classification, exemption and compliance advisory.",
-        "Project logistics for heavy, oversized and project cargo planning.",
-        "Customs bonded warehouse Kenya for bonded storage and release planning.",
-        "Transit cargo for regional movement beyond Kenya.",
+        "[Customs clearance Kenya](/customs-clearance-kenya.html) for import, export and transit clearance support.",
+        "[Customs consultancy](/customs-consultancy.html) for duty, classification, exemption and compliance advisory.",
+        "[Customs exemption processing](/customs-exemption-processing-kenya.html) for returning residents, NCPWD, Pro 1B and Fifth Schedule files.",
+        "[Project logistics](/project-logistics.html) for heavy, oversized and project cargo planning.",
+        "[Customs bonded warehouse Kenya](/customs-bonded-warehouse-kenya.html) for bonded storage and release planning.",
+        "[Transit cargo](/transit-cargo-uganda-rwanda-drc-south-sudan.html) for regional movement beyond Kenya."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Useful official reference",
+      "level": 3,
+      "paragraphs": [
         "KRA's customs-bonds guidance explains bond terminology such as principal, surety or guarantor, custom security bond, bond suspension and reinstatement.",
-        "Read KRA customs bond guidance"
+        "[Read KRA customs bond guidance](https://www.kra.go.ke/individual/importing/learn-about-importation/customs-bonds)"
       ]
     },
     {
-      "type": "text",
+      "type": "section",
       "title": "Need CB1, CB1A, CB10 or exemption-processing support for cargo arriving in Kenya?",
-      "body": "Share the invoice, authority letter, cargo description, project document or temporary importation basis. Kenya Tradex will review the likely bond route and the practical next step."
-    },
-    {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "Yes. We review the cargo purpose, release urgency, consignee profile, project documents and expected closure route to advise whether CB1, CB1A, CB10 or another customs process is more appropriate.",
-        "The file must still be perfected, cancelled, retired or discharged depending on the bond condition. That may include a perfecting entry, proof that packages were accounted for, re-export evidence, duty payment for goods not re-exported, a C26 cancellation voucher and the discharge-letter process.",
-        "Yes. We help review the file, identify why an extension is needed, prepare supporting documents and coordinate follow-up before the perfection period or temporary importation period expires."
+      "paragraphs": [
+        "Share the invoice, authority letter, cargo description, project document or temporary importation basis. Kenya Tradex will review the likely bond route and the practical next step."
+      ],
+      "links": [
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20CB1%2C%20CB1A%2C%20CB10%20or%20exemption%20processing%20support%20for%20Kenya%20imports",
+          "external": true
+        }
       ]
-    }
-  ],
-  "faq": [
-    {
-      "question": "Can Kenya Tradex advise which bond type applies?",
-      "answer": "Yes. Kenya Tradex reviews the cargo purpose, release urgency, consignee profile, project documents and expected closure route to advise whether CB1, CB1A, CB10 or another customs process is more appropriate."
-    },
-    {
-      "question": "What documents should I send first?",
-      "answer": "Send the commercial invoice, bill of lading or airway bill if available, authority letter, cargo description, project or approval letter, exemption trail and any communication from KRA or the guarantor."
-    },
-    {
-      "question": "Can you guarantee KRA release under bond?",
-      "answer": "No responsible agent should guarantee release. Kenya Tradex can prepare, review and coordinate the file professionally, but release depends on customs approval, document adequacy, cargo status, guarantor execution and applicable agency requirements."
-    },
-    {
-      "question": "Do CB1A project goods always need exemption letters?",
-      "answer": "Project-goods files commonly require the principal to pursue the relevant exemption or approval documentation within the permitted period. The exact documents depend on the project, consignee, cargo and legal basis for the exemption."
-    },
-    {
-      "question": "Where does CB16 fit in project goods?",
-      "answer": "CB16 is commonly used as a project goods performance bond. Where required, it may perfect the CB1A position after exemption or project approval is in place and helps secure compliance with the approved project-use conditions."
-    },
-    {
-      "question": "Does master-list approval clear the shipment?",
-      "answer": "No. The approved master list supports the exemption basis, but shipment-specific exemption processing, import documents, customs entry treatment, bond perfection and package accounting still need to be handled correctly."
-    },
-    {
-      "question": "What happens after release under bond?",
-      "answer": "After release, the bond must still be perfected, cancelled, retired or discharged depending on the bond condition. This may involve a perfecting entry, proof that all packages were accounted for, re-export evidence, duty payment for goods not re-exported, a C26 cancellation voucher and documents needed for the discharge letter."
-    },
-    {
-      "question": "Can Kenya Tradex help with bond extensions?",
-      "answer": "Yes. Kenya Tradex can help review the file, identify the reason an extension is needed, prepare the supporting documents and coordinate follow-up before the perfection period or temporary importation period expires. Extension approval remains subject to the relevant customs conditions."
     }
   ],
   "form": {
@@ -215,10 +347,218 @@
     "submitLabel": "Send quote request",
     "successMessage": "Request received. Kenya Tradex will respond shortly.",
     "fields": [
-      { "name": "name", "label": "Full Name", "type": "text", "placeholder": "Full Name *", "required": true },
-      { "name": "email", "label": "Email Address", "type": "email", "placeholder": "Email Address *", "required": true },
-      { "name": "phone", "label": "Phone Number", "type": "tel", "placeholder": "(254) ___ ___ ___" },
-      { "name": "message", "label": "Cargo details", "type": "textarea", "placeholder": "Cargo details: type, volume, origin, destination, timing and any document or border requirements. *", "required": true }
+      {
+        "name": "name",
+        "label": "Full Name",
+        "type": "text",
+        "placeholder": "Full Name *",
+        "required": true
+      },
+      {
+        "name": "email",
+        "label": "Email Address",
+        "type": "email",
+        "placeholder": "Email Address *",
+        "required": true
+      },
+      {
+        "name": "phone",
+        "label": "Phone Number",
+        "type": "tel",
+        "placeholder": "(254) ___ ___ ___"
+      },
+      {
+        "name": "message",
+        "label": "Cargo details",
+        "type": "textarea",
+        "placeholder": "Cargo details: type, volume, origin, destination, timing and any document or border requirements. *",
+        "required": true
+      }
     ]
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "KRA Customs Bonds Kenya | CB1, CB1A & CB10 Support",
+      "og:description": "Kenya customs bond support for CB1 perishable release, CB1A project goods, CB10 temporary importation and KRA exemption processing.",
+      "og:url": "https://kenyatradex.africa/kra-customs-bonds-cb1-cb1a-cb10-kenya.html",
+      "og:image": "https://kenyatradex.africa/images/kra-customs-bonds-hero-1200.webp",
+      "og:image:width": "1200",
+      "og:image:height": "675",
+      "og:image:alt": "KRA customs bond support for CB1, CB1A and CB10 in Kenya"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "KRA Customs Bonds Kenya | CB1, CB1A & CB10 Support",
+      "twitter:description": "Kenya customs bond support for CB1 perishable release, CB1A project goods, CB10 temporary importation and KRA exemption processing.",
+      "twitter:image": "https://kenyatradex.africa/images/kra-customs-bonds-hero-1200.webp",
+      "twitter:image:alt": "KRA customs bond support for CB1, CB1A and CB10 in Kenya"
+    },
+    "meta": {},
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/kra-customs-bonds-cb1-cb1a-cb10-kenya.html#service",
+        "name": "KRA Customs Bonds CB1, CB1A and CB10 Support in Kenya",
+        "url": "https://kenyatradex.africa/kra-customs-bonds-cb1-cb1a-cb10-kenya.html",
+        "image": "https://kenyatradex.africa/images/kra-customs-bonds-hero-1200.webp",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://kenyatradex.africa/#organization",
+          "name": "Kenya Tradex",
+          "identifier": [
+            {
+              "@type": "PropertyValue",
+              "name": "KRA PIN",
+              "value": "P051***680R"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "KIFWA Member Number",
+              "value": "M2294"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Customs License",
+              "value": "CAL/001526/24"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "KPA Number",
+              "value": "10**39"
+            }
+          ]
+        },
+        "areaServed": [
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan",
+          "Tanzania"
+        ],
+        "serviceType": [
+          "Customs bonds",
+          "CB1 security bond",
+          "CB1A project goods bond",
+          "CB10 temporary importation bond",
+          "KRA exemption processing",
+          "Project cargo customs support"
+        ],
+        "description": "Kenya Tradex helps importers prepare and coordinate customs security bond files for CB1 provisional release, CB1A project goods, CB10 temporary importation and exemption processing with the right documents, timelines and follow-up discipline.",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://kenyatradex.africa/kra-customs-bonds-cb1-cb1a-cb10-kenya.html",
+          "reviewedBy": {
+            "@type": "Person",
+            "@id": "https://kenyatradex.africa/about.html#founder-expertise",
+            "name": "B. A. Collins",
+            "url": "https://kenyatradex.africa/about.html#founder-expertise",
+            "jobTitle": "Founder, Kenya Tradex"
+          }
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can Kenya Tradex advise which bond type applies?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We review the cargo purpose, release urgency, consignee profile, project documents and expected closure route to advise whether CB1, CB1A, CB10 or another customs process is more appropriate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What documents should I send first?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Send the commercial invoice, bill of lading or airway bill if available, authority letter, cargo description, project or approval letter, exemption trail and any communication from KRA or the guarantor."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you guarantee KRA release under bond?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No responsible agent should guarantee release. Kenya Tradex can prepare, review and coordinate the file professionally, but release depends on customs approval, document adequacy, cargo status, guarantor execution and applicable agency requirements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do CB1A project goods always need exemption letters?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Project-goods files commonly require the principal to pursue the relevant exemption or approval documentation within the permitted period. The exact documents depend on the project, consignee, cargo and legal basis for the exemption."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where does CB16 fit in project goods?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CB16 is commonly used as a project goods performance bond. Where required, it may perfect the CB1A position after exemption or project approval is in place and helps secure compliance with the approved project-use conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does master-list approval clear the shipment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The approved master list supports the exemption basis, but shipment-specific exemption processing, import documents, customs entry treatment, bond perfection and package accounting still need to be handled correctly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens after release under bond?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The file must still be perfected, cancelled, retired or discharged depending on the bond condition. That may include a perfecting entry, proof that packages were accounted for, re-export evidence, duty payment for goods not re-exported, a C26 cancellation voucher and the discharge-letter process."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can Kenya Tradex help with bond extensions?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We help review the file, identify why an extension is needed, prepare supporting documents and coordinate follow-up before the perfection period or temporary importation period expires."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "KRA Customs Bonds CB1 CB1A CB10",
+            "item": "https://kenyatradex.africa/kra-customs-bonds-cb1-cb1a-cb10-kenya.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.85",
+    "order": 8,
+    "image": "/images/kra-customs-bonds-hero-1200.jpg",
+    "imageTitle": "KRA customs bonds CB1 CB1A and CB10 support by Kenya Tradex"
   }
 }

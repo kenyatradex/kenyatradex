@@ -1,139 +1,174 @@
 {
   "path": "/export-cargo-from-kenya.html",
   "slug": "export-cargo-from-kenya",
-  "title": "Export Cargo from Kenya & East Africa | Export Clearance & Freight",
+  "title": "Export Cargo Kenya & East Africa | Kenya Tradex",
   "description": "Export cargo from Kenya and East Africa with Kenya Tradex. Export customs clearance, documentation, certificates of origin and air, sea or road freight coordination.",
   "canonical": "https://kenyatradex.africa/export-cargo-from-kenya.html",
-  "image": "/images/export-cargo-east-africa-hero.jpg",
+  "image": "/images/export-cargo-east-africa-hero.webp",
   "hero": {
-    "eyebrow": "",
+    "eyebrow": "Export logistics from Kenya and East Africa",
     "heading": "Export cargo from Kenya and East Africa with customs, documents and freight handled clearly.",
     "lead": "Kenya Tradex supports exporters with export customs clearance, certificate of origin coordination, product documentation checks, air freight, sea freight and regional delivery planning from Kenya and the wider East African region to international and regional markets.",
-    "image": "/images/export-cargo-east-africa-hero.jpg",
+    "actions": [
+      {
+        "label": "Request export support",
+        "href": "/#quote-form"
+      },
+      {
+        "label": "WhatsApp export desk",
+        "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20help%20exporting%20cargo%20from%20Kenya%20or%20East%20Africa",
+        "external": true
+      }
+    ],
+    "image": "/images/export-cargo-east-africa-hero.webp",
     "imageAlt": "Export cargo from Kenya and East Africa with customs, documents and freight handled clearly."
   },
   "blocks": [
     {
-      "type": "text",
-      "title": "Export cargo from Kenya and East Africa with customs, documents and freight handled clearly.",
-      "body": "Kenya Tradex supports exporters with export customs clearance, certificate of origin coordination, product documentation checks, air freight, sea freight and regional delivery planning from Kenya and the wider East African region to international and regional markets."
-    },
-    {
-      "type": "list",
+      "type": "section",
       "title": "Export support for Kenyan and East African businesses",
-      "body": "Support for exporters of tea, coffee, nuts, processed foods, flowers and fresh produce where timing, product certificates and destination requirements matter.",
-      "paragraphs": [
-        "Export documentation and freight planning for textiles, packaging, industrial goods, finished products and SEZ or EPZ cargo leaving Kenya or regional production hubs.",
-        "Freight coordination for project cargo, replacement parts, tools, equipment and commercial shipments moving by sea, air or regional road routes."
-      ],
-      "items": [
-        "Agro and fresh produce: Support for exporters of tea, coffee, nuts, processed foods, flowers and fresh produce where timing, product certificates and destination requirements matter.",
-        "Manufactured goods: Export documentation and freight planning for textiles, packaging, industrial goods, finished products and SEZ or EPZ cargo leaving Kenya or regional production hubs.",
-        "Machinery and spares: Freight coordination for project cargo, replacement parts, tools, equipment and commercial shipments moving by sea, air or regional road routes."
+      "cards": [
+        {
+          "title": "Agro and fresh produce",
+          "body": "Support for exporters of tea, coffee, nuts, processed foods, flowers and fresh produce where timing, product certificates and destination requirements matter."
+        },
+        {
+          "title": "Manufactured goods",
+          "body": "Export documentation and freight planning for textiles, packaging, industrial goods, finished products and SEZ or EPZ cargo leaving Kenya or regional production hubs."
+        },
+        {
+          "title": "Machinery and spares",
+          "body": "Freight coordination for project cargo, replacement parts, tools, equipment and commercial shipments moving by sea, air or regional road routes."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Export support across East Africa",
-      "body": "Kenya remains the main logistics anchor through the Port of Mombasa, JKIA and regional corridors, but many export files involve cargo originating from neighbouring East African markets. Kenya Tradex helps coordinate documentation, routing and freight handover where cargo moves from inland producers, regional warehouses or cross-border suppliers into international or regional export channels.",
       "paragraphs": [
-        "Export support through Mombasa, JKIA, Nairobi and Kenyan production zones for air, sea and road shipments.",
-        "Coordination for cargo originating from Uganda, Rwanda, Burundi, Tanzania, DRC or South Sudan where routing, documents and border steps must be aligned.",
-        "Support for exporters selling to regional, Middle East, Europe, Asia and other overseas markets where buyer instructions and shipping deadlines must be clear."
+        "Kenya remains the main logistics anchor through the Port of Mombasa, JKIA and regional corridors, but many export files involve cargo originating from neighbouring East African markets. Kenya Tradex helps coordinate documentation, routing and freight handover where cargo moves from inland producers, regional warehouses or cross-border suppliers into international or regional export channels."
       ],
-      "items": [
-        "Kenya exports: Export support through Mombasa, JKIA, Nairobi and Kenyan production zones for air, sea and road shipments.",
-        "Regional origins: Coordination for cargo originating from Uganda, Rwanda, Burundi, Tanzania, DRC or South Sudan where routing, documents and border steps must be aligned.",
-        "International buyers: Support for exporters selling to regional, Middle East, Europe, Asia and other overseas markets where buyer instructions and shipping deadlines must be clear."
+      "cards": [
+        {
+          "title": "Kenya exports",
+          "body": "Export support through Mombasa, JKIA, Nairobi and Kenyan production zones for air, sea and road shipments."
+        },
+        {
+          "title": "Regional origins",
+          "body": "Coordination for cargo originating from Uganda, Rwanda, Burundi, Tanzania, DRC or South Sudan where routing, documents and border steps must be aligned."
+        },
+        {
+          "title": "International buyers",
+          "body": "Support for exporters selling to regional, Middle East, Europe, Asia and other overseas markets where buyer instructions and shipping deadlines must be clear."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "What Kenya Tradex handles",
-      "body": "Export cargo can move smoothly when the commercial file, customs entry, carrier booking, origin requirements and destination requirements are aligned before cargo is handed over. We help exporters prepare the file early so the shipment does not get slowed down at the point of departure or border movement.",
+      "paragraphs": [
+        "For an illustrative fresh-produce export by air, confirm the buyer's import conditions, applicable product/phytosanitary certificates, packing and temperature requirements, cargo acceptance cut-off and AWB details before dispatch. Invoice, packing list, export entry and handover records must describe the same shipment. This is a planning example, not a client case study."
+      ],
       "items": [
         "Commercial invoice, packing list and cargo description review.",
         "Export customs entry and customs release coordination.",
         "Certificate of Origin and rules-of-origin support where required.",
         "Product-specific permits, inspection or certificates depending on the cargo and destination.",
-        "Air freight, sea freight, road freight and cargo handover planning.",
+        "Air freight, sea freight, road freight and cargo handover planning."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Best for exporters who need",
+      "level": 3,
+      "items": [
         "A practical export clearance partner anchored in Kenya and regional corridors.",
         "Freight booking through JKIA, Mombasa or regional corridors.",
         "Document checks before cargo is dispatched.",
         "Guidance on customs, origin documents and destination requirements."
+      ],
+      "links": [
+        {
+          "label": "Air freight exports",
+          "href": "/air-freight.html"
+        },
+        {
+          "label": "Sea freight exports",
+          "href": "/ocean-freight.html"
+        },
+        {
+          "label": "Regional trade support",
+          "href": "/cross-border-consulting.html"
+        }
       ]
     },
     {
-      "type": "steps",
+      "type": "section",
       "title": "Export clearance process",
-      "steps": [
-        "Review the buyer, cargo and destination. \nWe check the exporter's invoice, packing details, HS code direction, destination country and special requirements before shipment planning is locked.",
-        "Prepare the export customs file. \nThe export entry, supporting documents and any required origin or product certificates are aligned with the shipment and carrier plan.",
-        "Coordinate freight and cargo handover. \nWe plan air, sea or road movement, carrier cut-off times, cargo collection, consolidation, warehouse handling and delivery to the departure point.",
-        "Keep the exporter informed. \nExporters receive practical updates on documentation, release, handover and movement so the buyer relationship stays protected."
-      ]
+      "items": [
+        "**Review the buyer, cargo and destination.**\nWe check the exporter's invoice, packing details, HS code direction, destination country and special requirements before shipment planning is locked.",
+        "**Prepare the export customs file.**\nThe export entry, supporting documents and any required origin or product certificates are aligned with the shipment and carrier plan.",
+        "**Coordinate freight and cargo handover.**\nWe plan air, sea or road movement, carrier cut-off times, cargo collection, consolidation, warehouse handling and delivery to the departure point.",
+        "**Keep the exporter informed.**\nExporters receive practical updates on documentation, release, handover and movement so the buyer relationship stays protected."
+      ],
+      "ordered": true
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Common export problems we help prevent",
-      "body": "Some products and markets require origin, quality, health, phytosanitary or other certificates. These should be checked before cargo reaches the carrier cut-off.",
-      "paragraphs": [
-        "Airline and vessel cut-off times can be unforgiving. Early freight planning protects bookings, buyer timelines and temperature-sensitive cargo.",
-        "Exports by road, air and sea each need different documents, handling and timing. The route should match the product, buyer terms and destination requirements."
-      ],
-      "items": [
-        "Missing certificates: Some products and markets require origin, quality, health, phytosanitary or other certificates. These should be checked before cargo reaches the carrier cut-off.",
-        "Late cargo handover: Airline and vessel cut-off times can be unforgiving. Early freight planning protects bookings, buyer timelines and temperature-sensitive cargo.",
-        "Unclear route planning: Exports by road, air and sea each need different documents, handling and timing. The route should match the product, buyer terms and destination requirements."
+      "cards": [
+        {
+          "title": "Missing certificates",
+          "body": "Some products and markets require origin, quality, health, phytosanitary or other certificates. These should be checked before cargo reaches the carrier cut-off."
+        },
+        {
+          "title": "Late cargo handover",
+          "body": "Airline and vessel cut-off times can be unforgiving. Early freight planning protects bookings, buyer timelines and temperature-sensitive cargo."
+        },
+        {
+          "title": "Unclear route planning",
+          "body": "Exports by road, air and sea each need different documents, handling and timing. The route should match the product, buyer terms and destination requirements."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Export cargo questions",
-      "body": "Common documents include a commercial invoice, packing list, export customs entry, transport document and certificates or permits required by the product or destination market.",
-      "paragraphs": [
-        "Yes. We support air export cargo through JKIA and sea freight exports through Mombasa, including document coordination, cargo handover and freight communication.",
-        "Yes. We support regional export cargo from Kenya, Uganda, Rwanda, Burundi, Tanzania, DRC and South Sudan, with customs and corridor planning depending on origin and destination requirements."
-      ],
-      "items": [
-        "What documents do exporters need?: Common documents include a commercial invoice, packing list, export customs entry, transport document and certificates or permits required by the product or destination market.",
-        "Can you handle exports through JKIA and Mombasa?: Yes. We support air export cargo through JKIA and sea freight exports through Mombasa, including document coordination, cargo handover and freight communication.",
-        "Do you support exports from the rest of East Africa?: Yes. We support regional export cargo from Kenya, Uganda, Rwanda, Burundi, Tanzania, DRC and South Sudan, with customs and corridor planning depending on origin and destination requirements."
+      "cards": [
+        {
+          "title": "What documents do exporters need?",
+          "body": "Common documents include a commercial invoice, packing list, export customs entry, transport document and certificates or permits required by the product or destination market."
+        },
+        {
+          "title": "Can you handle exports through JKIA and Mombasa?",
+          "body": "Yes. We support air export cargo through JKIA and sea freight exports through Mombasa, including document coordination, cargo handover and freight communication."
+        },
+        {
+          "title": "Do you support exports from the rest of East Africa?",
+          "body": "Yes. We support regional export cargo from Kenya, Uganda, Rwanda, Burundi, Tanzania, DRC and South Sudan, with customs and corridor planning depending on origin and destination requirements."
+        }
       ]
     },
     {
-      "type": "text",
+      "type": "section",
       "title": "Related exporter resources",
-      "body": "Exporters may also need clearing and forwarding , SEZ and industrial park logistics , customs consultancy , or regional transit cargo support ."
-    },
-    {
-      "type": "text",
-      "title": "Planning an export shipment from Kenya or East Africa?",
-      "body": "Share the product, origin country, destination, shipment size, preferred mode of transport, buyer deadline and any documents already prepared. Kenya Tradex will help review the export path and next steps."
-    },
-    {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "Review the buyer, cargo and destination. We check the exporter's invoice, packing details, HS code direction, destination country and special requirements before shipment planning is locked.",
-        "Prepare the export customs file. The export entry, supporting documents and any required origin or product certificates are aligned with the shipment and carrier plan.",
-        "Coordinate freight and cargo handover. We plan air, sea or road movement, carrier cut-off times, cargo collection, consolidation, warehouse handling and delivery to the departure point.",
-        "Keep the exporter informed. Exporters receive practical updates on documentation, release, handover and movement so the buyer relationship stays protected."
+      "paragraphs": [
+        "Exporters may also need [clearing and forwarding](/clearing-forwarding.html), [SEZ and industrial park logistics](/special-economic-zone-free-trade-zone-industrial-park.html), [customs consultancy](/customs-consultancy.html), or [regional transit cargo support](/transit-cargo-uganda-rwanda-drc-south-sudan.html)."
       ]
-    }
-  ],
-  "faq": [
-    {
-      "question": "What documents are commonly needed to export cargo from Kenya and East Africa?",
-      "answer": "Common export documents include a commercial invoice, packing list, export customs entry, transport document, certificate of origin where required and product-specific permits or certificates depending on the cargo and destination country."
     },
     {
-      "question": "Can Kenya Tradex support exports from Kenya and the rest of East Africa?",
-      "answer": "Yes. Kenya Tradex supports export cargo from Kenya and regional East African markets moving by air through JKIA and other gateways, by sea through the Port of Mombasa, and by road through regional trade corridors."
-    },
-    {
-      "question": "When should an exporter start preparing customs documentation?",
-      "answer": "Exporters should start before cargo is packed or dispatched where possible. Early review helps confirm the buyer details, HS code, destination requirements, permits, certificate of origin needs and freight booking deadlines."
+      "type": "section",
+      "title": "Planning an export shipment from Kenya or East Africa?",
+      "paragraphs": [
+        "Share the product, origin country, destination, shipment size, preferred mode of transport, buyer deadline and any documents already prepared. Kenya Tradex will help review the export path and next steps."
+      ],
+      "links": [
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20export%20cargo%20support%20from%20Kenya%20or%20East%20Africa",
+          "external": true
+        }
+      ]
     }
   ],
   "form": {
@@ -172,5 +207,114 @@
         "required": true
       }
     ]
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Export Cargo Kenya & East Africa | Kenya Tradex",
+      "og:description": "Export cargo from Kenya and East Africa with Kenya Tradex. Export customs clearance, documentation, certificates of origin and air, sea or road freight coordination.",
+      "og:url": "https://kenyatradex.africa/export-cargo-from-kenya.html",
+      "og:image": "https://kenyatradex.africa/images/export-cargo-east-africa-hero.webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Export Cargo Kenya & East Africa | Kenya Tradex",
+      "twitter:description": "Export cargo from Kenya and East Africa with Kenya Tradex. Export customs clearance, documentation, certificates of origin and air, sea or road freight coordination.",
+      "twitter:image": "https://kenyatradex.africa/images/export-cargo-east-africa-hero.webp"
+    },
+    "meta": {},
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/export-cargo-from-kenya.html#service",
+        "name": "Export Cargo from Kenya and East Africa",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://kenyatradex.africa/#organization",
+          "name": "Kenya Tradex"
+        },
+        "image": "https://kenyatradex.africa/images/export-cargo-east-africa-hero.webp",
+        "areaServed": [
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan",
+          "Tanzania"
+        ],
+        "serviceType": [
+          "Export customs clearance",
+          "Export documentation",
+          "Freight forwarding",
+          "Certificate of origin support",
+          "Air freight exports",
+          "Sea freight exports",
+          "Road freight exports",
+          "Regional export logistics"
+        ],
+        "description": "Kenya Tradex supports exporters with export customs clearance, certificate of origin coordination, product documentation checks, air freight, sea freight and regional delivery planning from Kenya and the wider East African region to international and regional markets."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What documents do exporters need?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Common documents include a commercial invoice, packing list, export customs entry, transport document and certificates or permits required by the product or destination market."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you handle exports through JKIA and Mombasa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We support air export cargo through JKIA and sea freight exports through Mombasa, including document coordination, cargo handover and freight communication."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you support exports from the rest of East Africa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We support regional export cargo from Kenya, Uganda, Rwanda, Burundi, Tanzania, DRC and South Sudan, with customs and corridor planning depending on origin and destination requirements."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Export Cargo from Kenya and East Africa",
+            "item": "https://kenyatradex.africa/export-cargo-from-kenya.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.85",
+    "order": 13,
+    "image": "/images/export-cargo-east-africa-hero.jpg",
+    "imageTitle": "Export cargo from Kenya and East Africa with customs clearance and freight forwarding by Kenya Tradex"
   }
 }

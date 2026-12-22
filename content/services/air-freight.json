@@ -1,133 +1,216 @@
 {
   "path": "/air-freight.html",
   "slug": "air-freight",
-  "title": "Air Freight Kenya | JKIA & Moi Airport Cargo Clearance",
-  "description": "Air freight and airport cargo clearance in Kenya through JKIA Nairobi and Moi International Airport Mombasa for urgent imports.",
+  "title": "Air Freight Kenya | Nairobi & Mombasa Air Cargo",
+  "description": "Air freight through JKIA Nairobi and Mombasa: cargo booking, chargeable-weight quotes, customs coordination and onward delivery, subject to flight availability.",
   "canonical": "https://kenyatradex.africa/air-freight.html",
-  "image": "/images/air-freight-hero.jpg",
+  "image": "/images/air-freight-hero.webp",
   "hero": {
-    "heading": "Air Freight Kenya | JKIA & Moi Airport Cargo Clearance",
-    "lead": "Kenya Tradex supports air cargo movements through Jomo Kenyatta International Airport (JKIA) in Nairobi and Moi International Airport (MBA) in Mombasa for businesses that need faster shipment planning than ocean freight can provide. Air freight is commonly used for urgent cargo, higher-value goods, time-sensitive commercial shipments and products that require shorter transit windows. We partner with major international airlines including Emirates, Qatar Airways, Ethiopian Airlines, Kenya Airways, and Cargolux for competitive rates and reliable schedules.",
-    "image": "/images/air-freight-hero.jpg",
-    "imageAlt": "Air Freight Kenya | JKIA & Moi Airport Cargo Clearance"
+    "eyebrow": "JKIA Nairobi & Moi International Mombasa",
+    "heading": "Air freight from Nairobi and Mombasa with lane-specific booking and delivery planning.",
+    "lead": "Kenya Tradex coordinates international air freight through Jomo Kenyatta International Airport (JKIA) and Moi International Airport (MBA), including cargo booking, customs documentation and onward delivery. Flight availability, cargo acceptance and release requirements determine each shipment's timeline.",
+    "paragraphs": [
+      "**Updated November 8, 2026** | Published by [Kenya Tradex Logistics Team](/about.html#editorial-team)"
+    ],
+    "actions": [
+      {
+        "label": "Request an air freight quote",
+        "href": "#quote-form"
+      },
+      {
+        "label": "Learn more",
+        "href": "#details"
+      }
+    ],
+    "image": "/images/air-freight-hero.webp",
+    "imageAlt": "Cargo aircraft on tarmac - international air freight from Nairobi (JKIA) and Mombasa (MBA)"
   },
   "blocks": [
     {
-      "type": "list",
+      "type": "continued",
+      "paragraphs": [
+        "Licensed clearing agents",
+        "KIFWA members",
+        "JKIA & MBA hubs",
+        "Lane-specific timing",
+        "Related services: [Customs Clearance](/clearing-forwarding.html) | [JKIA Air Cargo Clearance](/jkia-air-cargo-clearance.html) | [Ocean Freight](/ocean-freight.html) | [Shipping from China](/shipping-from-china.html) | [Vehicle Import](/vehicle-import-to-kenya.html)"
+      ]
+    },
+    {
+      "type": "section",
       "title": "International air freight for urgent and time-sensitive cargo",
-      "body": "Kenya Tradex supports air cargo movements through Jomo Kenyatta International Airport (JKIA) in Nairobi and Moi International Airport (MBA) in Mombasa for businesses that need faster shipment planning than ocean freight can provide. Air freight is commonly used for urgent cargo, higher-value goods, time-sensitive commercial shipments and products that require shorter transit windows. We partner with major international airlines including Emirates, Qatar Airways, Ethiopian Airlines, Kenya Airways, and Cargolux for competitive rates and reliable schedules.",
-      "items": [
-        "International air freight: Support for airport-to-airport and onward delivery cargo movements through JKIA Nairobi and MBA Mombasa.",
-        "Urgent cargo planning (24-48hr delivery): Practical support for shipments that need faster movement and tighter timing.",
-        "Customs coordination: Documentation and cargo processing support linked to export and import requirements.",
-        "Door-to-door support: Delivery planning for cargo moving beyond the airport arrival point.",
-        "Temperature-controlled (Reefer) cargo: For pharmaceuticals, perishables, and fresh produce.",
-        "Dangerous goods (DG) handling: Certified for hazardous materials with proper documentation.",
-        "Real-time shipment tracking: Full visibility from pickup to delivery."
+      "id": "details",
+      "paragraphs": [
+        "Kenya Tradex supports cargo booking through **JKIA Nairobi** and **Moi International Airport Mombasa** for urgent commercial shipments. Carrier options may include Emirates, Qatar Airways, Ethiopian Airlines, Kenya Airways or Cargolux, subject to the route, space and cargo acceptance; these are booking options, not a claim of formal airline partnership. Share package count, packed dimensions, gross weight, commodity, cargo-ready date, origin and destination so the quote can compare actual and volumetric weight. The higher normally determines chargeable weight; confirm the carrier's divisor, minimum charge and handling surcharges before booking."
+      ],
+      "cards": [
+        {
+          "title": "By lane",
+          "body": "Transit estimate"
+        },
+        {
+          "title": "2",
+          "body": "Airport Hubs (JKIA, MBA)"
+        },
+        {
+          "title": "AWB",
+          "body": "Milestone updates"
+        },
+        {
+          "title": "Global",
+          "body": "Routes on request"
+        }
       ]
     },
     {
-      "type": "text",
-      "title": "Air freight transit times from Kenya",
-      "body": "*Transit times are estimates and depend on flight schedules, customs processing, and destination airport. Contact us for exact timelines for your specific shipment."
+      "type": "continued",
+      "items": [
+        "**International air freight:** Support for airport-to-airport and onward delivery cargo movements through JKIA Nairobi and MBA Mombasa.",
+        "**Urgent cargo planning:** Confirm the booked flight, cargo acceptance cut-off and whether the quoted timeline ends at airport arrival, handler availability or final delivery.",
+        "**Customs coordination:** Documentation and cargo processing support linked to export and import requirements.",
+        "**Door-to-door support:** Delivery planning for cargo moving beyond the airport arrival point.",
+        "**Temperature-sensitive cargo:** Confirm the temperature range, packaging, handler storage and onward cold-chain arrangements before acceptance.",
+        "**Dangerous goods assessment:** Provide the safety data sheet and applicable UN number; carriage depends on classification, packing, required declarations and airline acceptance. No hazardous-material certification is implied.",
+        "**Shipment updates:** Airway Bill and carrier or handler milestones inform progress; update availability varies by airline and handling stage."
+      ]
     },
     {
-      "type": "list",
+      "type": "continued",
+      "paragraphs": [
+        "EmiratesQatar AirwaysEthiopian AirlinesKenya AirwaysCargolux"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Air freight timing by destination",
+      "cards": [
+        {
+          "title": "DXB",
+          "body": "Dubai\nConfirm flight and acceptance"
+        },
+        {
+          "title": "LHR",
+          "body": "London\nConfirm connections"
+        },
+        {
+          "title": "JFK",
+          "body": "New York\nConfirm connections"
+        },
+        {
+          "title": "CAN",
+          "body": "Guangzhou\nConfirm routing"
+        }
+      ]
+    },
+    {
+      "type": "continued",
+      "paragraphs": [
+        "A 24–48-hour estimate for a Nairobi (JKIA)–Dubai (DXB) booking, if available, means scheduled airport-to-airport transit from departure to arrival, not a worldwide or door-to-door guarantee. Origin acceptance, screening, connections, destination customs, handler release and delivery add time. Confirm the itinerary and milestone in the quote."
+      ]
+    },
+    {
+      "type": "section",
       "title": "Moi International Airport cargo support in Mombasa",
-      "body": "For cargo moving through Moi International Airport (MBA) , Kenya Tradex supports importers and exporters who need practical cargo clearance, air freight documentation and onward delivery planning. Kenya Tradex is not the airport operator, but we can help with the freight and customs steps around a commercial shipment.",
+      "paragraphs": [
+        "For cargo moving through **Moi International Airport (MBA)**, Kenya Tradex supports importers and exporters who need practical cargo clearance, air freight documentation and onward delivery planning. Kenya Tradex is not the airport operator, but we can help with the freight and customs steps around a commercial shipment."
+      ],
       "items": [
-        "Airport cargo guidance: We help clients understand what cargo details, Airway Bill information and consignee documents are needed before asking for release support.",
-        "Mombasa air freight support: Useful for urgent imports, samples, spare parts, perishables and commercial shipments entering through MBA.",
-        "Transparent contact intent: If you need Kenya Tradex cargo clearance help, use the quote form or WhatsApp link on this page. If you need the airport authority directly, confirm the official contact through the airport operator."
+        "**Airport cargo guidance:** We help clients understand what cargo details, Airway Bill information and consignee documents are needed before asking for release support.",
+        "**Mombasa air freight support:** Useful for urgent imports, samples, spare parts, perishables and commercial shipments entering through MBA.",
+        "**Transparent contact intent:** If you need Kenya Tradex cargo clearance help, use the quote form or WhatsApp link on this page. If you need the airport authority directly, confirm the official contact through the airport operator."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Air freight destinations supported from Kenya",
-      "body": "Kenya Tradex supports air cargo coordination for shipments moving through JKIA Nairobi and MBA Mombasa into regional and international markets:",
+      "paragraphs": [
+        "Kenya Tradex supports air cargo coordination for shipments moving through JKIA Nairobi and MBA Mombasa into regional and international markets:"
+      ],
       "items": [
-        "Middle East: Dubai (DXB), Abu Dhabi (AUH), Doha (DOH), Jeddah (JED)",
-        "Asia: China (Guangzhou - CAN, Shanghai - PVG, Beijing - PEK), India (Mumbai - BOM, Delhi - DEL), Singapore (SIN)",
-        "Europe: United Kingdom (London - LHR), Germany (Frankfurt - FRA), Netherlands (Amsterdam - AMS), Belgium (Brussels - BRU)",
-        "North America: United States (New York - JFK, Atlanta - ATL, Chicago - ORD)",
-        "Africa: South Africa (Johannesburg - JNB), Nigeria (Lagos - LOS), Ghana (Accra - ACC)"
+        "**Middle East:** Dubai (DXB), Abu Dhabi (AUH), Doha (DOH), Jeddah (JED)",
+        "**Asia:** China (Guangzhou - CAN, Shanghai - PVG, Beijing - PEK), India (Mumbai - BOM, Delhi - DEL), Singapore (SIN)",
+        "**Europe:** United Kingdom (London - LHR), Germany (Frankfurt - FRA), Netherlands (Amsterdam - AMS), Belgium (Brussels - BRU)",
+        "**North America:** United States (New York - JFK, Atlanta - ATL, Chicago - ORD)",
+        "**Africa:** South Africa (Johannesburg - JNB), Nigeria (Lagos - LOS), Ghana (Accra - ACC)"
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Commodities commonly moved by air",
       "items": [
-        "Fresh produce and flowers: Kenyan avocados, vegetables, roses to Europe & Middle East — temperature-controlled available.",
-        "Pharmaceutical and healthcare cargo: Temperature-controlled medicines, vaccines, and medical supplies.",
-        "Electronics and higher-value goods: Cargo needing faster transit and closer handling.",
-        "Industrial parts and components: Air freight can help when replacement or production parts are time-sensitive.",
-        "Textiles & Apparel: Fashion and fabric exports to global markets."
+        "**Fresh produce and flowers:** Kenyan avocados, vegetables, roses to Europe & Middle East — temperature-controlled available.",
+        "**Pharmaceutical and healthcare cargo:** Temperature-controlled medicines, vaccines, and medical supplies.",
+        "**Electronics and higher-value goods:** Cargo needing faster transit and closer handling.",
+        "**Industrial parts and components:** Air freight can help when replacement or production parts are time-sensitive.",
+        "**Textiles & Apparel:** Fashion and fabric exports to global markets."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "How the air freight process works",
       "items": [
-        "Step 1: Request a quote with cargo details, dimensions, weight, origin and destination.",
-        "Step 2: We book space with airline and provide flight schedule.",
-        "Step 3: Airway bill preparation and customs clearance coordination.",
-        "Step 4: Real-time tracking during transit.",
-        "Step 5: Door-to-door delivery at destination."
+        "**Step 1:** Request a quote with cargo details, dimensions, weight, origin and destination.",
+        "**Step 2:** Confirm chargeable weight, Incoterms, rate validity, carrier acceptance, flight routing and cargo cut-off before booking.",
+        "**Step 3:** Prepare the Airway Bill and customs file; exporters can review our [export documentation and cargo handover guidance](/export-cargo-from-kenya.html).",
+        "**Step 4:** Check departure, arrival and handler availability against carrier updates.",
+        "**Step 5:** Coordinate collection after release and onward delivery where included; see [JKIA arrival and handler release requirements](/jkia-air-cargo-clearance.html) for Nairobi imports."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Air freight questions",
-      "items": [
-        "How fast is air freight from Nairobi to Dubai? \nAir freight from Nairobi (JKIA) to Dubai (DXB) typically takes 24-48 hours including customs clearance. Kenya Tradex handles the entire process for fast delivery.",
-        "What airports do you ship from in Kenya? \nWe operate from Jomo Kenyatta International Airport (JKIA) in Nairobi and Moi International Airport (MBA) in Mombasa, with connections to all major international destinations.",
-        "What types of cargo can be shipped via air freight? \nWe handle time-sensitive goods, pharmaceuticals, perishables, electronics, documents, samples, and high-value cargo. Temperature-controlled and dangerous goods options are available.",
-        "Which airlines do you partner with for air freight? \nKenya Tradex partners with major international airlines including Emirates, Qatar Airways, Ethiopian Airlines, Kenya Airways, and Cargolux for competitive rates and reliable schedules.",
-        "How do I get an air freight quote from Kenya? \nContact Kenya Tradex with your cargo details including type, weight, dimensions, origin (Nairobi JKIA or Mombasa MBA), destination, and timeline. We provide competitive air freight rates within hours."
+      "id": "faq",
+      "faq": [
+        {
+          "question": "How fast is air freight from Nairobi to Dubai?",
+          "answer": "Where a booking offers 24–48 hours, confirm that this means scheduled JKIA–DXB airport-to-airport transit from departure to arrival. Acceptance, screening, customs, handler release and final delivery are separate; timing depends on the confirmed flight and cargo acceptance."
+        },
+        {
+          "question": "What airports do you ship from in Kenya?",
+          "answer": "We coordinate shipments through JKIA Nairobi and Moi International Airport Mombasa. Available destinations and connections depend on the airline, cargo type and confirmed booking."
+        },
+        {
+          "question": "What types of cargo can be shipped via air freight?",
+          "answer": "Options include commercial goods, samples, spare parts, electronics and perishables. Pharmaceuticals, temperature-sensitive cargo and dangerous goods require handling checks and airline acceptance before booking."
+        },
+        {
+          "question": "Which airline options can you check for air freight?",
+          "answer": "Carrier options may include Emirates, Qatar Airways, Ethiopian Airlines, Kenya Airways and Cargolux, depending on route, space and cargo acceptance. This does not imply a formal airline partnership."
+        },
+        {
+          "question": "How do I get an air freight quote from Kenya?",
+          "answer": "Share commodity, package count, packed dimensions, gross weight, cargo-ready date, origin, destination, Incoterms and required arrival date. Confirm chargeable weight, minimum charges, surcharges and the quoted delivery milestone before booking."
+        }
+      ]
+    }
+  ],
+  "sidebar": [
+    {
+      "type": "section",
+      "title": "Request an air freight quote",
+      "level": 3,
+      "id": "quote-form",
+      "paragraphs": [
+        "Share the shipment details and our team will review the most suitable air cargo option."
       ]
     },
     {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "How fast is air freight from Nairobi to Dubai? Air freight from Nairobi (JKIA) to Dubai (DXB) typically takes 24-48 hours including customs clearance. Kenya Tradex handles the entire process for fast delivery.",
-        "What airports do you ship from in Kenya? We operate from Jomo Kenyatta International Airport (JKIA) in Nairobi and Moi International Airport (MBA) in Mombasa, with connections to all major international destinations.",
-        "What types of cargo can be shipped via air freight? We handle time-sensitive goods, pharmaceuticals, perishables, electronics, documents, samples, and high-value cargo. Temperature-controlled and dangerous goods options are available.",
-        "Which airlines do you partner with for air freight? Kenya Tradex partners with major international airlines including Emirates, Qatar Airways, Ethiopian Airlines, Kenya Airways, and Cargolux for competitive rates and reliable schedules.",
-        "How do I get an air freight quote from Kenya? Contact Kenya Tradex with your cargo details including type, weight, dimensions, origin (Nairobi JKIA or Mombasa MBA), destination, and timeline. We provide competitive air freight rates within hours.",
-        "Request an air freight quote",
-        "Share the shipment details and our team will review the most suitable air cargo option.",
+      "type": "section",
+      "title": "Contact Kenya Tradex",
+      "level": 3,
+      "paragraphs": [
+        "[+254 721 596 259](tel:+254721596259)",
+        "[+254 786 850 801 (WhatsApp)](https://wa.me/254786850801)",
+        "[info@kenyatradex.africa](mailto:info@kenyatradex.africa)",
         "Nairobi (JKIA) & Mombasa (MBA), Kenya"
       ]
     }
   ],
-  "faq": [
-    {
-      "question": "How fast is air freight from Nairobi to Dubai?",
-      "answer": "Air freight from Nairobi (JKIA) to Dubai (DXB) typically takes 24-48 hours including customs clearance. Kenya Tradex handles the entire process for fast delivery."
-    },
-    {
-      "question": "What airports do you ship from in Kenya?",
-      "answer": "We operate from Jomo Kenyatta International Airport (JKIA) in Nairobi and Moi International Airport (MBA) in Mombasa, with connections to all major international destinations."
-    },
-    {
-      "question": "What types of cargo can be shipped via air freight?",
-      "answer": "We handle time-sensitive goods, pharmaceuticals, perishables, electronics, documents, samples, and high-value cargo. Temperature-controlled and dangerous goods options are available."
-    },
-    {
-      "question": "Which airlines do you partner with for air freight?",
-      "answer": "Kenya Tradex partners with major international airlines including Emirates, Qatar Airways, Ethiopian Airlines, Kenya Airways, and Cargolux for competitive rates and reliable schedules."
-    },
-    {
-      "question": "How do I get an air freight quote from Kenya?",
-      "answer": "Contact Kenya Tradex with your cargo details including type, weight, dimensions, origin (Nairobi JKIA or Mombasa MBA), destination, and timeline. We provide competitive air freight rates within hours."
-    }
-  ],
   "form": {
-    "id": "air-freight-form",
-    "pageName": "Air Freight Kenya Inquiry",
-    "title": "Request Kenya Tradex support",
-    "intro": "Share the cargo file basics and Kenya Tradex will respond with the next practical step.",
+    "id": "air-form",
+    "pageName": "Air Freight Inquiry",
+    "title": "Request an air freight quote",
+    "intro": "Share the shipment details and our team will review the most suitable air cargo option.",
     "submitLabel": "Send quote request",
     "successMessage": "Request received. Kenya Tradex will respond shortly.",
     "fields": [
@@ -152,12 +235,206 @@
         "placeholder": "(254) ___ ___ ___"
       },
       {
+        "name": "origin",
+        "label": "Origin airport",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Origin airport *",
+          "Nairobi (JKIA)",
+          "Mombasa (MBA)",
+          "Other"
+        ]
+      },
+      {
+        "name": "destination",
+        "label": "Destination market",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Destination market *",
+          "Dubai (DXB), UAE",
+          "China (Guangzhou/CAN)",
+          "India (Mumbai/BOM)",
+          "United Kingdom (London/LHR)",
+          "Germany (Frankfurt/FRA)",
+          "Netherlands (Amsterdam/AMS)",
+          "United States (New York/JFK)",
+          "South Africa (Johannesburg/JNB)",
+          "Other"
+        ]
+      },
+      {
         "name": "message",
         "label": "Cargo details",
         "type": "textarea",
-        "placeholder": "Cargo details: type, volume, origin, destination, timing and any document or border requirements. *",
+        "placeholder": "Cargo details: type, weight (kg), dimensions, urgency, destination and any special handling requirements (temperature-controlled, dangerous goods, etc.). *",
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "Quote via WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20an%20air%20freight%20quote%20from%20Kenya"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Air Freight Kenya | Nairobi & Mombasa Air Cargo",
+      "og:description": "Air freight through JKIA Nairobi and Mombasa: cargo booking, chargeable-weight quotes, customs coordination and onward delivery, subject to flight availability.",
+      "og:url": "https://kenyatradex.africa/air-freight.html",
+      "og:image": "/images/air-freight-hero.webp",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:locale": "en_KE"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Air Freight Kenya | Nairobi & Mombasa Air Cargo",
+      "twitter:description": "Air freight through JKIA Nairobi and Mombasa: cargo booking, chargeable-weight quotes, customs coordination and onward delivery, subject to flight availability."
+    },
+    "meta": {
+      "author": "Kenya Tradex",
+      "geo.region": "KE",
+      "geo.placename": "Nairobi, Kenya",
+      "geo.position": "-1.2921;36.8219",
+      "ICBM": "-1.2921, 36.8219"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://kenyatradex.africa/#organization",
+        "name": "Kenya Tradex",
+        "url": "https://kenyatradex.africa/",
+        "logo": "/images/kenya-tradex-logo.png",
+        "email": "info@kenyatradex.africa",
+        "telephone": "+254721596259",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/air-freight.html#service",
+        "name": "International Air Freight Services from Nairobi and Mombasa",
+        "provider": {
+          "@id": "https://kenyatradex.africa/#organization"
+        },
+        "serviceType": [
+          "Air freight",
+          "International air cargo",
+          "Urgent cargo handling",
+          "Customs clearance",
+          "Airport-to-airport freight",
+          "Door-to-door delivery support",
+          "Temperature-controlled cargo",
+          "Dangerous goods handling"
+        ],
+        "areaServed": [
+          "Kenya",
+          "United Arab Emirates (Dubai - DXB)",
+          "China (Guangzhou - CAN, Shanghai - PVG)",
+          "India (Mumbai - BOM)",
+          "United Kingdom (London - LHR)",
+          "Germany (Frankfurt - FRA)",
+          "Netherlands (Amsterdam - AMS)",
+          "United States (New York - JFK)",
+          "South Africa (Johannesburg - JNB)"
+        ],
+        "description": "Kenya Tradex coordinates international air freight through Jomo Kenyatta International Airport (JKIA) and Moi International Airport (MBA), including cargo booking, customs documentation and onward delivery. Flight availability, cargo acceptance and release requirements determine each shipment's timeline."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How fast is air freight from Nairobi to Dubai?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Where a booking offers 24–48 hours, confirm that this means scheduled JKIA–DXB airport-to-airport transit from departure to arrival. Acceptance, screening, customs, handler release and final delivery are separate; timing depends on the confirmed flight and cargo acceptance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What airports do you ship from in Kenya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We coordinate shipments through JKIA Nairobi and Moi International Airport Mombasa. Available destinations and connections depend on the airline, cargo type and confirmed booking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What types of cargo can be shipped via air freight?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Options include commercial goods, samples, spare parts, electronics and perishables. Pharmaceuticals, temperature-sensitive cargo and dangerous goods require handling checks and airline acceptance before booking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which airline options can you check for air freight?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Carrier options may include Emirates, Qatar Airways, Ethiopian Airlines, Kenya Airways and Cargolux, depending on route, space and cargo acceptance. This does not imply a formal airline partnership."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get an air freight quote from Kenya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Share commodity, package count, packed dimensions, gross weight, cargo-ready date, origin, destination, Incoterms and required arrival date. Confirm chargeable weight, minimum charges, surcharges and the quoted delivery milestone before booking."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Air Freight",
+            "item": "https://kenyatradex.africa/air-freight.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.9",
+    "order": 3
   }
 }

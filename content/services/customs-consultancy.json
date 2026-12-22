@@ -1,166 +1,290 @@
 {
   "path": "/customs-consultancy.html",
   "slug": "customs-consultancy",
-  "title": "Customs Consultancy Kenya | Duty & Compliance Advisory | Kenya Tradex",
-  "description": "Customs consultancy in Kenya for KRA compliance, tariff classification, duty planning, rules of origin and post-clearance support.",
+  "title": "Customs Consultancy Kenya | Duty & Compliance",
+  "description": "Customs consultancy in Kenya: HS classification review, duty exposure, document-gap checks and KRA query support for importers, exporters and manufacturers.",
   "canonical": "https://kenyatradex.africa/customs-consultancy.html",
-  "image": "/images/customs-hero.jpg",
+  "image": "/images/customs-hero.webp",
   "hero": {
-    "eyebrow": "",
+    "eyebrow": "Licensed Customs Advisors | KRA & EAC Compliance",
     "heading": "Customs consultancy in Kenya for tariff classification, duty planning and KRA compliance.",
     "lead": "Kenya Tradex provides customs consultancy for importers, exporters and manufacturers that need accurate tariff classification, rules-of-origin guidance, duty planning, post-clearance audit support and compliant documentation for Kenya and East African trade lanes.",
-    "image": "/images/customs-hero.jpg",
-    "imageAlt": "Customs consultancy in Kenya for tariff classification, duty planning and KRA compliance."
+    "paragraphs": [
+      "**Updated November 8, 2026** | Published by [Kenya Tradex Customs Team](/about.html#editorial-team)"
+    ],
+    "actions": [
+      {
+        "label": "Request a consultation",
+        "href": "#quote-form"
+      },
+      {
+        "label": "Learn more",
+        "href": "#details"
+      }
+    ],
+    "image": "/images/customs-hero.webp",
+    "imageAlt": "Customs consultancy and trade compliance support in Kenya - KRA and EAC regulations"
   },
+  "contents": [
+    {
+      "label": "Our services",
+      "href": "#services"
+    },
+    {
+      "label": "Founder expertise",
+      "href": "#expertise"
+    },
+    {
+      "label": "Who benefits",
+      "href": "#benefits"
+    },
+    {
+      "label": "EAC duty rates",
+      "href": "#rates"
+    },
+    {
+      "label": "Common mistakes",
+      "href": "#mistakes"
+    },
+    {
+      "label": "Regional advisory",
+      "href": "#countries"
+    },
+    {
+      "label": "How it works",
+      "href": "#process"
+    },
+    {
+      "label": "FAQs",
+      "href": "#faq"
+    }
+  ],
   "blocks": [
     {
-      "type": "text",
-      "title": "Customs consultancy in Kenya for tariff classification, duty planning and KRA compliance.",
-      "body": "Kenya Tradex provides customs consultancy for importers, exporters and manufacturers that need accurate tariff classification, rules-of-origin guidance, duty planning, post-clearance audit support and compliant documentation for Kenya and East African trade lanes.",
+      "type": "continued",
       "paragraphs": [
-        "Updated April 20, 2026 | Reviewed by Kenya Tradex customs team"
+        "KRA compliant",
+        "EAC regulations",
+        "23+ years expertise",
+        "Duty optimization",
+        "Related services: [Clearing & Forwarding](/clearing-forwarding.html) | [Import Duty Calculator](/import-duty-calculator.html) | [KRA Customs Bonds CB1/CB1A/CB10](/kra-customs-bonds-cb1-cb1a-cb10-kenya.html) | [Customs Exemption Processing](/customs-exemption-processing-kenya.html) | [Shipping from China](/shipping-from-china.html) | [Ocean Freight](/ocean-freight.html) | [Import Duty Guide](/blog/kenya-import-duty-rates-2026.html)"
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Duty reduction, tariff classification and compliance support",
-      "body": "With 23+ years of customs and logistics expertise behind the company, Kenya Tradex helps businesses classify goods correctly, review duty exposure, apply preferential origin rules, prepare documentation and respond to customs queries before they become expensive delays or penalties.",
-      "items": [
-        "Tariff Classification & HS Code Advisory – Correct classification to avoid penalties and overpayment",
-        "Duty Drawback & Remission Applications – Recover duties on re-exported goods",
-        "VAT Suspension & Exemption Guidance – Legal cash flow relief for qualifying imports",
-        "Rules of Origin for EAC Preferential Rates – Maximize duty savings under EAC protocols",
-        "Post-Clearance Audit Support – Prepare for and respond to KRA audits",
-        "Customs Bond Management – Transit bonds, warehousing bonds, and duty deferment",
-        "Import/Export Licensing & Documentation – Complete compliance packages including IDF, Form C, and Certificates of Origin"
-      ]
-    },
-    {
-      "type": "list",
-      "title": "Founder-led customs advisory experience",
-      "body": "Customs consultancy requires judgment that goes beyond filling forms. Kenya Tradex brings founder-led experience from customs administration, multinational logistics operations and clearing and forwarding management, supported by advanced training in customs law, policy, administration and business management.",
-      "items": [
-        "Former KRA Customs Manager - practical understanding of customs administration, controls and compliance expectations.",
-        "Former AGL Customs Support Services Manager - customs support leadership in a regional logistics environment.",
-        "Former AGL C&F Operations Manager - operational clearing and forwarding experience across release, documentation and coordination workflows.",
-        "Master's in Customs Law, Policy and Administration plus MBA training - customs advisory grounded in both compliance and commercial decision-making."
-      ]
-    },
-    {
-      "type": "list",
-      "title": "Who Benefits from Our Customs Consultancy?",
-      "items": [
-        "Manufacturers – Raw material import optimization and duty remission",
-        "Importers & Exporters – End-to-end customs compliance and cost reduction",
-        "Freight Forwarders & Clearing Agents – Technical backup for complex classifications",
-        "Trading Companies – EAC market entry and trade route optimization"
-      ]
-    },
-    {
-      "type": "text",
-      "title": "EAC Common External Tariff (CET) Duty Rates",
-      "body": "The East African Community applies a common tariff structure for imports from outside the EAC. Below are the standard duty rates by product category:",
+      "id": "services",
       "paragraphs": [
-        "Additional charges: VAT (16%), IDF fee (3.5% of CIF), and RDL (2% of CIF). Contact us for product-specific duty rates."
+        "With **23+ years of customs and logistics expertise** behind the company, Kenya Tradex helps businesses review classification, valuation, duty exposure and customs queries. The agreed advisory scope can include a classification note, duty breakdown, document-gap checklist or KRA response pack. For trade-agreement eligibility and export-market planning, see [cross-border trade consulting](/cross-border-consulting.html)."
+      ],
+      "cards": [
+        {
+          "title": "23+",
+          "body": "Years Expertise"
+        },
+        {
+          "title": "100%",
+          "body": "Compliance Focus"
+        },
+        {
+          "title": "7",
+          "body": "Countries Served"
+        },
+        {
+          "title": "File",
+          "body": "Specific Advice"
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "continued",
+      "items": [
+        "**Tariff Classification & HS Code Advisory** – Review specifications, composition and use; record the classification basis and any need for an authority ruling.",
+        "**Duty Drawback & Remission Applications** – Check the legal basis, import/export trail, deadlines and supporting evidence before an application.",
+        "**VAT Suspension & Exemption Guidance** – Identify applicable relief conditions and documents; approval is not automatic.",
+        "**Rules of Origin Review** – Check product and production evidence against the applicable origin rule, rather than relying only on the shipping country.",
+        "**Post-Clearance Audit Support** – Reconcile entries, invoices, valuation and origin records into a query-response pack.",
+        "**Customs Bond Management** – Review the security condition, deadline and evidence needed for perfection or discharge.",
+        "**Import/Export Documentation** – Prepare a cargo-specific checklist covering declarations, permits, transport documents and origin evidence where applicable."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Founder-led customs advisory experience",
+      "id": "expertise",
+      "paragraphs": [
+        "Customs consultancy requires judgment that goes beyond filling forms. [B. A. Collins, Founder, Kenya Tradex](/about.html#founder-expertise), brings experience from customs administration, multinational logistics operations and clearing and forwarding management, supported by a Master's in Customs Law, Policy & Administration and a Master's in Business Management."
+      ],
+      "items": [
+        "**Former KRA Customs Manager** - practical understanding of customs administration, controls and compliance expectations.",
+        "**Former AGL Customs Support Services Manager** - customs support leadership in a regional logistics environment.",
+        "**Former AGL C&F Operations Manager** - operational clearing and forwarding experience across release, documentation and coordination workflows.",
+        "**Master's in Customs Law, Policy & Administration and Master's in Business Management** - customs advisory grounded in both compliance and commercial decision-making."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Who Benefits from Our Customs Consultancy?",
+      "id": "benefits",
+      "paragraphs": [
+        "Manufacturers",
+        "Importers & Exporters",
+        "Freight Forwarders",
+        "Trading Companies"
+      ],
+      "items": [
+        "**Manufacturers** – Raw material import optimization and duty remission",
+        "**Importers & Exporters** – End-to-end customs compliance and cost reduction",
+        "**Freight Forwarders & Clearing Agents** – Technical backup for complex classifications",
+        "**Trading Companies** – EAC market entry and trade route optimization"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "EAC Common External Tariff (CET) Duty Rates",
+      "id": "rates",
+      "paragraphs": [
+        "The East African Community applies a common tariff structure for imports from outside the EAC. The main bands below are a guide, not a product-specific quotation: the HS tariff line, sensitive-item provisions and current country measures determine the applicable rate."
+      ],
+      "table": {
+        "head": [
+          "Tariff band",
+          "Duty Rate",
+          "Classification check"
+        ],
+        "rows": [
+          [
+            "Zero-rate band",
+            "0%",
+            "Only tariff lines assigned to the zero-rate band"
+          ],
+          [
+            "Lower-rate band",
+            "10%",
+            "Confirm the exact HS tariff line"
+          ],
+          [
+            "Standard band",
+            "25%",
+            "Confirm the exact HS tariff line"
+          ],
+          [
+            "Higher-rate band",
+            "35%",
+            "Sensitive items or specific measures may differ"
+          ],
+          [
+            "Qualifying EAC-origin Goods",
+            "0% where origin conditions are met",
+            "Product-specific origin rule and valid origin evidence required"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "continued",
+      "paragraphs": [
+        "**Additional charges:** the standard VAT rate is 16%; IDF is 2.5% of CIF and RDL is 2% of CIF where applicable. VAT uses its statutory tax base, not CIF alone; excise, exemptions and other charges depend on the goods. The [Kenya import duty calculator](/import-duty-calculator.html) provides preliminary estimates, not a customs assessment; confirm the written rates and product-specific treatment before payment."
+      ]
+    },
+    {
+      "type": "section",
       "title": "Common Customs Mistakes and How to Avoid Them",
+      "id": "mistakes",
       "items": [
-        "Incorrect HS Code Classification – Can lead to overpayment (if higher duty rate) or penalties (if underpaid). Solution: Engage customs experts to verify classifications before shipment.",
-        "Missing EAC Certificate of Origin – Paying 25-35% duty instead of 0% on EAC-origin goods. Solution: Obtain valid Certificates of Origin from authorized bodies.",
-        "Incomplete Commercial Invoices – Leads to clearance delays and potential penalties. Solution: Ensure invoices include full product descriptions, unit values, and total CIF value.",
-        "Not Claiming Duty Drawback – Leaving money on the table when re-exporting goods. Solution: Apply for duty drawback within 12 months of export.",
-        "Poor Documentation for Post-Clearance Audits – Risk of penalties if records are incomplete. Solution: Maintain organized import/export records for at least 5 years."
+        "**Incorrect HS Code Classification** – Can lead to overpayment (if higher duty rate) or penalties (if underpaid). **Solution:** Engage customs experts to verify classifications before shipment.",
+        "**Unsupported EAC Origin Claim** – A shipping address or certificate alone does not establish eligibility. **Solution:** Check the product-specific origin rule, production evidence and valid certificate before claiming preference.",
+        "**Incomplete Commercial Invoices** – Leads to clearance delays and potential penalties. **Solution:** Ensure invoices include full product descriptions, unit values, and total CIF value.",
+        "**Missing a Drawback Review** – Re-export does not automatically create a refund. **Solution:** Check eligibility, import/export evidence and the applicable filing deadline before applying.",
+        "**Poor Documentation for Post-Clearance Audits** – Risk of penalties if records are incomplete. **Solution:** Maintain organized import/export records for at least 5 years."
       ]
     },
     {
-      "type": "list",
-      "title": "EAC Countries We Serve",
+      "type": "section",
+      "title": "Regional customs advisory scope",
+      "id": "countries",
       "items": [
-        "Kenya: KRA customs procedures, import duties, VAT, and compliance",
-        "Uganda: URA customs clearance and transit bond management",
-        "Rwanda: RRA trade regulations and EAC preferential rates",
-        "Burundi: OBR customs procedures and transit coordination",
-        "DRC: DGDA customs clearance and transit bond expertise",
-        "South Sudan: SSRA customs and overland transit solutions",
-        "Tanzania: TRA customs procedures for cross-border trade"
+        "**Kenya:** KRA customs procedures, import duties, VAT, and compliance",
+        "**Uganda:** URA customs clearance and transit bond management",
+        "**Rwanda:** RRA trade regulations and EAC preferential rates",
+        "**Burundi:** OBR customs procedures and transit coordination",
+        "**DRC:** DGDA customs clearance and transit bond expertise",
+        "**South Sudan:** SSRA customs and overland transit solutions",
+        "**Tanzania:** TRA customs procedures for cross-border trade"
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "How the customs consultancy process works",
+      "id": "process",
       "items": [
-        "Step 1: Initial assessment of your customs compliance status",
-        "Step 2: Detailed analysis of tariff classification and duty exposure",
-        "Step 3: Identification of duty savings opportunities (drawback, exemptions, rules of origin)",
-        "Step 4: Documentation preparation and submission to KRA (IDF, Form C, Certificate of Origin)",
-        "Step 5: Ongoing compliance monitoring and audit support"
+        "**Step 1:** Share product specifications, invoices, available entries and the customs query or shipment plan; define the issue and evidence gaps.",
+        "**Step 2:** Review the HS code, customs valuation basis and applicable duties and levies, recording assumptions and unresolved questions.",
+        "**Step 3:** Check whether drawback, remission, exemptions or origin preferences apply, and identify the evidence, deadlines and approvals needed.",
+        "**Step 4:** Prepare the agreed classification note, duty breakdown, document-gap checklist or KRA response pack; coordinate submissions where instructed.",
+        "**Step 5:** Track outstanding customs questions, record corrections and retain the evidence needed for later compliance review or audit."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Customs consultancy questions",
-      "items": [
-        "What is customs consultancy and why do I need it? \nCustoms consultancy helps businesses navigate complex import/export regulations, minimize duties legally, avoid penalties, and ensure compliance with KRA and EAC customs laws. Kenya Tradex provides expert advisory to reduce costs and clearance delays.",
-        "How can I reduce import duties legally in Kenya? \nYou can reduce import duties through proper tariff classification, utilizing EAC rules of origin for preferential rates, applying for duty drawback on re-exports, and securing VAT suspensions or exemptions. Kenya Tradex guides you through all these legal mechanisms.",
-        "What is a post-clearance audit and how can you help? \nA post-clearance audit is when KRA reviews past import declarations for compliance. Kenya Tradex helps you prepare documentation, respond to audit queries, correct errors, and minimize potential penalties or additional duty assessments.",
-        "What documents are required for customs clearance in Kenya? \nKey documents include Import Declaration Form (IDF), Bill of Lading or Airway Bill, Commercial Invoice, Packing List, Certificate of Origin (for EAC preferential rates), and Form C. Kenya Tradex handles all documentation for seamless clearance.",
-        "How much does customs consultancy cost in Kenya? \nCustoms consultancy fees vary based on the scope of work. Kenya Tradex offers flexible engagement models: hourly advisory, project-based fixed fees, or retainer agreements for ongoing compliance. Contact us for a tailored quote based on your specific needs.",
-        "How long does customs clearance take at Mombasa port? \nCustoms clearance at Mombasa port typically takes 24-72 hours depending on cargo type, documentation completeness, and inspection requirements. Our consultancy helps ensure documentation is correct upfront to avoid delays."
-      ]
-    },
-    {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "Related services: Clearing & Forwarding | Import Duty Calculator | KRA Customs Bonds CB1/CB1A/CB10 | Shipping from China | Ocean Freight | Import Duty Guide",
-        "Unprocessed agricultural products, minerals, crude oil",
-        "Basic chemicals, processed agricultural products",
-        "Components, parts, industrial supplies",
-        "Electronics, household items, clothing",
-        "0% (with valid Certificate of Origin)",
-        "Goods manufactured within EAC partner states",
-        "What is customs consultancy and why do I need it? Customs consultancy helps businesses navigate complex import/export regulations, minimize duties legally, avoid penalties, and ensure compliance with KRA and EAC customs laws. Kenya Tradex provides expert advisory to reduce costs and clearance delays.",
-        "How can I reduce import duties legally in Kenya? You can reduce import duties through proper tariff classification, utilizing EAC rules of origin for preferential rates, applying for duty drawback on re-exports, and securing VAT suspensions or exemptions. Kenya Tradex guides you through all these legal mechanisms.",
-        "What is a post-clearance audit and how can you help? A post-clearance audit is when KRA reviews past import declarations for compliance. Kenya Tradex helps you prepare documentation, respond to audit queries, correct errors, and minimize potential penalties or additional duty assessments.",
-        "What documents are required for customs clearance in Kenya? Key documents include Import Declaration Form (IDF), Bill of Lading or Airway Bill, Commercial Invoice, Packing List, Certificate of Origin (for EAC preferential rates), and Form C. Kenya Tradex handles all documentation for seamless clearance.",
-        "How much does customs consultancy cost in Kenya? Customs consultancy fees vary based on the scope of work. Kenya Tradex offers flexible engagement models: hourly advisory, project-based fixed fees, or retainer agreements for ongoing compliance. Contact us for a tailored quote based on your specific needs.",
-        "How long does customs clearance take at Mombasa port? Customs clearance at Mombasa port typically takes 24-72 hours depending on cargo type, documentation completeness, and inspection requirements. Our consultancy helps ensure documentation is correct upfront to avoid delays.",
-        "Request a customs consultation",
-        "Describe your customs or trade compliance issue. We respond within 24 hours ."
+      "id": "faq",
+      "faq": [
+        {
+          "question": "What is customs consultancy and why do I need it?",
+          "answer": "Customs consultancy reviews classification, valuation, duty exposure and document gaps before an entry or customs response. The agreed scope can include a classification note, duty breakdown, document checklist or response pack; customs decisions remain with KRA."
+        },
+        {
+          "question": "How can I reduce import duties legally in Kenya?",
+          "answer": "Start with the correct HS classification and customs value, then assess whether origin preferences, drawback, remission or an exemption legally applies. Relief is not automatic: the goods, supporting evidence, deadlines and authority approvals must meet the relevant conditions."
+        },
+        {
+          "question": "What is a post-clearance audit and how can you help?",
+          "answer": "A post-clearance audit is KRA's review of past declarations and supporting records. Kenya Tradex can help reconcile entries, invoices, valuation and origin evidence, identify gaps and prepare responses. Findings and any assessments remain with KRA."
+        },
+        {
+          "question": "What documents are required for customs clearance in Kenya?",
+          "answer": "Start with the commercial invoice, packing list, bill of lading or airway bill, importer details and available permits. IDF, customs declarations, origin evidence and approvals depend on the cargo and customs regime; we identify the applicable document gaps."
+        },
+        {
+          "question": "How much does customs consultancy cost in Kenya?",
+          "answer": "Fees depend on the products, number of entries, records available and advisory scope. Share the issue and documents so Kenya Tradex can define the deliverables and provide a tailored quote."
+        },
+        {
+          "question": "How long does customs clearance take at Mombasa port?",
+          "answer": "Timing depends on document readiness, payment, inspection, agency approvals and cargo release status. A shipment-specific estimate should distinguish customs processing from port or CFS release and onward delivery; no universal clearance time is guaranteed."
+        }
       ]
     }
   ],
-  "faq": [
+  "sidebar": [
     {
-      "question": "What is customs consultancy and why do I need it?",
-      "answer": "Customs consultancy helps businesses navigate complex import/export regulations, minimize duties legally, avoid penalties, and ensure compliance with KRA and EAC customs laws. Kenya Tradex provides expert advisory to reduce costs and clearance delays."
+      "type": "section",
+      "title": "Request a customs consultation",
+      "level": 3,
+      "id": "quote-form",
+      "paragraphs": [
+        "Describe your customs or trade compliance issue. We respond within **24 hours**."
+      ]
     },
     {
-      "question": "How can I reduce import duties legally in Kenya?",
-      "answer": "You can reduce import duties through proper tariff classification, utilizing EAC rules of origin for preferential rates, applying for duty drawback on re-exports, and securing VAT suspensions or exemptions. Kenya Tradex guides you through all these legal mechanisms."
-    },
-    {
-      "question": "What is a post-clearance audit and how can you help?",
-      "answer": "A post-clearance audit is when KRA reviews past import declarations for compliance. Kenya Tradex helps you prepare documentation, respond to audit queries, correct errors, and minimize potential penalties or additional duty assessments."
-    },
-    {
-      "question": "What documents are required for customs clearance in Kenya?",
-      "answer": "Key documents include Import Declaration Form (IDF), Bill of Lading or Airway Bill, Commercial Invoice, Packing List, Certificate of Origin (for EAC preferential rates), and Form C. Kenya Tradex handles all documentation for seamless clearance."
-    },
-    {
-      "question": "How much does customs consultancy cost in Kenya?",
-      "answer": "Customs consultancy fees vary based on the scope of work. Kenya Tradex offers flexible engagement models: hourly advisory, project-based fixed fees, or retainer agreements for ongoing compliance. Contact us for a tailored quote based on your specific needs."
+      "type": "section",
+      "title": "Contact Kenya Tradex",
+      "level": 3,
+      "paragraphs": [
+        "[+254 721 596 259](tel:+254721596259)",
+        "[+254 786 850 801 (WhatsApp)](https://wa.me/254786850801)",
+        "[info@kenyatradex.africa](mailto:info@kenyatradex.africa)",
+        "Mombasa and Nairobi, Kenya"
+      ]
     }
   ],
   "form": {
-    "id": "customs-consultancy-form",
-    "pageName": "Customs Consultancy Kenya Inquiry",
-    "title": "Request Kenya Tradex support",
-    "intro": "Share the cargo file basics and Kenya Tradex will respond with the next practical step.",
-    "submitLabel": "Send quote request",
+    "id": "customs-form",
+    "pageName": "Customs Consultancy Inquiry",
+    "title": "Request a customs consultation",
+    "intro": "Describe your customs or trade compliance issue. We respond within 24 hours.",
+    "submitLabel": "Send request",
     "successMessage": "Request received. Kenya Tradex will respond shortly.",
     "fields": [
       {
@@ -184,12 +308,260 @@
         "placeholder": "(254) ___ ___ ___"
       },
       {
+        "name": "service_interest",
+        "label": "Consultancy need",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Consultancy need *",
+          "Tariff Classification / HS Code Advisory",
+          "Duty Drawback / Refund Application",
+          "VAT Suspension / Exemption Guidance",
+          "Rules of Origin / EAC Preferential Rates",
+          "Post-Clearance Audit Support",
+          "Customs Bond Management",
+          "General Compliance Review"
+        ]
+      },
+      {
+        "name": "country",
+        "label": "Primary country of operation",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Primary country of operation *",
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan",
+          "Tanzania",
+          "Tanzania",
+          "Other"
+        ]
+      },
+      {
         "name": "message",
         "label": "Cargo details",
         "type": "textarea",
-        "placeholder": "Cargo details: type, volume, origin, destination, timing and any document or border requirements. *",
+        "placeholder": "Describe your customs/trade issue, products involved (including HS codes if known), and specific questions you need reviewed. *",
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "Consult via WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20customs%20consultancy%20support"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Customs Consultancy Kenya | Duty & Compliance",
+      "og:description": "Customs consultancy in Kenya: HS classification review, duty exposure, document-gap checks and KRA query support for importers, exporters and manufacturers.",
+      "og:url": "https://kenyatradex.africa/customs-consultancy.html",
+      "og:image": "/images/customs-hero.webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Customs Consultancy Kenya | Duty & Compliance",
+      "twitter:description": "Customs consultancy in Kenya: HS classification review, duty exposure, document-gap checks and KRA query support for importers, exporters and manufacturers.",
+      "twitter:image": "/images/customs-hero.webp"
+    },
+    "article": {
+      "article:modified_time": "2026-11-08"
+    },
+    "meta": {
+      "author": "Kenya Tradex",
+      "geo.region": "KE",
+      "geo.placename": "Mombasa, Kenya",
+      "geo.position": "-4.0435;39.6682",
+      "ICBM": "-4.0435, 39.6682"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://kenyatradex.africa/#organization",
+        "name": "Kenya Tradex",
+        "alternateName": "Kenya Tradex Logistics",
+        "logo": "/images/kenya-tradex-logo.png",
+        "email": "info@kenyatradex.africa",
+        "telephone": "+254721596259",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Kenya"
+          },
+          {
+            "@type": "Country",
+            "name": "Uganda"
+          },
+          {
+            "@type": "Country",
+            "name": "Rwanda"
+          },
+          {
+            "@type": "Country",
+            "name": "Burundi"
+          },
+          {
+            "@type": "Country",
+            "name": "Democratic Republic of the Congo"
+          },
+          {
+            "@type": "Country",
+            "name": "South Sudan"
+          },
+          {
+            "@type": "Country",
+            "name": "Tanzania"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/customs-consultancy.html#service",
+        "name": "Customs Consultancy Services in Kenya",
+        "provider": {
+          "@id": "https://kenyatradex.africa/#organization"
+        },
+        "serviceType": [
+          "Customs consultancy",
+          "KRA compliance",
+          "EAC trade regulations",
+          "Tariff classification",
+          "Duty drawback",
+          "VAT suspension",
+          "Rules of origin",
+          "Post-clearance audit support",
+          "Customs bond management",
+          "Regional trade advisory"
+        ],
+        "areaServed": [
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan",
+          "Tanzania"
+        ],
+        "description": "Kenya Tradex provides customs consultancy for importers, exporters and manufacturers that need accurate tariff classification, rules-of-origin guidance, duty planning, post-clearance audit support and compliant documentation for Kenya and East African trade lanes."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is customs consultancy and why do I need it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Customs consultancy reviews classification, valuation, duty exposure and document gaps before an entry or customs response. The agreed scope can include a classification note, duty breakdown, document checklist or response pack; customs decisions remain with KRA."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I reduce import duties legally in Kenya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Start with the correct HS classification and customs value, then assess whether origin preferences, drawback, remission or an exemption legally applies. Relief is not automatic: the goods, supporting evidence, deadlines and authority approvals must meet the relevant conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a post-clearance audit and how can you help?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A post-clearance audit is KRA's review of past declarations and supporting records. Kenya Tradex can help reconcile entries, invoices, valuation and origin evidence, identify gaps and prepare responses. Findings and any assessments remain with KRA."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What documents are required for customs clearance in Kenya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Start with the commercial invoice, packing list, bill of lading or airway bill, importer details and available permits. IDF, customs declarations, origin evidence and approvals depend on the cargo and customs regime; we identify the applicable document gaps."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does customs consultancy cost in Kenya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fees depend on the products, number of entries, records available and advisory scope. Share the issue and documents so Kenya Tradex can define the deliverables and provide a tailored quote."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does customs clearance take at Mombasa port?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Timing depends on document readiness, payment, inspection, agency approvals and cargo release status. A shipment-specific estimate should distinguish customs processing from port or CFS release and onward delivery; no universal clearance time is guaranteed."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://kenyatradex.africa/customs-consultancy.html#webpage",
+        "url": "https://kenyatradex.africa/customs-consultancy.html",
+        "name": "Customs Consultancy Kenya | Duty & Compliance",
+        "dateModified": "2026-11-08",
+        "mainEntity": {
+          "@id": "https://kenyatradex.africa/customs-consultancy.html#service"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Customs Consultancy",
+            "item": "https://kenyatradex.africa/customs-consultancy.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.8",
+    "order": 7
   }
 }

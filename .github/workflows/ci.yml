@@ -163,6 +163,25 @@ jobs:
           fi
           exit "$status"
 
+      - name: SEO baseline
+        run: |
+          set -o pipefail
+          mkdir -p "$RUNNER_TEMP/failed-step-logs"
+          log="$RUNNER_TEMP/seo-baseline.log"
+
+          NITRO_PORT=4310 node .output/server/index.mjs > "$RUNNER_TEMP/seo-server.log" 2>&1 &
+          server=$!
+          for _ in $(seq 1 30); do curl -sf -o /dev/null http://127.0.0.1:4310/ && break; sleep 1; done
+
+          pnpm run validate:baseline 2>&1 | tee "$log"
+
+          status=${PIPESTATUS[0]}
+          kill "$server"
+          if [ "$status" -ne 0 ]; then
+            cp "$log" "$RUNNER_TEMP/seo-server.log" "$RUNNER_TEMP/failed-step-logs/"
+          fi
+          exit "$status"
+
       - name: Docker build smoke test
         run: |
           set -o pipefail

@@ -1,185 +1,345 @@
 {
   "path": "/",
-  "title": "Kenya Tradex: Freight Forwarding, Customs Clearance & Logistics in Kenya",
-  "blocks": [
+  "slug": "home",
+  "title": "Freight Forwarding & Customs Clearance Kenya | Kenya Tradex",
+  "description": "Freight forwarding, customs clearance and regional logistics from Mombasa and Nairobi for Kenya, Uganda, Rwanda, DRC and South Sudan.",
+  "canonical": "https://kenyatradex.africa/",
+  "image": "/images/home-hero-poster.webp",
+  "hero": {
+    "eyebrow": "Mombasa & Nairobi Freight Coordination",
+    "heading": "Freight forwarding and customs clearance for East African trade.",
+    "lead": "Kenya Tradex provides freight forwarding, customs clearance, warehousing and onward delivery for cargo moving through Port of Mombasa, Nairobi and major East African trade corridors. We support importers, exporters, manufacturers and project teams shipping into or out of Kenya, Uganda, Rwanda, Burundi, DRC, South Sudan and Tanzania.",
+    "paragraphs": [
+      "**Updated November 8, 2026** | [Kenya Tradex Customs & Logistics Team](/about.html#editorial-team)"
+    ],
+    "items": [
+      "**Ocean, air & road freight** FCL, LCL and urgent cargo solutions",
+      "**Customs clearance support** Import, export and transit documentation",
+      "**Regional delivery** Kenya, Uganda, Rwanda, Burundi, DRC, South Sudan and Tanzania"
+    ],
+    "actions": [
+      {
+        "label": "Get freight quote on WhatsApp",
+        "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20a%20freight%20quote%20for%20cargo%20from%20%5Borigin%5D%20to%20%5Bdestination%5D",
+        "external": true
+      },
+      {
+        "label": "Track cargo by BL",
+        "href": "https://wa.me/254786850801?text=Track%20BL%20No%3A",
+        "external": true
+      },
+      {
+        "label": "Quote Mombasa to Kampala",
+        "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20quote%201x20ft%20container%20from%20Mombasa%20to%20Kampala",
+        "external": true
+      },
+      {
+        "label": "Track cargo by BL No.",
+        "href": "https://wa.me/254786850801?text=Track%20BL%20No%3A",
+        "external": true
+      },
+      {
+        "label": "Estimate import duty",
+        "href": "/import-duty-calculator.html"
+      }
+    ],
+    "image": "/images/home-hero-poster.webp",
+    "imageAlt": ""
+  },
+  "heroBlocks": [
     {
-      "type": "list",
+      "type": "section",
       "title": "Why businesses choose Kenya Tradex",
-      "body": "Kenya Tradex provides freight forwarding, customs clearance, warehousing and onward delivery for cargo moving through Port of Mombasa, Nairobi and major East African trade corridors. We support importers, exporters, manufacturers and project teams shipping into Kenya, Uganda, Rwanda, Burundi, DRC, South Sudan and Tanzania.",
-      "paragraphs": [
-        "Updated June 11, 2026 | Reviewed by Kenya Tradex logistics team"
-      ],
       "items": [
-        "Ocean, air & road freight FCL, LCL and urgent cargo solutions",
-        "Customs clearance support Import, export and transit documentation",
-        "Regional delivery Kenya, Uganda, Rwanda, Burundi, DRC, South Sudan and Tanzania",
         "Single-partner coordination across forwarding, clearance, warehousing & delivery",
-        "Built around Port of Mombasa, Nairobi and Jomo Kenyatta International Airport",
+        "Built around Port of Mombasa, Nairobi ICD and Jomo Kenyatta International Airport",
         "Responsive quoting for commercial cargo, project logistics & cross-border moves"
-      ]
-    },
-    {
-      "type": "list",
-      "body": "KIFWA Member No: M2294\nCustoms License: CAL/001526/24\nKPA No. 10**39",
-      "paragraphs": [
-        "Founder-led customs and logistics experience behind the operating approach",
-        "Cargo files handled through port, airport and regional workflows",
-        "No cargo-loss record to date across handled consignments"
       ],
-      "items": [
-        "KIFWA Member No: M2294\nCustoms License: CAL/001526/24\nKPA No. 10**39",
-        "Founder-led customs and logistics experience behind the operating approach",
-        "Cargo files handled through port, airport and regional workflows",
-        "No cargo-loss record to date across handled consignments"
-      ]
-    },
-    {
-      "type": "text",
-      "title": "Customs and logistics judgment built from 23+ years in the field",
-      "body": "Kenya Tradex is led by senior customs and logistics experience across tax authority, multinational logistics and clearing and forwarding operations. That background helps clients approach cargo movement with stronger compliance, clearer landed-cost planning and fewer avoidable delays."
-    },
-    {
-      "type": "list",
-      "title": "Process control that helps cargo move cleanly",
-      "body": "Importers need proof that the file, route and delivery plan are being handled together. Kenya Tradex keeps the work practical: documents first, corridor planning second, then release and delivery coordination.",
-      "paragraphs": [
-        "Import documents are checked against KRA, KPA, KEBS and cargo release requirements before delays become expensive.",
-        "Urgent shipments are planned around document readiness, consignee requirements and practical release steps.",
-        "Road freight is aligned with route, destination, cargo type and the communication importers need during movement."
-      ],
-      "items": [
-        "Port clearance planning: Import documents are checked against KRA, KPA, KEBS and cargo release requirements before delays become expensive.",
-        "Airport cargo readiness: Urgent shipments are planned around document readiness, consignee requirements and practical release steps.",
-        "Regional delivery coordination: Road freight is aligned with route, destination, cargo type and the communication importers need during movement."
-      ]
-    },
-    {
-      "type": "list",
-      "title": "Logistics services designed around real cargo movement",
-      "body": "Choose a service below to explore the right solution for your cargo",
-      "paragraphs": [
-        "KRA, KPA, KEBS and import release support",
-        "Documentation, customs & shipment release",
-        "FCL and LCL solutions through Port of Mombasa",
-        "Priority cargo via Nairobi & Mombasa gateways",
-        "Road freight for regional corridors",
-        "Short-term & bonded storage options",
-        "Heavy-lift & oversized cargo planning",
-        "Car imports from Japan, UAE, UK & South Africa",
-        "Ocean & air freight from Shanghai, Guangzhou & Ningbo",
-        "Also available: \nShipping from Dubai | \nSEZ & Industrial Park Logistics | \nExport Cargo from Kenya & East Africa | \nMombasa Customs Clearance | \nNairobi ICD Clearance | \nJKIA Air Cargo Clearance | \nJebel Ali Transit Time | \n1 CBM Shipping Cost | \nTransit Cargo | \nImport from South Africa | \nBonded Warehouse Kenya | \nLogistics Blog | \nLCL Consolidation | \nCross-Border Trade"
-      ],
-      "items": [
-        "Customs Clearance Kenya: KRA, KPA, KEBS and import release support Documentation, customs & shipment release FCL and LCL solutions through Port of Mombasa Priority cargo via Nairobi & Mombasa gateways Road freight for regional corridors Short-term & bonded storage options Heavy-lift & oversized cargo planning Car imports from Japan, UAE, UK & South Africa Ocean & air freight from Shanghai, Guangzhou & Ningbo"
-      ]
-    },
-    {
-      "type": "text",
-      "title": "Coverage across Kenya and major East African trade corridors"
-    },
-    {
-      "type": "list",
-      "title": "Operational advantages for importers and exporters",
-      "body": "A single logistics partner for freight coordination, customs support and regional cargo movement",
-      "paragraphs": [
-        "Quick communication from enquiry to cargo movement",
-        "Built around Mombasa, Nairobi, Kampala & key corridors",
-        "Freight, clearance, warehousing & transport connected"
-      ],
-      "items": [
-        "Quick communication from enquiry to cargo movement",
-        "Built around Mombasa, Nairobi, Kampala & key corridors",
-        "Freight, clearance, warehousing & transport connected"
-      ]
-    },
-    {
-      "type": "list",
-      "title": "Built for the cargo problems importers actually face",
-      "body": "Kenya Tradex content and service pages are reviewed by logistics practitioners who work around Mombasa, Nairobi and regional corridor requirements.",
-      "paragraphs": [
-        "Commercial invoices, packing lists, transport documents, permits and destination details are checked before cargo reaches the release stage.",
-        "Advice changes by destination: local Kenya release, Nairobi ICD handling, JKIA air cargo, or transit movement to Uganda, Rwanda, DRC and South Sudan.",
-        "Importers get plain-language guidance on HS codes, duty exposure, IDF, VAT, RDL, inspections and the customs steps that affect landed cost."
-      ],
-      "items": [
-        "Commercial invoices, packing lists, transport documents, permits and destination details are checked before cargo reaches the release stage.",
-        "Advice changes by destination: local Kenya release, Nairobi ICD handling, JKIA air cargo, or transit movement to Uganda, Rwanda, DRC and South Sudan.",
-        "Importers get plain-language guidance on HS codes, duty exposure, IDF, VAT, RDL, inspections and the customs steps that affect landed cost."
-      ]
-    },
-    {
-      "type": "text",
-      "title": "Common questions about freight forwarding and customs clearance",
-      "body": "Kenya Tradex provides comprehensive freight forwarding services including ocean freight (FCL/LCL), air freight, customs clearance, warehousing, overland transport, project logistics, vehicle import, and shipping from China. We operate from Mombasa and Nairobi serving Kenya, Uganda, Rwanda, Burundi, DRC, South Sudan, and Tanzania.",
-      "paragraphs": [
-        "Customs clearance at Mombasa port typically takes 24-72 hours depending on cargo type, documentation completeness, and inspection requirements. Kenya Tradex works to expedite this process through proper documentation and KRA compliance.",
-        "Yes, Kenya Tradex handles transit cargo to Uganda, Rwanda, Burundi, DRC, South Sudan, and Tanzania. We provide transit bonds, coordinate with relevant customs authorities, and manage documentation for seamless cross-border cargo movement through the Northern and Central corridors.",
-        "Yes, Kenya Tradex has warehousing facilities in both Mombasa and Nairobi with bonded storage options. Our warehouses offer 24/7 security, inventory management, pick and pack services, cross-docking, and distribution planning for cargo destined across East and Central Africa.",
-        "You can request a freight quote by calling +254 721 596 259 , messaging via WhatsApp, or filling out the quote form on our website. Provide your cargo details including type, weight, dimensions, origin, destination, and timing. We respond to quote requests with urgency."
-      ]
-    },
-    {
-      "type": "text",
-      "title": "Request a freight quote or logistics consultation",
-      "body": "For ocean freight, air freight, customs clearance, warehousing, project cargo or cross-border transport",
-      "paragraphs": [
-        "BP Plaza, 3rd Floor, Umoja Rd,\nMombasa",
-        "+254 721 596 259",
-        "WhatsApp +254 786 850 801",
-        "info@kenyatradex.africa",
-        "Mon-Sat, 8:00am-5:00pm",
-        "KRA PIN: P051***680R",
-        "KIFWA Member No: M2294\nCustoms License: CAL/001526/24",
-        "KPA No. 10**39 | Zero cargo-loss record to date",
-        "Quick links for checking cargo status, port timelines and import documentation systems.",
-        "Track Your Shipment",
-        "KPA 14 Days List",
-        "KWATOS",
-        "KRA iCMS",
-        "KenTrade Login"
-      ]
-    },
-    {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "KIFWA Member No: M2294 Customs License: CAL/001526/24 KPA No. 10**39",
-        "Member of FIATA KIFWA Member No: M2294 Customs License: CAL/001526/24",
-        "Also available: Shipping from Dubai | SEZ & Industrial Park Logistics | Export Cargo from Kenya & East Africa | Mombasa Customs Clearance | Nairobi ICD Clearance | JKIA Air Cargo Clearance | Jebel Ali Transit Time | 1 CBM Shipping Cost | Transit Cargo | Import from South Africa | Bonded Warehouse Kenya | KRA Customs Bonds CB1/CB1A/CB10 | Logistics Blog | LCL Consolidation | Cross-Border Trade",
-        "Does Kenya Tradex handle transit cargo to Uganda, Rwanda, and other landlocked countries?",
-        "Does Kenya Tradex have warehouses in Nairobi and Mombasa?",
-        "BP Plaza, 3rd Floor, Umoja Rd, Mombasa",
-        "KIFWA Member No: M2294 Customs License: CAL/001526/24"
+      "links": [
+        {
+          "label": "View customs clearance",
+          "href": "/customs-clearance-kenya.html"
+        }
       ]
     }
   ],
-  "canonical": "https://kenyatradex.africa/",
-  "description": "Freight forwarding, customs clearance and regional logistics from Mombasa and Nairobi for Kenya, Uganda, Rwanda, DRC and South Sudan.",
-  "faq": [
+  "blocks": [
     {
-      "question": "What freight forwarding services does Kenya Tradex provide?",
-      "answer": "Kenya Tradex provides comprehensive freight forwarding services including ocean freight (FCL/LCL), air freight, customs clearance, warehousing, overland transport, project logistics, vehicle import, and shipping from China. We operate from Mombasa and Nairobi serving Kenya, Uganda, Rwanda, Burundi, DRC, South Sudan, and Tanzania."
+      "type": "continued",
+      "cards": [
+        {
+          "title": "Licensed memberships",
+          "logos": [
+            {
+              "image": "/images/fiata-member-logo.png",
+              "imageAlt": "Member of FIATA"
+            },
+            {
+              "image": "/images/kifwa-member-logo.png",
+              "imageAlt": "KIFWA member"
+            }
+          ],
+          "body": "Member of FIATA\nKIFWA Member No: M2294\nCustoms License: CAL/001526/24"
+        },
+        {
+          "title": "23+ years expertise",
+          "body": "Founder-led customs and logistics experience behind the operating approach"
+        },
+        {
+          "title": "Cargo file control",
+          "body": "Document checks across port, airport and regional workflows"
+        },
+        {
+          "title": "Cargo care",
+          "body": "Release checks and handover planning for each consignment"
+        }
+      ]
     },
     {
-      "question": "How long does customs clearance take at Mombasa port?",
-      "answer": "Customs clearance at Mombasa port typically takes 24-72 hours depending on cargo type, documentation completeness, and inspection requirements. Kenya Tradex works to expedite this process through proper documentation and KRA compliance."
+      "type": "section",
+      "title": "Customs and logistics judgment built from 23+ years in the field",
+      "id": "founder-proof-title",
+      "eyebrow": "Founder-led expertise",
+      "paragraphs": [
+        "[B. A. Collins, Founder of Kenya Tradex,](/about.html#founder-expertise) brings customs authority, multinational logistics and clearing and forwarding leadership experience. His background helps clients connect compliance, landed-cost planning and practical cargo release decisions."
+      ],
+      "cards": [
+        {
+          "title": "Former KRA Customs Manager",
+          "body": "Customs administration, compliance and regulatory process experience."
+        },
+        {
+          "title": "Former AGL Customs Support Services Manager",
+          "body": "Operational customs support for complex cargo environments."
+        },
+        {
+          "title": "Former AGL C&F Operations Manager",
+          "body": "Clearing and forwarding leadership across shipment release workflows."
+        },
+        {
+          "title": "Customs and business qualifications",
+          "body": "Master's in Customs Law, Policy & Administration and Master's in Business Management."
+        }
+      ]
     },
     {
-      "question": "Does Kenya Tradex handle transit cargo to Uganda, Rwanda, and other landlocked countries?",
-      "answer": "Yes, Kenya Tradex handles transit cargo to Uganda, Rwanda, Burundi, DRC, South Sudan, and Tanzania. We provide transit bonds, coordinate with relevant customs authorities, and manage documentation for seamless cross-border cargo movement through the Northern and Central corridors."
+      "type": "section",
+      "title": "Process control that helps cargo move cleanly",
+      "id": "proof-title",
+      "eyebrow": "Operational confidence",
+      "paragraphs": [
+        "Importers need proof that the file, route and delivery plan are being handled together. Kenya Tradex keeps the work practical: documents first, corridor planning second, then release and delivery coordination."
+      ],
+      "cards": [
+        {
+          "title": "Port clearance planning",
+          "image": "/images/clearing-forwarding-hero-800.webp",
+          "imageAlt": "Container handling and port clearance planning in Kenya",
+          "body": "Import documents are checked against KRA, KPA, KEBS and cargo release requirements before delays become expensive."
+        },
+        {
+          "title": "Airport cargo readiness",
+          "image": "/images/air-freight-hero.webp",
+          "imageAlt": "Air freight handling for urgent cargo",
+          "body": "Urgent shipments are planned around document readiness, consignee requirements and practical release steps."
+        },
+        {
+          "title": "Regional delivery coordination",
+          "image": "/images/overland-transport-hero-800.webp",
+          "imageAlt": "Regional truck delivery coordination from Kenya",
+          "body": "Road freight is aligned with route, destination, cargo type and the communication importers need during movement."
+        }
+      ]
     },
     {
-      "question": "Does Kenya Tradex have warehouses in Nairobi and Mombasa?",
-      "answer": "Yes, Kenya Tradex has warehousing facilities in both Mombasa and Nairobi with bonded storage options. Our warehouses offer 24/7 security, inventory management, pick and pack services, cross-docking, and distribution planning for cargo destined across East and Central Africa."
+      "type": "section",
+      "title": "Logistics services designed around real cargo movement",
+      "eyebrow": "Core services",
+      "id": "services",
+      "paragraphs": [
+        "Choose a service below to explore the right solution for your cargo"
+      ],
+      "cards": [
+        {
+          "title": "Customs Clearance Kenya",
+          "href": "/customs-clearance-kenya.html",
+          "body": "KRA, KPA, KEBS and import release support\nLearn more →"
+        },
+        {
+          "title": "Clearing & Forwarding",
+          "href": "/clearing-forwarding.html",
+          "body": "Documentation, customs & shipment release\nLearn more →"
+        },
+        {
+          "title": "Ocean Freight",
+          "href": "/ocean-freight.html",
+          "body": "FCL and LCL solutions through Port of Mombasa\nLearn more →"
+        },
+        {
+          "title": "Air Freight",
+          "href": "/air-freight.html",
+          "body": "Priority cargo via Nairobi & Mombasa gateways\nLearn more →"
+        },
+        {
+          "title": "Overland Transport",
+          "href": "/overland-transport.html",
+          "body": "Road freight for regional corridors\nLearn more →"
+        },
+        {
+          "title": "Warehousing",
+          "href": "/warehousing.html",
+          "body": "Short-term & bonded storage options\nLearn more →"
+        },
+        {
+          "title": "Project Logistics",
+          "href": "/project-logistics.html",
+          "body": "Heavy-lift & oversized cargo planning\nLearn more →"
+        },
+        {
+          "title": "Vehicle Import",
+          "href": "/vehicle-import-to-kenya.html",
+          "body": "Car imports from Japan, UAE, UK & South Africa\nLearn more →"
+        },
+        {
+          "title": "Shipping from China",
+          "href": "/shipping-from-china.html",
+          "body": "Ocean & air freight from Shanghai, Guangzhou & Ningbo\nLearn more →"
+        }
+      ]
     },
     {
-      "question": "How can I get a freight quote from Kenya Tradex?",
-      "answer": "You can request a freight quote by calling +254 721 596 259, messaging via WhatsApp, or filling out the quote form on our website. Provide your cargo details including type, weight, dimensions, origin, destination, and timing. We respond to quote requests with urgency."
+      "type": "continued",
+      "paragraphs": [
+        "Also available: [Shipping from Dubai](/shipping-from-dubai-to-kenya.html) | [SEZ & Industrial Park Logistics](/special-economic-zone-free-trade-zone-industrial-park.html) | [Export Cargo from Kenya & East Africa](/export-cargo-from-kenya.html) | [Mombasa Customs Clearance](/mombasa-customs-clearance.html) | [Nairobi ICD Clearance](/nairobi-icd-customs-clearance.html) | [JKIA Air Cargo Clearance](/jkia-air-cargo-clearance.html) | [Jebel Ali Transit Time](/jebel-ali-to-mombasa-transit-time.html) | [1 CBM Shipping Cost](/shipping-cost-from-china-to-kenya-1-cbm.html) | [Transit Cargo](/transit-cargo-uganda-rwanda-drc-south-sudan.html) | [Import from South Africa](/import-car-from-south-africa-to-kenya.html) | [Bonded Warehouse Kenya](/customs-bonded-warehouse-kenya.html) | [KRA Customs Bonds CB1/CB1A/CB10](/kra-customs-bonds-cb1-cb1a-cb10-kenya.html) | [Customs Exemption Processing](/customs-exemption-processing-kenya.html) | [Logistics Blog](/blog.html) | [LCL Consolidation](/ocean-freight.html#lcl-consolidation) | [Cross-Border Trade](/cross-border-consulting.html)"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Coverage across Kenya and major East African trade corridors",
+      "eyebrow": "Regional footprint",
+      "id": "coverage",
+      "paragraphs": [
+        "🇰🇪 Kenya (Mombasa/Nairobi)",
+        "🇺🇬 Uganda",
+        "🇷🇼 Rwanda",
+        "🇧🇮 Burundi",
+        "🇨🇩 DRC",
+        "🇸🇸 South Sudan",
+        "🇹🇿 Tanzania"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Operational advantages for importers and exporters",
+      "paragraphs": [
+        "A single logistics partner for freight coordination, customs support and regional cargo movement"
+      ],
+      "cards": [
+        {
+          "title": "Responsive coordination",
+          "body": "Quick communication from enquiry to cargo movement"
+        },
+        {
+          "title": "Regional logistics focus",
+          "body": "Built around Mombasa, Nairobi, Kampala & key corridors"
+        },
+        {
+          "title": "End-to-end service",
+          "body": "Freight, clearance, warehousing & transport connected"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Built for the cargo problems importers actually face",
+      "eyebrow": "Practical trade experience",
+      "paragraphs": [
+        "Kenya Tradex content and service pages are reviewed by logistics practitioners who work around Mombasa, Nairobi and regional corridor requirements."
+      ],
+      "cards": [
+        {
+          "title": "Document-first clearance",
+          "body": "Commercial invoices, packing lists, transport documents, permits and destination details are checked before cargo reaches the release stage."
+        },
+        {
+          "title": "Route-aware planning",
+          "body": "Advice changes by destination: local Kenya release, Nairobi ICD handling, JKIA air cargo, or transit movement to Uganda, Rwanda, DRC and South Sudan."
+        },
+        {
+          "title": "Duty and compliance clarity",
+          "body": "Importers get plain-language guidance on HS codes, duty exposure, IDF, VAT, RDL, inspections and the customs steps that affect landed cost."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Common questions about freight forwarding and customs clearance",
+      "eyebrow": "Frequently Asked Questions",
+      "id": "faq",
+      "faq": [
+        {
+          "question": "What freight forwarding services does Kenya Tradex provide?",
+          "answer": "Kenya Tradex provides comprehensive freight forwarding services including ocean freight (FCL/LCL), air freight, customs clearance, warehousing, overland transport, project logistics, vehicle import, and shipping from China. We operate from Mombasa and Nairobi serving Kenya, Uganda, Rwanda, Burundi, DRC, South Sudan, and Tanzania."
+        },
+        {
+          "question": "How long does customs clearance take at Mombasa port?",
+          "answer": "Customs clearance at Mombasa port typically takes 24-72 hours depending on cargo type, documentation completeness, and inspection requirements. Kenya Tradex works to expedite this process through proper documentation and KRA compliance."
+        },
+        {
+          "question": "Does Kenya Tradex handle transit cargo to Uganda, Rwanda, and other landlocked countries?",
+          "answer": "Yes, Kenya Tradex handles transit cargo to Uganda, Rwanda, Burundi, DRC, South Sudan, and Tanzania. We provide transit bonds, coordinate with relevant customs authorities, and manage documentation for seamless cross-border cargo movement through the Northern and Central corridors."
+        },
+        {
+          "question": "Does Kenya Tradex have warehouses in Nairobi and Mombasa?",
+          "answer": "Yes, Kenya Tradex has warehousing facilities in both Mombasa and Nairobi with bonded storage options. Our warehouses offer 24/7 security, inventory management, pick and pack services, cross-docking, and distribution planning for cargo destined across East and Central Africa."
+        },
+        {
+          "question": "How can I get a freight quote from Kenya Tradex?",
+          "answer": "You can request a freight quote by calling **+254 721 596 259**, messaging via WhatsApp, or filling out the quote form on our website. Provide your cargo details including type, weight, dimensions, origin, destination, and timing. We respond to quote requests with urgency."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Request a freight quote or logistics consultation",
+      "eyebrow": "Get in touch",
+      "id": "contact",
+      "paragraphs": [
+        "For ocean freight, air freight, customs clearance, warehousing, project cargo or cross-border transport"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Kenya Tradex",
+      "level": 3,
+      "paragraphs": [
+        "[BP Plaza, 3rd Floor, Umoja Rd, Mombasa](https://maps.app.goo.gl/FgwAR5uw3TTwHLpTA)",
+        "[+254 721 596 259](tel:+254721596259)",
+        "[WhatsApp +254 786 850 801](https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20cargo%20support)",
+        "[info@kenyatradex.africa](mailto:info@kenyatradex.africa)",
+        "Mon-Sat, 8:00am-5:00pm",
+        "KRA PIN: P051\\*\\*\\*680R",
+        "KIFWA Member No: M2294\nCustoms License: CAL/001526/24",
+        "KPA No. 10\\*\\*39 | Document-led cargo coordination"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Free Client Tools",
+      "level": 4,
+      "paragraphs": [
+        "Quick links for checking cargo status, port timelines and import documentation systems.",
+        "[Track Your Shipment](https://wa.me/254786850801?text=Track%20BL%20No%3A)",
+        "[KPA 14 Days List](https://www.kpa.co.ke/FourteenDaysList)",
+        "[KWATOS](https://www.kwatos.kpa.co.ke)",
+        "[KRA iCMS](https://icmscas.kra.go.ke/cas/login)",
+        "[KenTrade Login](https://tfp.kenyatradenet.go.ke/TFBSEW/cusLogin/signin.cl)"
+      ]
     }
   ],
   "form": {
-    "id": "home-form",
-    "pageName": "Kenya Tradex: Freight Forwarding, Customs Clearance & Logistics in Kenya Inquiry",
+    "id": "quote-form",
+    "pageName": "Homepage Inquiry",
     "title": "Freight quote request",
     "intro": "For ocean freight, air freight, customs clearance, warehousing, project cargo or cross-border transport",
     "submitLabel": "Send quote request",
@@ -206,6 +366,18 @@
         "placeholder": "(254) ___ ___ ___"
       },
       {
+        "name": "service",
+        "label": "service",
+        "type": "hidden",
+        "value": "Freight quote request"
+      },
+      {
+        "name": "destination",
+        "label": "destination",
+        "type": "hidden",
+        "value": "To be confirmed"
+      },
+      {
         "name": "message",
         "label": "Cargo details",
         "type": "textarea",
@@ -214,13 +386,423 @@
       }
     ]
   },
-  "hero": {
-    "eyebrow": "",
-    "heading": "Freight Forwarding and customs clearance for East African trade.",
-    "lead": "Kenya Tradex provides freight forwarding, customs clearance, warehousing and onward delivery for cargo moving through Port of Mombasa, Nairobi and major East African trade corridors. We support importers, exporters, manufacturers and project teams shipping into Kenya, Uganda, Rwanda, Burundi, DRC, South Sudan and Tanzania.",
-    "image": "/images/home-hero-og.jpg",
-    "imageAlt": "Freight forwarding and customs clearance for East African trade."
+  "whatsapp": {
+    "label": "WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20a%20freight%20quote"
   },
-  "image": "/images/home-hero-og.jpg",
-  "slug": "home"
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Freight Forwarding & Customs Clearance Kenya | Kenya Tradex",
+      "og:description": "Freight forwarding, customs clearance and regional logistics from Mombasa and Nairobi for Kenya, Uganda, Rwanda, DRC and South Sudan.",
+      "og:url": "https://kenyatradex.africa/",
+      "og:image": "https://kenyatradex.africa/images/home-hero-og.webp",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:locale": "en_KE"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Freight Forwarding & Customs Clearance Kenya | Kenya Tradex",
+      "twitter:description": "Freight forwarding, customs clearance and regional logistics from Mombasa and Nairobi for Kenya, Uganda, Rwanda, DRC and South Sudan."
+    },
+    "meta": {
+      "author": "Kenya Tradex",
+      "geo.region": "KE",
+      "geo.placename": "Mombasa, Kenya",
+      "geo.position": "-4.0435;39.6682",
+      "ICBM": "-4.0435, 39.6682"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://kenyatradex.africa/#organization",
+        "name": "Kenya Tradex",
+        "alternateName": "Kenya Tradex Logistics",
+        "founder": {
+          "@type": "Person",
+          "@id": "https://kenyatradex.africa/about.html#founder-expertise",
+          "name": "B. A. Collins",
+          "url": "https://kenyatradex.africa/about.html#founder-expertise"
+        },
+        "description": "Kenya Tradex is a founder-led freight forwarding, customs clearance and regional logistics company in Kenya with 23+ years of customs and logistics expertise behind its operating approach.",
+        "logo": "https://kenyatradex.africa/images/kenya-tradex-logo.png",
+        "image": "https://kenyatradex.africa/images/home-hero-og.webp",
+        "email": "info@kenyatradex.africa",
+        "telephone": "+254721596259",
+        "priceRange": "$$",
+        "currenciesAccepted": "USD, KES",
+        "paymentAccepted": "Bank Transfer, Cash",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "BP Plaza, 3rd Floor, Umoja Rd",
+          "addressLocality": "Mombasa",
+          "addressRegion": "Coast Province",
+          "postalCode": "80100",
+          "addressCountry": "KE"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "-4.0435",
+          "longitude": "39.6682"
+        },
+        "hasMap": "https://maps.app.goo.gl/FgwAR5uw3TTwHLpTA",
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Kenya"
+          },
+          {
+            "@type": "Country",
+            "name": "Uganda"
+          },
+          {
+            "@type": "Country",
+            "name": "Rwanda"
+          },
+          {
+            "@type": "Country",
+            "name": "Burundi"
+          },
+          {
+            "@type": "Country",
+            "name": "Democratic Republic of the Congo"
+          },
+          {
+            "@type": "Country",
+            "name": "South Sudan"
+          },
+          {
+            "@type": "Country",
+            "name": "Tanzania"
+          }
+        ],
+        "sameAs": [
+          "https://wa.me/254721596259",
+          "https://www.facebook.com/kenyatradex",
+          "https://www.instagram.com/kenyatradex/",
+          "https://www.linkedin.com/company/kenya-tradex"
+        ],
+        "memberOf": [
+          {
+            "@type": "Organization",
+            "name": "International Federation of Freight Forwarders Associations",
+            "alternateName": "FIATA"
+          },
+          {
+            "@type": "Organization",
+            "name": "Kenya International Freight and Warehousing Association",
+            "alternateName": "KIFWA"
+          }
+        ],
+        "identifier": [
+          {
+            "@type": "PropertyValue",
+            "name": "KRA PIN",
+            "value": "P051***680R"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "KIFWA Member Number",
+            "value": "M2294"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Customs License",
+            "value": "CAL/001526/24"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "KPA Number",
+            "value": "10**39"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Logistics Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Customs Clearance Kenya"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Clearing & Forwarding"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Ocean Freight"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Air Freight"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Overland Transport"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Warehousing"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Customs Consultancy"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "KRA Customs Bonds CB1 CB1A and CB10"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Project Logistics"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Vehicle Import"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Shipping from China"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Export Cargo from Kenya and East Africa"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "@id": "https://kenyatradex.africa/#localbusiness",
+        "parentOrganization": {
+          "@id": "https://kenyatradex.africa/#organization"
+        },
+        "name": "Kenya Tradex",
+        "description": "Freight forwarding and customs clearance company providing logistics services from Mombasa and Nairobi, Kenya.",
+        "telephone": "+254721596259",
+        "email": "info@kenyatradex.africa",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "BP Plaza, 3rd Floor, Umoja Rd",
+          "addressLocality": "Mombasa",
+          "addressCountry": "KE"
+        },
+        "hasMap": "https://maps.app.goo.gl/FgwAR5uw3TTwHLpTA",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Logistics Services by Kenya Tradex",
+        "description": "Complete range of freight forwarding, customs clearance, and logistics services in Kenya and East Africa.",
+        "itemListElement": [
+          {
+            "@type": "Service",
+            "position": 1,
+            "name": "Customs Clearance Kenya",
+            "description": "KRA, KPA, KEBS and import release support",
+            "url": "https://kenyatradex.africa/customs-clearance-kenya.html"
+          },
+          {
+            "@type": "Service",
+            "position": 2,
+            "name": "Clearing & Forwarding",
+            "description": "Documentation, customs & shipment release",
+            "url": "https://kenyatradex.africa/clearing-forwarding.html"
+          },
+          {
+            "@type": "Service",
+            "position": 3,
+            "name": "Ocean Freight",
+            "description": "FCL and LCL solutions through Port of Mombasa",
+            "url": "https://kenyatradex.africa/ocean-freight.html"
+          },
+          {
+            "@type": "Service",
+            "position": 4,
+            "name": "Air Freight",
+            "description": "Priority cargo via Nairobi & Mombasa gateways",
+            "url": "https://kenyatradex.africa/air-freight.html"
+          },
+          {
+            "@type": "Service",
+            "position": 5,
+            "name": "Overland Transport",
+            "description": "Road freight for regional corridors",
+            "url": "https://kenyatradex.africa/overland-transport.html"
+          },
+          {
+            "@type": "Service",
+            "position": 6,
+            "name": "Warehousing",
+            "description": "Short-term & bonded storage options",
+            "url": "https://kenyatradex.africa/warehousing.html"
+          },
+          {
+            "@type": "Service",
+            "position": 7,
+            "name": "Project Logistics",
+            "description": "Heavy-lift & oversized cargo planning",
+            "url": "https://kenyatradex.africa/project-logistics.html"
+          },
+          {
+            "@type": "Service",
+            "position": 8,
+            "name": "Vehicle Import",
+            "description": "Car imports from Japan, UAE, UK & South Africa",
+            "url": "https://kenyatradex.africa/vehicle-import-to-kenya.html"
+          },
+          {
+            "@type": "Service",
+            "position": 9,
+            "name": "Shipping from China",
+            "description": "Ocean & air freight from Shanghai, Guangzhou & Ningbo",
+            "url": "https://kenyatradex.africa/shipping-from-china.html"
+          },
+          {
+            "@type": "Service",
+            "position": 10,
+            "name": "KRA Customs Bonds CB1 CB1A and CB10",
+            "description": "Customs bond support for perishables, project goods, temporary importation and exemption processing",
+            "url": "https://kenyatradex.africa/kra-customs-bonds-cb1-cb1a-cb10-kenya.html"
+          },
+          {
+            "@type": "Service",
+            "position": 11,
+            "name": "Customs Exemption Processing",
+            "description": "Returning resident, NCPWD, Pro 1B and EACCMA Fifth Schedule exemption support",
+            "url": "https://kenyatradex.africa/customs-exemption-processing-kenya.html"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What freight forwarding services does Kenya Tradex provide?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kenya Tradex provides comprehensive freight forwarding services including ocean freight (FCL/LCL), air freight, customs clearance, warehousing, overland transport, project logistics, vehicle import, and shipping from China. We operate from Mombasa and Nairobi serving Kenya, Uganda, Rwanda, Burundi, DRC, South Sudan, and Tanzania."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does customs clearance take at Mombasa port?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Customs clearance at Mombasa port typically takes 24-72 hours depending on cargo type, documentation completeness, and inspection requirements. Kenya Tradex works to expedite this process through proper documentation and KRA compliance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Kenya Tradex handle transit cargo to Uganda, Rwanda, and other landlocked countries?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Kenya Tradex handles transit cargo to Uganda, Rwanda, Burundi, DRC, South Sudan, and Tanzania. We provide transit bonds, coordinate with relevant customs authorities, and manage documentation for seamless cross-border cargo movement through the Northern and Central corridors."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Kenya Tradex have warehouses in Nairobi and Mombasa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Kenya Tradex has warehousing facilities in both Mombasa and Nairobi with bonded storage options. Our warehouses offer 24/7 security, inventory management, pick and pack services, cross-docking, and distribution planning for cargo destined across East and Central Africa."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I get a freight quote from Kenya Tradex?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can request a freight quote by calling +254 721 596 259 , messaging via WhatsApp, or filling out the quote form on our website. Provide your cargo details including type, weight, dimensions, origin, destination, and timing. We respond to quote requests with urgency."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "weekly",
+    "priority": "1.0",
+    "order": 0,
+    "image": "/images/home-hero-og.jpg",
+    "imageTitle": "Kenya Tradex logistics operations - freight forwarding and customs clearance"
+  }
 }

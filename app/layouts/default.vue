@@ -6,6 +6,5 @@
       <slot />
     </UMain>
     <SiteFooter />
-    <a href="https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20a%20freight%20quote" class="fixed bottom-5 right-5 z-[60] inline-flex items-center gap-2 rounded-full bg-green-600 px-5 py-3 font-black text-white no-underline shadow-2xl hover:bg-green-700" target="_blank" rel="noopener"><Icon class="h-[1.1em] w-[1.1em] shrink-0" name="lucide:message-circle" aria-hidden="true" /><span class="hidden sm:inline">WhatsApp</span></a>
   </div>
 </template>

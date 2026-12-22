@@ -58,6 +58,8 @@ export default defineNuxtConfig({
   },
   content: {
     experimental: { sqliteConnector: "native" },
+    // His fourth-level headings are links themselves, and a link can't sit inside a link.
+    renderer: { anchorLinks: { h2: true, h3: true, h4: false } },
     build: {
       markdown: {
         toc: { depth: 3, searchDepth: 3 },
@@ -87,10 +89,22 @@ export default defineNuxtConfig({
       casing: "snake_case",
     },
   },
+  // His live redirects for old addresses, plus this repo's earlier PDF paths.
+  routeRules: {
+    "/index.html": { redirect: { to: "/", statusCode: 301 } },
+    "/blog/kenya-import-duty-rates-2026": { redirect: { to: "/blog/kenya-import-duty-rates-2026.html", statusCode: 301 } },
+    "/blog/kenya-import-duty-rates-kenya-east-african-community": { redirect: { to: "/blog/kenya-import-duty-rates-2026.html", statusCode: 301 } },
+    "/blog/how-to-clear-customs-at-mombasa-port": { redirect: { to: "/blog/how-to-clear-customs-at-mombasa-port.html", statusCode: 301 } },
+    "/blog/how-to-clear-goods-at-mombasa-port.html": { redirect: { to: "/blog/how-to-clear-customs-at-mombasa-port.html", statusCode: 301 } },
+    "/jebel_ali_to_mombasa-transit-time": { redirect: { to: "/jebel-ali-to-mombasa-transit-time.html", statusCode: 301 } },
+    "/overland-transit.html": { redirect: { to: "/overland-transport.html", statusCode: 301 } },
+    "/vehicle-import-to-nxenya": { redirect: { to: "/vehicle-import-to-kenya.html", statusCode: 301 } },
+    "/files/downloads/**": { redirect: { to: "/downloads/**", statusCode: 301 } },
+  },
   nitro: {
     publicAssets: [
-      { dir: "public/images", baseURL: "/images", maxAge: 60 * 60 * 24 * 30 },
-      { dir: "public/files/downloads", baseURL: "/files/downloads", maxAge: 60 * 60 * 24 * 30 },
+      { dir: resolve("public/images"), fallthrough: true, baseURL: "/images", maxAge: 60 * 60 * 24 * 30 },
+      { dir: resolve("public/downloads"), fallthrough: true, baseURL: "/downloads", maxAge: 60 * 60 * 24 },
     ],
     serverAssets: [
       {

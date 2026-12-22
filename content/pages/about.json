@@ -1,103 +1,169 @@
 {
   "path": "/about.html",
   "slug": "about",
-  "title": "About Kenya Tradex | Freight Forwarding & Logistics Company in Kenya",
-  "description": "About Kenya Tradex, a founder-led Mombasa logistics company with 23+ years customs and logistics expertise supporting freight forwarding and East African cargo movement.",
+  "title": "About Kenya Tradex | Logistics Company in Kenya",
+  "description": "About Kenya Tradex, a founder-led Mombasa logistics company with 23+ years of customs and freight-forwarding expertise across East Africa.",
   "canonical": "https://kenyatradex.africa/about.html",
-  "image": "/images/about-hero-1200.jpg",
+  "image": "/images/about-hero.jpg",
   "hero": {
+    "eyebrow": "Est. 2011 | Licensed Logistics Provider",
     "heading": "Freight forwarding and logistics support built around trade in Kenya and East Africa.",
     "lead": "Kenya Tradex supports cargo movement through Mombasa, Nairobi and key regional corridors with freight forwarding, customs clearance, warehousing, project logistics and cross-border coordination for businesses operating across East and Central Africa.",
-    "image": "/images/about-hero-1200.jpg",
+    "paragraphs": [
+      "**Updated November 8, 2026** | [Kenya Tradex Customs & Logistics Team](/about.html#editorial-team)"
+    ],
+    "actions": [
+      {
+        "label": "Learn more about us",
+        "href": "#about-details"
+      },
+      {
+        "label": "Request a quote",
+        "href": "/#quote-form"
+      }
+    ],
+    "image": "/images/about-hero.jpg",
     "imageAlt": "Freight forwarding and logistics support built around trade in Kenya and East Africa."
   },
   "blocks": [
     {
-      "type": "text",
-      "title": "Who we are",
-      "body": "Kenya Tradex is a logistics company focused on helping clients move cargo through Kenya and into surrounding regional markets. We work with importers, exporters, manufacturers, traders, project cargo teams and businesses that need practical support across freight forwarding, customs processing, storage and onward cargo movement.",
+      "type": "continued",
       "paragraphs": [
+        "Since 2011",
+        "Licensed provider"
+      ],
+      "image": "/images/fiata-member-logo.png",
+      "imageAlt": "Member of FIATA"
+    },
+    {
+      "type": "continued",
+      "paragraphs": [
+        "Member of FIATA"
+      ],
+      "image": "/images/kifwa-member-logo.png",
+      "imageAlt": "KIFWA Member No: M2294"
+    },
+    {
+      "type": "continued",
+      "paragraphs": [
+        "KIFWA Member No: M2294",
+        "East Africa coverage"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Who we are",
+      "id": "about-details",
+      "paragraphs": [
+        "Kenya Tradex is a logistics company focused on helping clients move cargo through Kenya and into surrounding regional markets. We work with importers, exporters, manufacturers, traders, project cargo teams and businesses that need practical support across freight forwarding, customs processing, storage and onward cargo movement.",
         "Our operating focus is built around the major cargo gateways in Mombasa and Nairobi, supported by an understanding of the transport and customs processes that connect Kenya to inland East and Central African destinations."
+      ],
+      "cards": [
+        {
+          "title": "Mombasa",
+          "body": "Port-based coordination"
+        },
+        {
+          "title": "Nairobi",
+          "body": "Air and inland support"
+        },
+        {
+          "title": "Regional",
+          "body": "Cross-border coverage"
+        },
+        {
+          "title": "End-to-end",
+          "body": "Connected logistics support"
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Founder-led customs and logistics expertise",
-      "body": "Kenya Tradex is guided by 23+ years of customs, clearing and forwarding, and logistics leadership experience. This background is especially important for clients whose cargo decisions depend on compliance, duty exposure, documentation quality, route planning and timely release.",
+      "id": "founder-expertise",
+      "paragraphs": [
+        "**B. A. Collins, Founder of Kenya Tradex,** brings 23+ years of customs, clearing and forwarding, and logistics leadership experience. He holds a **Master's in Customs Law, Policy & Administration** and a **Master's in Business Management**. His background supports clients whose decisions depend on compliance, duty exposure, documentation, route planning and timely release."
+      ],
       "items": [
-        "Former KRA Customs Manager: customs administration, compliance and regulatory process experience.",
-        "Former AGL Customs Support Services Manager: customs support experience within a multinational logistics environment.",
-        "Former AGL C&F Operations Manager: clearing and forwarding operations leadership across cargo release workflows.",
-        "Advanced professional training: Master's in Customs Law, Policy and Administration plus MBA training."
+        "**Former KRA Customs Manager:** customs administration, compliance and regulatory process experience.",
+        "**Former AGL Customs Support Services Manager:** customs support experience within a multinational logistics environment.",
+        "**Former AGL C&F Operations Manager:** clearing and forwarding operations leadership across cargo release workflows.",
+        "**Postgraduate qualifications:** Master's in Customs Law, Policy & Administration and Master's in Business Management."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "What we do",
       "items": [
-        "Freight forwarding: Ocean freight (FCL & LCL), air freight, customs clearance and cargo planning for imports and exports.",
-        "Customs clearance: Support for import, export and transit cargo documentation and customs coordination.",
-        "Warehousing and handling: Storage support, cargo staging and distribution planning linked to shipment needs.",
-        "Overland and cross-border logistics: Cargo movement planning for Kenya and regional corridor destinations.",
-        "Project logistics: Coordination for oversized, heavy and specialized cargo requirements."
+        "**Freight forwarding:** Ocean freight (FCL & LCL), air freight, customs clearance and cargo planning for imports and exports.",
+        "**Customs clearance:** Support for import, export and transit cargo documentation and customs coordination.",
+        "**Warehousing and handling:** Storage support, cargo staging and distribution planning linked to shipment needs.",
+        "**Overland and cross-border logistics:** Cargo movement planning for Kenya and regional corridor destinations.",
+        "**Project logistics:** Coordination for oversized, heavy and specialized cargo requirements."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Where we operate",
-      "body": "Kenya Tradex supports cargo moving through Kenya and onward into key regional markets depending on shipment type, route, documentation and border requirements.",
+      "paragraphs": [
+        "Kenya Tradex supports cargo moving through Kenya and onward into key regional markets depending on shipment type, route, documentation and border requirements."
+      ],
       "items": [
-        "Kenya: Mombasa, Nairobi and connected inland cargo routes.",
-        "Uganda: Transit and cargo coordination linked to northern corridor trade routes.",
-        "Rwanda and Burundi: Support for cargo moving to inland East African destinations.",
-        "Democratic Republic of the Congo and South Sudan: Regional logistics planning for cargo continuing beyond Kenya."
+        "**Kenya:** Mombasa, Nairobi and connected inland cargo routes.",
+        "**Uganda:** Transit and cargo coordination linked to northern corridor trade routes.",
+        "**Rwanda and Burundi:** Support for cargo moving to inland East African destinations.",
+        "**Democratic Republic of the Congo and South Sudan:** Regional logistics planning for cargo continuing beyond Kenya."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Why businesses work with Kenya Tradex",
       "items": [
-        "Practical logistics support: A clear, service-led approach focused on cargo movement and documentation needs.",
-        "Responsive communication: Fast engagement from enquiry stage through cargo coordination.",
-        "Regional understanding: Familiarity with the trade routes, gateways and customs processes that matter in East Africa.",
-        "Connected services: Freight, clearance, storage and onward movement can be handled in one workflow."
+        "**Practical logistics support:** A clear, service-led approach focused on cargo movement and documentation needs.",
+        "**Responsive communication:** Fast engagement from enquiry stage through cargo coordination.",
+        "**Regional understanding:** Familiarity with the trade routes, gateways and customs processes that matter in East Africa.",
+        "**Connected services:** Freight, clearance, storage and onward movement can be handled in one workflow."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Editorial and operational review approach",
-      "body": "Kenya Tradex service pages and trade guides are written for practical decision-making by importers, exporters and regional cargo teams. Guidance is reviewed against real customs, freight and corridor workflows so the content stays useful for shipment planning rather than reading like generic logistics copy.",
+      "id": "editorial-team",
+      "paragraphs": [
+        "Kenya Tradex publishes these service pages and trade guides to support practical shipment decisions. Our customs and logistics team, led by [B. A. Collins](#founder-expertise), connects operational experience with relevant [KRA](https://www.kra.go.ke/), [EAC](https://www.eac.int/documents) and [KPA](https://www.kpa.co.ke/) references. Team credits identify company editorial responsibility; a named technical reviewer is credited only on content that person has reviewed. Publication dates remain separate from substantive review dates; authority approvals and shipment-specific documents determine the final treatment."
+      ],
       "items": [
-        "Customs-file focus: Articles explain the documents, approvals and timing issues that usually affect release.",
-        "Route-specific guidance: Content separates Mombasa port, Nairobi ICD, JKIA air cargo and regional transit movement instead of treating all cargo the same.",
-        "Commercial usefulness: Pages connect the explanation to next steps, quote requirements and documents a client should prepare."
-      ]
-    },
-    {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "If you need freight forwarding, customs support or regional cargo coordination, our team can help review the right next step for your shipment.",
-        "BP Plaza, 3rd Floor, Umoja Rd, Mombasa"
+        "**Customs-file focus:** Articles explain the documents, approvals and timing issues that usually affect release.",
+        "**Route-specific guidance:** Content separates Mombasa port, Nairobi ICD, JKIA air cargo and regional transit movement instead of treating all cargo the same.",
+        "**Commercial usefulness:** Pages connect the explanation to next steps, quote requirements and documents a client should prepare."
       ]
     }
   ],
-  "faq": [
+  "sidebar": [
     {
-      "question": "When was Kenya Tradex established?",
-      "answer": "Kenya Tradex was established in 2011 and is guided by founder-led customs and logistics expertise built over 23+ years in freight forwarding, customs clearance and regional logistics services in Kenya and East Africa."
+      "type": "section",
+      "title": "Work with Kenya Tradex",
+      "level": 3,
+      "paragraphs": [
+        "If you need freight forwarding, customs support or regional cargo coordination, our team can help review the right next step for your shipment."
+      ],
+      "links": [
+        {
+          "label": "Request a quote",
+          "href": "/#quote-form"
+        }
+      ]
     },
     {
-      "question": "Where is Kenya Tradex located?",
-      "answer": "Kenya Tradex is headquartered in Mombasa, Kenya, with operations focused around Port of Mombasa and Jomo Kenyatta International Airport (JKIA) in Nairobi."
-    },
-    {
-      "question": "What services does Kenya Tradex provide?",
-      "answer": "Kenya Tradex provides freight forwarding (ocean and air), customs clearance, warehousing, overland transport, project logistics, cross-border trade consulting, and LCL consolidation services."
-    },
-    {
-      "question": "Which countries does Kenya Tradex serve?",
-      "answer": "Kenya Tradex serves Kenya, Uganda, Rwanda, Burundi, Democratic Republic of the Congo, South Sudan, and Tanzania. We specialize in transit bond coordination for landlocked countries."
+      "type": "section",
+      "title": "Contact Kenya Tradex",
+      "level": 3,
+      "paragraphs": [
+        "[+254 721 596 259](tel:+254721596259)",
+        "[+254 786 850 801 (WhatsApp)](https://wa.me/254786850801)",
+        "[info@kenyatradex.africa](mailto:info@kenyatradex.africa)",
+        "[BP Plaza, 3rd Floor, Umoja Rd, Mombasa](https://maps.app.goo.gl/FgwAR5uw3TTwHLpTA)"
+      ]
     }
   ],
   "form": {
@@ -136,5 +202,197 @@
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20services"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "About Kenya Tradex | Logistics Company in Kenya",
+      "og:description": "About Kenya Tradex, a founder-led Mombasa logistics company with 23+ years of customs and freight-forwarding expertise across East Africa.",
+      "og:url": "https://kenyatradex.africa/about.html",
+      "og:image": "https://kenyatradex.africa/images/about-hero-1200.webp",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:locale": "en_KE"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "About Kenya Tradex | Logistics Company in Kenya",
+      "twitter:description": "About Kenya Tradex, a founder-led Mombasa logistics company with 23+ years of customs and freight-forwarding expertise across East Africa."
+    },
+    "meta": {
+      "author": "Kenya Tradex"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "url": "https://kenyatradex.africa/about.html",
+        "dateModified": "2026-11-08",
+        "mainEntity": {
+          "@type": "Organization",
+          "@id": "https://kenyatradex.africa/#organization",
+          "name": "Kenya Tradex",
+          "alternateName": "Kenya Tradex Logistics",
+          "foundingDate": "2011",
+          "founder": {
+            "@type": "Person",
+            "@id": "https://kenyatradex.africa/about.html#founder-expertise",
+            "name": "B. A. Collins",
+            "jobTitle": "Founder",
+            "url": "https://kenyatradex.africa/about.html#founder-expertise",
+            "hasCredential": [
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "Master's in Customs Law, Policy & Administration",
+                "credentialCategory": "Master's degree"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "Master's in Business Management",
+                "credentialCategory": "Master's degree"
+              }
+            ]
+          },
+          "description": "Kenya Tradex is a founder-led licensed freight forwarding, customs clearance and logistics company serving Mombasa, Nairobi and regional East African trade corridors, with 23+ years customs and logistics expertise behind its operating approach. We help importers, exporters, manufacturers, traders and project cargo teams move cargo through Kenya and into surrounding regional markets.",
+          "url": "https://kenyatradex.africa/",
+          "logo": "/images/kenya-tradex-logo.png",
+          "image": "images/about-hero.jpg",
+          "email": "info@kenyatradex.africa",
+          "telephone": "+254721596259",
+          "priceRange": "$$",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "BP Plaza, 3rd Floor, Umoja Rd",
+            "addressLocality": "Mombasa",
+            "addressRegion": "Coast Province",
+            "postalCode": "80100",
+            "addressCountry": "KE"
+          },
+          "hasMap": "https://maps.app.goo.gl/FgwAR5uw3TTwHLpTA",
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "Kenya"
+            },
+            {
+              "@type": "Country",
+              "name": "Uganda"
+            },
+            {
+              "@type": "Country",
+              "name": "Rwanda"
+            },
+            {
+              "@type": "Country",
+              "name": "Burundi"
+            },
+            {
+              "@type": "Country",
+              "name": "Democratic Republic of the Congo"
+            },
+            {
+              "@type": "Country",
+              "name": "South Sudan"
+            },
+            {
+              "@type": "Country",
+              "name": "Tanzania"
+            }
+          ],
+          "sameAs": [
+            "https://wa.me/254721596259",
+            "https://www.facebook.com/kenyatradex",
+            "https://www.instagram.com/kenyatradex/",
+            "https://www.linkedin.com/company/kenya-tradex"
+          ],
+          "memberOf": [
+            {
+              "@type": "Organization",
+              "name": "International Federation of Freight Forwarders Associations",
+              "alternateName": "FIATA"
+            },
+            {
+              "@type": "Organization",
+              "name": "Kenya International Freight and Warehousing Association",
+              "alternateName": "KIFWA"
+            }
+          ],
+          "knowsAbout": [
+            "Freight Forwarding",
+            "Customs Clearance",
+            "Customs Law",
+            "Customs Policy",
+            "Ocean Freight",
+            "Air Freight",
+            "Warehousing",
+            "Cross-Border Trade",
+            "Transit Bonds",
+            "KRA Compliance",
+            "Clearing and Forwarding Operations"
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Logistics Services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Ocean Freight"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Air Freight"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Customs Clearance"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Warehousing"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Overland Transport"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Project Logistics"
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.8",
+    "order": 1
   }
 }

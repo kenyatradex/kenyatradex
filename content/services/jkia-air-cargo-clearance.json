@@ -1,40 +1,47 @@
 {
   "path": "/jkia-air-cargo-clearance.html",
   "slug": "jkia-air-cargo-clearance",
-  "title": "JKIA Air Cargo Clearance | Nairobi Air Freight Customs | Kenya Tradex",
-  "description": "JKIA air cargo clearance support in Nairobi for urgent imports, courier cargo, perishables, pharma, spare parts and customs release.",
+  "title": "JKIA Air Cargo Clearance | Nairobi Customs",
+  "description": "JKIA air cargo clearance in Nairobi: MAWB/HAWB checks, arrival notice, handling-shed availability, customs release and authorised cargo collection.",
   "canonical": "https://kenyatradex.africa/jkia-air-cargo-clearance.html",
-  "image": "/images/air-freight-hero.jpg",
+  "image": "/images/air-freight-hero.webp",
   "hero": {
     "eyebrow": "Nairobi airport customs support",
     "heading": "JKIA air cargo clearance for urgent imports into Kenya.",
-    "lead": "Kenya Tradex supports air cargo clearance at Jomo Kenyatta International Airport for time-sensitive shipments, spare parts, samples, courier freight, perishables and regulated cargo that needs fast document review and release planning.",
-    "image": "/images/air-freight-hero.jpg",
+    "lead": "Kenya Tradex coordinates the customs file, airline or consolidator release and handling-shed collection for commercial cargo arriving at JKIA Nairobi. Content updated November 8, 2026.",
+    "actions": [
+      {
+        "label": "Request air cargo clearance support",
+        "href": "/#quote-form"
+      }
+    ],
+    "image": "/images/air-freight-hero.webp",
     "imageAlt": "JKIA air cargo clearance for urgent imports into Kenya."
   },
   "blocks": [
     {
-      "type": "text",
-      "title": "JKIA air cargo clearance for urgent imports into Kenya.",
-      "body": "Kenya Tradex supports air cargo clearance at Jomo Kenyatta International Airport for time-sensitive shipments, spare parts, samples, courier freight, perishables and regulated cargo that needs fast document review and release planning."
-    },
-    {
-      "type": "list",
+      "type": "section",
       "title": "Air cargo clearance priorities",
-      "body": "JKIA air cargo is usually chosen because time matters, but speed only helps if the customs file is ready. Kenya Tradex helps importers line up the Airway Bill, invoice, packing list, permits, consignee details and release instructions before a small document issue consumes the time saved by air freight.",
       "paragraphs": [
-        "Air cargo is usually chosen because time matters. We help check the customs file early so preventable documentation issues do not consume the time saved by air freight.",
-        "Airway Bill, invoice, packing list, permits and importer details should align with the shipment and customs declaration.",
-        "Pharma, perishables, electronics, parts and other regulated goods may require additional handling, inspection or agency coordination."
+        "Flight arrival is not the same as cargo availability. Share the arrival notice, airline, flight/date, handling agent and cargo shed, Master Airway Bill (MAWB) and House Airway Bill (HAWB) where consolidated. Confirm manifest matching, breakdown and physical availability with the handler before arranging collection; Kenya Tradex is not the airline or airport operator."
       ],
-      "items": [
-        "Speed: Air cargo is usually chosen because time matters. We help check the customs file early so preventable documentation issues do not consume the time saved by air freight.",
-        "Correct documents: Airway Bill, invoice, packing list, permits and importer details should align with the shipment and customs declaration.",
-        "Controlled cargo: Pharma, perishables, electronics, parts and other regulated goods may require additional handling, inspection or agency coordination."
+      "cards": [
+        {
+          "title": "Arrival status",
+          "body": "Check whether the cargo has landed, been received into the named shed and become available after breakdown; resolve shortages or split arrivals before collection."
+        },
+        {
+          "title": "Correct documents",
+          "body": "Match the MAWB/HAWB, invoice and packing list to the consignee, package count, weights and cargo description; obtain importer authority and applicable permits."
+        },
+        {
+          "title": "Controlled cargo",
+          "body": "For pharma, perishables or regulated goods, confirm agency release, temperature range, packaging, handler storage and onward transport requirements before arrival."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Common JKIA cargo types",
       "items": [
         "Urgent spare parts and manufacturing inputs.",
@@ -45,56 +52,60 @@
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "What to confirm before air cargo arrives",
-      "body": "The Airway Bill, invoice and packing list should identify the same shipment, weights, consignee and cargo description before customs entry starts.",
-      "paragraphs": [
-        "Medical, food, electronics, chemicals, samples and controlled items may need agency review or permits before release can move quickly.",
-        "For urgent cargo, final delivery should be planned before release so a cleared shipment does not wait for transport, receiving approval or cold-chain handling."
-      ],
-      "items": [
-        "AWB and invoice match: The Airway Bill, invoice and packing list should identify the same shipment, weights, consignee and cargo description before customs entry starts.",
-        "Permit exposure: Medical, food, electronics, chemicals, samples and controlled items may need agency review or permits before release can move quickly.",
-        "Delivery readiness: For urgent cargo, final delivery should be planned before release so a cleared shipment does not wait for transport, receiving approval or cold-chain handling."
+      "cards": [
+        {
+          "title": "AWB and invoice match",
+          "body": "For consolidated cargo, the HAWB identifies the individual consignment under the MAWB. Confirm both references and the consolidator's release requirements rather than relying on the master reference alone."
+        },
+        {
+          "title": "Release and charges",
+          "body": "KRA and agency release are separate from airline/consolidator and handler release. Confirm handling and storage charges, collection authority and the handler's applicable free-storage terms; sea-port allowances do not apply."
+        },
+        {
+          "title": "Delivery readiness",
+          "body": "Dispatch the authorised collector against handler availability and release instructions. Agree vehicle, receiving window, condition/count checks and any cold-chain handover before cargo leaves the shed."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "JKIA air cargo questions",
-      "body": "Airway Bill, invoice, packing list, importer details, permits where applicable and any carrier or agency references linked to release.",
-      "paragraphs": [
-        "Spare parts, pharma, medical supplies, samples, courier cargo, ecommerce consignments, perishables, electronics and urgent business supplies.",
-        "Permit gaps, mismatched details, unclear product descriptions, inspection selection, valuation queries, payment timing or late consignee authorization."
-      ],
-      "items": [
-        "What documents are needed?: Airway Bill, invoice, packing list, importer details, permits where applicable and any carrier or agency references linked to release.",
-        "What cargo is common?: Spare parts, pharma, medical supplies, samples, courier cargo, ecommerce consignments, perishables, electronics and urgent business supplies.",
-        "What causes delays?: Permit gaps, mismatched details, unclear product descriptions, inspection selection, valuation queries, payment timing or late consignee authorization."
+      "cards": [
+        {
+          "title": "What documents are needed?",
+          "body": "MAWB and HAWB where consolidated, arrival notice, invoice, packing list, importer authority and applicable permits. Confirm the airline, consolidator and handling-shed release references before collection."
+        },
+        {
+          "title": "What cargo is common?",
+          "body": "Spare parts, pharma, medical supplies, samples, courier cargo, ecommerce consignments, perishables, electronics and urgent business supplies."
+        },
+        {
+          "title": "What causes delays?",
+          "body": "Missing permits, MAWB/HAWB or manifest mismatches, split arrivals, inspection or valuation queries, unpaid handler charges and missing collection authority can delay release or collection."
+        }
       ]
     },
     {
-      "type": "text",
+      "type": "section",
       "title": "Related air freight services",
-      "body": "See air freight from Nairobi and Mombasa , customs clearance in Kenya , and customs consultancy for broader import support."
+      "paragraphs": [
+        "See [air freight from Nairobi and Mombasa](/air-freight.html), [customs clearance in Kenya](/clearing-forwarding.html), and [customs consultancy](/customs-consultancy.html) for broader import support."
+      ]
     },
     {
-      "type": "text",
+      "type": "section",
       "title": "Move urgent air cargo with a prepared customs file.",
-      "body": "Share the Airway Bill, cargo details, invoice value and timeline so Kenya Tradex can review the likely clearance steps."
-    }
-  ],
-  "faq": [
-    {
-      "question": "What documents are needed for JKIA air cargo clearance?",
-      "answer": "Typical documents include Airway Bill, commercial invoice, packing list, importer details, permits where applicable and any agency or carrier references needed for cargo release."
-    },
-    {
-      "question": "What cargo commonly needs urgent JKIA clearance?",
-      "answer": "Common urgent cargo includes spare parts, medical and pharma shipments, samples, courier cargo, ecommerce consignments, perishables, electronics and time-sensitive business supplies."
-    },
-    {
-      "question": "What can delay air cargo release at JKIA?",
-      "answer": "Delays often come from missing permits, mismatched Airway Bill and invoice details, unclear cargo descriptions, valuation questions, inspection selection, payment timing or late consignee authorization."
+      "paragraphs": [
+        "Share the Airway Bill, cargo details, invoice value and timeline so Kenya Tradex can review the likely clearance steps."
+      ],
+      "links": [
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20JKIA%20air%20cargo%20clearance%20support"
+        }
+      ]
     }
   ],
   "form": {
@@ -133,5 +144,98 @@
         "required": true
       }
     ]
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "JKIA Air Cargo Clearance | Nairobi Customs",
+      "og:description": "JKIA air cargo clearance in Nairobi: MAWB/HAWB checks, arrival notice, handling-shed availability, customs release and authorised cargo collection.",
+      "og:url": "https://kenyatradex.africa/jkia-air-cargo-clearance.html",
+      "og:image": "https://kenyatradex.africa/images/air-freight-hero.webp"
+    },
+    "twitter": {},
+    "meta": {},
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/jkia-air-cargo-clearance.html#service",
+        "name": "JKIA Air Cargo Clearance Services",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://kenyatradex.africa/#organization",
+          "name": "Kenya Tradex"
+        },
+        "areaServed": [
+          "Nairobi",
+          "Kenya"
+        ],
+        "serviceType": [
+          "JKIA air cargo clearance",
+          "Air freight customs clearance",
+          "Urgent cargo release"
+        ],
+        "description": "Kenya Tradex coordinates the customs file, airline or consolidator release and handling-shed collection for commercial cargo arriving at JKIA Nairobi. Content updated November 8, 2026."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What documents are needed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MAWB and HAWB where consolidated, arrival notice, invoice, packing list, importer authority and applicable permits. Confirm the airline, consolidator and handling-shed release references before collection."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What cargo is common?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Spare parts, pharma, medical supplies, samples, courier cargo, ecommerce consignments, perishables, electronics and urgent business supplies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What causes delays?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Missing permits, MAWB/HAWB or manifest mismatches, split arrivals, inspection or valuation queries, unpaid handler charges and missing collection authority can delay release or collection."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "JKIA Air Cargo Clearance",
+            "item": "https://kenyatradex.africa/jkia-air-cargo-clearance.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.85",
+    "order": 24,
+    "image": "/images/air-freight-hero.jpg",
+    "imageTitle": "JKIA air cargo clearance support by Kenya Tradex"
   }
 }

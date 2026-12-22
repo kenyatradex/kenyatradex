@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { CargoType, FuelType, VehicleAge } from '~/utils/import-duty'
+import { calculatorFuel, fuelLabel, type Vehicle } from '~/utils/vehicle-crsp'
 import { calculateCargoDuty, calculateCrsp, calculateVehicleDuty, fallbackExchangeRates, parseMoney } from '~/utils/import-duty'
 
 type Tab = 'vehicle' | 'cargo' | 'crsp'
@@ -9,7 +10,6 @@ const crsp = ref('')
 const engineCc = ref('')
 const fuel = ref<FuelType | ''>('')
 const age = ref<VehicleAge | ''>('')
-const condition = ref('excellent')
 const currency = ref('USD')
 const cif = ref('')
 const exchangeRate = ref('130')
@@ -28,14 +28,15 @@ const loadingRate = ref(false)
 const tabs: Array<{ value: Tab; label: string; icon: string }> = [
   { value: 'vehicle', label: 'Vehicle Import', icon: 'lucide:car' },
   { value: 'cargo', label: 'General Cargo', icon: 'lucide:package' },
-  { value: 'crsp', label: 'CRSP Finder', icon: 'lucide:search' }
+  { value: 'crsp', label: 'Reverse CRSP', icon: 'lucide:search' }
 ]
 
 const fuelOptions = [
   { value: '', label: 'Select fuel' },
   { value: 'petrol', label: 'Petrol' },
   { value: 'diesel', label: 'Diesel' },
-  { value: 'hybrid', label: 'Hybrid' },
+  { value: 'hybrid-petrol', label: 'Petrol Hybrid / Plug-in' },
+  { value: 'hybrid-diesel', label: 'Diesel Hybrid / Plug-in' },
   { value: 'electric', label: 'Electric' }
 ]
 
@@ -43,13 +44,13 @@ const ageOptions = [
   { value: '', label: 'Select age' },
   { value: 'new', label: 'Brand New (2026)' },
   { value: '1', label: 'Less than 1 year (2025)' },
-  { value: '2', label: '1-2 years (20%) - 2025' },
-  { value: '3', label: '2-3 years (30%) - 2024' },
-  { value: '4', label: '3-4 years (40%) - 2023' },
-  { value: '5', label: '4-5 years (50%) - 2022' },
-  { value: '6', label: '5-6 years (55%) - 2021' },
-  { value: '7', label: '6-7 years (60%) - 2020' },
-  { value: '8', label: '7-8 years (65%) - 2019' }
+  { value: '2', label: '1-2 years (20%) — 2025' },
+  { value: '3', label: '2-3 years (30%) — 2024' },
+  { value: '4', label: '3-4 years (40%) — 2023' },
+  { value: '5', label: '4-5 years (50%) — 2022' },
+  { value: '6', label: '5-6 years (55%) — 2021' },
+  { value: '7', label: '6-7 years (60%) — 2020' },
+  { value: '8', label: '7-8 years (65%) — 2019' }
 ]
 
 const currencies = [
@@ -70,7 +71,8 @@ const cargoTypes: Array<{ value: CargoType; label: string }> = [
   { value: 'capital', label: 'Capital Goods (10%)' },
   { value: 'finished', label: 'Finished Goods (25%)' },
   { value: 'specialized', label: 'Specialized Items (35%)' },
-  { value: 'selected', label: 'Selected Goods (45%)' }
+  { value: 'selected', label: 'Selected Goods (45%)' },
+  { value: 'vat_only', label: 'VAT-only goods (0% import duty)' }
 ]
 
 function setTab(tab: Tab) {
@@ -92,12 +94,25 @@ function formatMoneyInput(value: string) {
   return decimal === undefined ? formattedWhole : `${formattedWhole}.${decimal}`
 }
 
+const search = useTemplateRef<{ open(): void }>('search')
+const chosen = ref('')
+
+/** Fills what the record knows. Age stays the visitor's choice, and nothing is calculated until they ask. */
+function useVehicle(vehicle: Vehicle) {
+  const picked = calculatorFuel(vehicle)
+  crsp.value = new Intl.NumberFormat('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(vehicle.crspKes)
+  engineCc.value = String(vehicle.engineCc || 0)
+  fuel.value = picked
+  vehicleResult.value = null
+  chosen.value = `${vehicle.make} ${vehicle.model}${vehicle.chassisCode ? ` (${vehicle.chassisCode})` : ''} selected. ${picked ? `Fuel/powertrain set to ${fuelLabel(vehicle)}; change it if needed` : 'Confirm petrol or diesel hybrid fuel in the Fuel Type dropdown'}, confirm age, then calculate.`
+}
+
 function calculateVehicle() {
   feedback.value = ''
   const parsedCrsp = parseMoney(crsp.value)
-  const parsedCc = Number.parseFloat(engineCc.value)
-  if (!parsedCrsp || !parsedCc || !fuel.value || !age.value) {
-    feedback.value = 'Please fill all required vehicle fields.'
+  const parsedCc = Number.parseFloat(String(engineCc.value)) || 0
+  if (!parsedCrsp || (fuel.value !== 'electric' && !parsedCc) || !fuel.value || !age.value) {
+    feedback.value = 'Please fill all required fields'
     vehicleResult.value = null
     return
   }
@@ -109,7 +124,7 @@ function calculateCargo() {
   const parsedCif = parseMoney(cif.value)
   const parsedRate = Number.parseFloat(exchangeRate.value) || fallbackExchangeRates[currency.value] || 130
   if (!parsedCif) {
-    feedback.value = 'Please enter CIF value.'
+    feedback.value = 'Please enter CIF value'
     cargoResult.value = null
     return
   }
@@ -119,9 +134,9 @@ function calculateCargo() {
 function calculateCrspValue() {
   feedback.value = ''
   const parsedCustomsValue = parseMoney(customsValue.value)
-  const parsedCc = Number.parseFloat(crspEngineCc.value)
-  if (!parsedCustomsValue || !parsedCc || !crspFuel.value || !crspAge.value) {
-    feedback.value = 'Please fill all required CRSP finder fields.'
+  const parsedCc = Number.parseFloat(String(crspEngineCc.value)) || 0
+  if (!parsedCustomsValue || (crspFuel.value !== 'electric' && !parsedCc) || !crspFuel.value || !crspAge.value) {
+    feedback.value = 'Please fill all required fields'
     crspResult.value = null
     return
   }
@@ -171,12 +186,6 @@ onMounted(() => {
 
 <template>
   <section class="duty-calculator overflow-hidden rounded-2xl border border-[var(--color-border)] bg-white p-4 sm:p-6">
-    <header class="mb-5">
-      <p class="mb-2 text-sm font-bold uppercase tracking-[.12em] text-[var(--color-brand-red-dark)]">Choose an estimate</p>
-      <h2 class="section-title mb-4 text-[var(--color-text-primary)]">Vehicle, cargo or reverse CRSP</h2>
-      <p class="text-[var(--color-text-muted)]">This calculator provides indicative estimates based on KRA published rates using the CRSP methodology. Actual duties may vary based on specific valuation adjustments and current KRA directives.</p>
-    </header>
-
     <div class="grid grid-cols-3 overflow-hidden rounded-t-xl bg-[var(--color-brand-navy)]" role="tablist" aria-label="Import duty calculator sections">
       <button v-for="tab in tabs" :key="tab.value" type="button" class="inline-flex min-h-14 min-w-0 flex-col items-center justify-center gap-1 px-1 py-2 text-[.7rem] font-extrabold transition sm:flex-row sm:gap-2 sm:px-4 sm:py-3 sm:text-sm" :class="activeTab === tab.value ? 'bg-[var(--color-brand-red)] text-white' : 'text-white/70 hover:bg-white/10 hover:text-white'" @click="setTab(tab.value)">
         <Icon class="h-[1.1em] w-[1.1em] shrink-0" :name="tab.icon" aria-hidden="true" /> <span class="truncate">{{ tab.label }}</span>
@@ -184,16 +193,18 @@ onMounted(() => {
     </div>
 
     <div class="rounded-b-xl border border-t-0 border-[var(--color-border)] bg-white p-4 sm:p-6 lg:p-8">
-      <div v-if="activeTab === 'vehicle'" class="grid gap-4">
+      <div v-show="activeTab === 'vehicle'" class="grid gap-4">
         <div class="grid gap-4 md:grid-cols-2">
           <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>CRSP Value (KES)</span><input v-model="crsp" class="min-h-13 w-full rounded-2xl border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]" inputmode="decimal" placeholder="e.g. 3,200,000" @input="crsp = formatMoneyInput(crsp)" /></label>
-          <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Engine CC</span><input v-model="engineCc" class="min-h-13 w-full rounded-2xl border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]" type="number" min="0" placeholder="e.g. 1490" /></label>
+          <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Engine CC</span><input v-model="engineCc" class="min-h-13 w-full rounded-2xl border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]" type="number" min="0" placeholder="e.g. 1490; electric: 0" /></label>
         </div>
         <div class="grid gap-4 md:grid-cols-2">
           <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Fuel Type</span><select v-model="fuel" class="min-h-13 w-full rounded-2xl border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]"><option v-for="option in fuelOptions" :key="option.value" :value="option.value">{{ option.label }}</option></select></label>
           <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Vehicle Age</span><select v-model="age" class="min-h-13 w-full rounded-2xl border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]"><option v-for="option in ageOptions" :key="option.value" :value="option.value">{{ option.label }}</option></select></label>
         </div>
-        <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Condition</span><select v-model="condition" class="min-h-13 w-full rounded-2xl border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]"><option value="excellent">Excellent</option></select></label>
+        <button class="min-h-12 rounded-2xl border-2 border-[var(--color-brand-navy)] px-5 py-3 font-extrabold text-[var(--color-brand-navy)]" type="button" aria-haspopup="dialog" @click="search?.open()">Search Vehicle CRSP</button>
+        <p v-if="chosen" role="status" class="content-text text-sm">{{ chosen }}</p>
+        <VehicleCrspSearch ref="search" @select="useVehicle" />
         <button class="inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-[var(--color-brand-red)] px-5 py-3 font-black text-white shadow-lg transition hover:bg-[var(--color-brand-red-dark)]" type="button" @click="calculateVehicle"><Icon class="h-[1.1em] w-[1.1em] shrink-0" name="lucide:calculator" aria-hidden="true" /> Calculate Duty</button>
 
         <div v-if="vehicleResult" class="mt-3 grid rounded-3xl bg-[linear-gradient(135deg,var(--color-brand-navy),#1a2d4d)] p-5 text-white lg:p-7" aria-live="polite">
@@ -203,7 +214,7 @@ onMounted(() => {
         </div>
       </div>
 
-      <div v-else-if="activeTab === 'cargo'" class="grid gap-4">
+      <div v-show="activeTab === 'cargo'" class="grid gap-4">
         <div class="grid gap-4 md:grid-cols-2">
           <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Currency</span><select v-model="currency" class="min-h-13 w-full rounded-2xl border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]"><option v-for="[value, label] in currencies" :key="value" :value="value">{{ label }}</option></select></label>
           <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>CIF Value</span><input v-model="cif" class="min-h-13 w-full rounded-2xl border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]" inputmode="decimal" placeholder="e.g. 15,000" @input="cif = formatMoneyInput(cif)" /></label>
@@ -224,11 +235,11 @@ onMounted(() => {
         </div>
       </div>
 
-      <div v-else class="grid gap-4">
+      <div v-show="activeTab === 'crsp'" class="grid gap-4">
         <p class="text-[var(--color-text-muted)]">Have a customs value? Work backwards to find the original CRSP. Then use that CRSP in the Vehicle Import tab to calculate taxes for similar vehicles of different ages.</p>
         <div class="grid gap-4 md:grid-cols-2">
           <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Customs Value (KES)</span><input v-model="customsValue" class="min-h-13 w-full rounded-2xl border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]" inputmode="decimal" placeholder="e.g. 868,966" @input="customsValue = formatMoneyInput(customsValue)" /></label>
-          <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Engine CC</span><input v-model="crspEngineCc" class="min-h-13 w-full rounded-2xl border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]" type="number" min="0" placeholder="e.g. 1490" /></label>
+          <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Engine CC</span><input v-model="crspEngineCc" class="min-h-13 w-full rounded-2xl border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]" type="number" min="0" placeholder="e.g. 1490; electric: 0" /></label>
         </div>
         <div class="grid gap-4 md:grid-cols-2">
           <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Fuel Type</span><select v-model="crspFuel" class="min-h-13 w-full rounded-2xl border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]"><option v-for="option in fuelOptions" :key="option.value" :value="option.value">{{ option.label }}</option></select></label>

@@ -13,6 +13,13 @@
     "address": "BP Plaza, 3rd Floor, Umoja Rd, Mombasa",
     "whatsapp": "https://wa.me/254786850801"
   },
+  "headerButton": { "label": "Get Quote", "href": "/#quote-form" },
+  "headerButtons": [
+    { "path": "/", "label": "WhatsApp Quote", "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20a%20freight%20quote" },
+    { "path": "/customs-clearance-kenya.html", "label": "WhatsApp Quote", "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20customs%20clearance%20support%20in%20Kenya" },
+    { "path": "/customs-exemption-processing-kenya.html", "label": "WhatsApp Exemptions Desk", "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20customs%20exemption%20processing%20support" },
+    { "path": "/kra-customs-bonds-cb1-cb1a-cb10-kenya.html", "label": "WhatsApp Bond Desk", "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20help%20with%20a%20KRA%20customs%20bond%20CB1%20CB1A%20or%20CB10" }
+  ],
   "navLinks": [
     { "label": "Services", "href": "/#services" },
     { "label": "Coverage", "href": "/#coverage" },
@@ -45,6 +52,7 @@
     { "label": "Import from South Africa", "href": "/import-car-from-south-africa-to-kenya.html" },
     { "label": "Bonded Warehouse Kenya", "href": "/customs-bonded-warehouse-kenya.html" },
     { "label": "KRA Customs Bonds CB1/CB1A/CB10", "href": "/kra-customs-bonds-cb1-cb1a-cb10-kenya.html" },
+    { "label": "Customs Exemption Processing", "href": "/customs-exemption-processing-kenya.html" },
     { "label": "Logistics Blog", "href": "/blog.html" },
     { "label": "LCL Consolidation", "href": "/ocean-freight.html#lcl-consolidation" },
     { "label": "Customs Consultancy", "href": "/customs-consultancy.html" },
@@ -64,6 +72,5 @@
     "KIFWA Member No: M2294",
     "Customs License: CAL/001526/24",
     "KPA No. 10**39"
-  ],
-  "proof": "200+ cargo files handled monthly | Zero cargo-loss record to date"
+  ]
 }

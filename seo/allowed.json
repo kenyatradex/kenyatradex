@@ -1,0 +1,43 @@
+[
+  {
+    "kind": "alt",
+    "values": [
+      "Kenya Tradex logo",
+      "Kenya Tradex Logo",
+      "Kenya Tradex"
+    ],
+    "reason": "The logo's own alternative text, now the same on every page."
+  },
+  {
+    "kind": "heading",
+    "values": [
+      "Kenya Tradex"
+    ],
+    "reason": "The company name above the footer links on blog pages; still in the footer as text."
+  },
+  {
+    "kind": "text",
+    "path": "/import-duty-calculator.html",
+    "values": [
+      "Fetching rate...",
+      "📱 Install this calculator as an app for quick access"
+    ],
+    "reason": "Messages his script shows for a moment, not page text."
+  },
+  {
+    "kind": "link",
+    "path": "/import-duty-calculator.html",
+    "values": [
+      "https://marlitechsolutions.com/"
+    ],
+    "reason": "A 'Powered by' credit for the old build, on this one page."
+  },
+  {
+    "kind": "text",
+    "path": "/",
+    "values": [
+      "Track cargo by BL No."
+    ],
+    "reason": "A second button to the same address as 'Track cargo by BL', which stays."
+  }
+]

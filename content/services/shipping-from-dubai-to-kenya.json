@@ -4,136 +4,190 @@
   "title": "Shipping from Dubai to Kenya | Jebel Ali to Mombasa Transit Time",
   "description": "Shipping from Dubai to Kenya by ocean or air freight with Jebel Ali to Mombasa transit time, cargo charges, customs clearance and delivery support.",
   "canonical": "https://kenyatradex.africa/shipping-from-dubai-to-kenya.html",
-  "image": "/images/dubai-shipping-hero.jpg",
+  "image": "/images/dubai-shipping-hero-1200.webp",
   "hero": {
-    "eyebrow": "",
+    "eyebrow": "Shipping from Dubai to Kenya",
     "heading": "Ocean & Air Freight from UAE to Kenya",
     "lead": "Kenya Tradex provides fast, reliable shipping from Dubai to Kenya with ocean freight (7-12 days) and air freight (1-2 days) from Jebel Ali port. Full customs clearance at Mombasa port included.",
-    "image": "/images/dubai-shipping-hero.jpg",
-    "imageAlt": "Ocean & Air Freight from UAE to Kenya"
+    "paragraphs": [
+      "**Updated November 8, 2026** | Published by [Kenya Tradex Logistics Team](/about.html#editorial-team)"
+    ],
+    "actions": [
+      {
+        "label": "Get shipping quote",
+        "href": "#quote-form"
+      },
+      {
+        "label": "Learn more",
+        "href": "#details"
+      }
+    ],
+    "image": "/images/dubai-shipping-hero-1200.webp",
+    "imageAlt": "Container ship at Jebel Ali port Dubai - shipping from Dubai to Kenya"
   },
   "blocks": [
     {
-      "type": "text",
-      "title": "Ocean & Air Freight from UAE to Kenya",
-      "body": "Kenya Tradex provides fast, reliable shipping from Dubai to Kenya with ocean freight (7-12 days) and air freight (1-2 days) from Jebel Ali port. Full customs clearance at Mombasa port included.",
+      "type": "continued",
+      "id": "details",
       "paragraphs": [
-        "Updated June 27, 2026 | Reviewed by Kenya Tradex UAE trade desk"
+        "Related services: [Ocean Freight](/ocean-freight.html) | [Clearing & Forwarding](/clearing-forwarding.html) | [Shipping from China](/shipping-from-china.html) | [Vehicle Import](/vehicle-import-to-kenya.html)"
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Shipping from Dubai to Kenya - Your Complete Guide",
-      "body": "The United Arab Emirates, particularly Dubai, is one of East Africa's most important trade partners. With Jebel Ali Port as a global re-export hub, UAE offers competitive pricing, flexible order quantities, and faster transit times than many other origins. Kenya Tradex provides end-to-end shipping solutions from UAE ports and airports to Mombasa.",
       "paragraphs": [
-        "Sea freight from Jebel Ali to Mombasa is commonly planned around 7 to 12 days. Air freight from Dubai to Kenya can move faster, often around 1 to 2 days, but the full delivery timeline also depends on cargo readiness, vessel cut-off, customs clearance, release and final delivery after arrival.",
-        "Also shipping from other origins? See our shipping from China , our Jebel Ali to Mombasa transit time guide , or vehicle import services ."
-      ],
-      "items": [
-        "Ocean Freight (FCL/LCL): Full container (20ft/40ft) or shared container options from Jebel Ali and other UAE ports.",
-        "Air Freight: Fast delivery from Dubai International Airport (DXB) and Sharjah International Airport.",
-        "Customs Clearance: Full KRA customs processing at Mombasa port or JKIA airport.",
-        "Door-to-Door Delivery: Transport from Mombasa port to your warehouse or business location.",
-        "Transit Bonds: For cargo continuing to Uganda, Rwanda, Burundi, DRC, or South Sudan.",
-        "Cargo Insurance: Optional coverage for your shipment during transit."
+        "Kenya Tradex coordinates UAE supplier collection, FCL/LCL or air booking, export documents, Kenya customs clearance and onward delivery. Compare quotations on the same Incoterm and delivery scope: collection, Jebel Ali handling, freight, destination charges and taxes may be billed by different parties."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
+      "title": "Quick answer: Jebel Ali to Mombasa transit time",
+      "level": 3,
+      "paragraphs": [
+        "**Allow for the whole shipment, not only the flight or sea leg.** The indicative 7-12-day sea and 1-2-day air windows exclude collection, cargo acceptance, consolidation and final release/delivery. Confirm the booked service and use our [Jebel Ali timing guide](/jebel-ali-to-mombasa-transit-time.html) for the milestone checklist.",
+        "Also shipping from other origins? See our [shipping from China](/shipping-from-china.html), our [Jebel Ali to Mombasa transit time guide](/jebel-ali-to-mombasa-transit-time.html), or [vehicle import services](/vehicle-import-to-kenya.html). For commercial cargo, use the [Kenya cargo duty calculator](/import-duty-calculator.html) to plan the tax side before shipment."
+      ],
+      "cards": [
+        {
+          "title": "7-12",
+          "body": "Days Sea Freight"
+        },
+        {
+          "title": "1-2",
+          "body": "Days Air Freight"
+        },
+        {
+          "title": "3+",
+          "body": "UAE Ports & Airports"
+        },
+        {
+          "title": "24/7",
+          "body": "Tracking Support"
+        }
+      ]
+    },
+    {
+      "type": "continued",
+      "items": [
+        "**Ocean Freight (FCL/LCL):** Full container (20ft/40ft) or shared container options from Jebel Ali and other UAE ports.",
+        "**Air Freight:** Fast delivery from Dubai International Airport (DXB) and Sharjah International Airport.",
+        "**Customs Clearance:** Full KRA customs processing at Mombasa port or JKIA airport.",
+        "**Door-to-Door Delivery:** Transport from Mombasa port to your warehouse or business location.",
+        "**Transit Bonds:** For cargo continuing to Uganda, Rwanda, Burundi, DRC, or South Sudan.",
+        "**Cargo Insurance:** Optional coverage for your shipment during transit."
+      ]
+    },
+    {
+      "type": "continued",
+      "paragraphs": [
+        "Licensed by Kenya Revenue Authority\nMember of Kenya International Freight and Warehousing Association (KIFWA)"
+      ]
+    },
+    {
+      "type": "section",
       "title": "Why Import from UAE?",
       "items": [
-        "Short Transit Time: Just 7-12 days sea freight from Jebel Ali to Mombasa - faster than China or India routes.",
-        "Re-Export Hub: Dubai's position as a global re-export center means access to goods from around the world with flexible minimum orders.",
-        "No Language Barriers: English widely spoken in UAE business transactions.",
-        "Established Trade Routes: Long-standing shipping relationships between UAE and East Africa.",
-        "Quality Suppliers: Established markets and verified suppliers in textiles, electronics, machinery, and consumer goods."
+        "**Short Transit Time:** Just 7-12 days sea freight from Jebel Ali to Mombasa - faster than China or India routes.",
+        "**Re-Export Hub:** Dubai's position as a global re-export center means access to goods from around the world with flexible minimum orders.",
+        "**No Language Barriers:** English widely spoken in UAE business transactions.",
+        "**Established Trade Routes:** Long-standing shipping relationships between UAE and East Africa.",
+        "**Quality Suppliers:** Established markets and verified suppliers in textiles, electronics, machinery, and consumer goods."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Major UAE Ports and Airports We Ship From",
-      "body": "Route-specific planning: if you are comparing Jebel Ali to Mombasa sea transit time , our transit time guide covers sailing windows, LCL vs FCL timing and what usually adds extra days after vessel arrival. Read the Jebel Ali transit time guide .",
       "items": [
-        "Jebel Ali Port (Dubai): The Middle East's largest container port, frequent sailings to Mombasa, competitive rates.",
-        "Port of Khalid (Sharjah): Alternative port with good connections to East Africa.",
-        "Dubai International Airport (DXB): Major air cargo hub with daily flights to Nairobi (NBO).",
-        "Sharjah International Airport: Cost-effective air freight option with regular cargo flights."
+        "**Jebel Ali Port (Dubai):** The Middle East's largest container port, frequent sailings to Mombasa, competitive rates.",
+        "**Port of Khalid (Sharjah):** Alternative port with good connections to East Africa.",
+        "**Dubai International Airport (DXB):** Major air cargo hub with daily flights to Nairobi (NBO).",
+        "**Sharjah International Airport:** Cost-effective air freight option with regular cargo flights."
       ]
     },
     {
-      "type": "list",
+      "type": "continued",
+      "paragraphs": [
+        "**Route-specific planning:** if you are comparing **Jebel Ali to Mombasa sea transit time**, our transit time guide covers sailing windows, LCL vs FCL timing and what usually adds extra days after vessel arrival. [Read the Jebel Ali transit time guide](/jebel-ali-to-mombasa-transit-time.html)."
+      ]
+    },
+    {
+      "type": "section",
       "title": "Common Products Imported from UAE to Kenya",
       "items": [
-        "Textiles & Fabrics: Garments, textiles, and fashion accessories from Dubai's established textile markets.",
-        "Electronics: Smartphones, computers, TVs, and consumer electronics re-exported through UAE.",
-        "Machinery: Industrial equipment, agricultural machinery, and construction tools.",
-        "Plastics & Chemicals: Raw materials for Kenyan manufacturing and processing industries.",
-        "Building Materials: Steel, aluminum, plumbing supplies, and construction equipment.",
-        "Vehicle Parts: Spare parts for cars, trucks, and heavy equipment.",
-        "Consumer Goods: Household items, cosmetics, and retail products."
+        "**Textiles & Fabrics:** Garments, textiles, and fashion accessories from Dubai's established textile markets.",
+        "**Electronics:** Smartphones, computers, TVs, and consumer electronics re-exported through UAE.",
+        "**Machinery:** Industrial equipment, agricultural machinery, and construction tools.",
+        "**Plastics & Chemicals:** Raw materials for Kenyan manufacturing and processing industries.",
+        "**Building Materials:** Steel, aluminum, plumbing supplies, and construction equipment.",
+        "**Vehicle Parts:** Spare parts for cars, trucks, and heavy equipment.",
+        "**Consumer Goods:** Household items, cosmetics, and retail products."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "How shipping from Dubai to Kenya works",
       "items": [
-        "Step 1: Share your cargo details including type, volume, origin (Dubai/Sharjah/Abu Dhabi), and destination in Kenya.",
-        "Step 2: We provide shipping quotes and book space with our carrier partners for the Jebel Ali to Mombasa route.",
-        "Step 3: Cargo is picked up from your supplier or consolidated at the UAE port.",
-        "Step 4: Shipment departs for Mombasa port (7-12 days sea, 1-2 days air).",
-        "Step 5: We handle customs clearance with KRA upon arrival at Mombasa.",
-        "Step 6: Cargo delivered to your warehouse or final destination."
+        "**Step 1:** Share your cargo details including type, volume, origin (Dubai/Sharjah/Abu Dhabi), and destination in Kenya.",
+        "**Step 2:** We provide shipping quotes and book space with our carrier partners for the Jebel Ali to Mombasa route.",
+        "**Step 3:** Cargo is picked up from your supplier or consolidated at the UAE port.",
+        "**Step 4:** Shipment departs for Mombasa port (7-12 days sea, 1-2 days air).",
+        "**Step 5:** We handle customs clearance with KRA upon arrival at Mombasa.",
+        "**Step 6:** Cargo delivered to your warehouse or final destination."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Shipping from Dubai questions",
-      "items": [
-        "How long does shipping from Dubai to Kenya take? \nOcean freight from Dubai (Jebel Ali) to Mombasa takes 7-12 days. Air freight is faster at 1-2 days. Kenya Tradex handles the entire process from pickup in UAE to delivery in Kenya.",
-        "What UAE ports do you ship from? \nWe ship from Jebel Ali Port (Dubai's main container hub), Port of Khalid (Sharjah), and Abu Dhabi ports. For air freight, we work with Dubai International Airport (DXB) and Sharjah International Airport.",
-        "How much does shipping from Dubai to Kenya cost? \nShipping costs from Dubai to Kenya are highly competitive. Contact Kenya Tradex for an accurate quote based on your cargo type, volume, and preferred shipping method. We provide transparent, all-inclusive pricing.",
-        "What products are commonly imported from UAE to Kenya? \nCommon imports from UAE include textiles, machinery, electronics, re-export goods, plastics, chemicals, building materials, vehicle parts, and consumer goods. Dubai's position as a re-export hub means many goods are available with flexible minimum order quantities."
-      ]
-    },
-    {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "Related services: Ocean Freight | Clearing & Forwarding | Shipping from China | Vehicle Import",
-        "Quick answer: Jebel Ali to Mombasa transit time",
-        "How long does shipping from Dubai to Kenya take? Ocean freight from Dubai (Jebel Ali) to Mombasa takes 7-12 days. Air freight is faster at 1-2 days. Kenya Tradex handles the entire process from pickup in UAE to delivery in Kenya.",
-        "What UAE ports do you ship from? We ship from Jebel Ali Port (Dubai's main container hub), Port of Khalid (Sharjah), and Abu Dhabi ports. For air freight, we work with Dubai International Airport (DXB) and Sharjah International Airport.",
-        "How much does shipping from Dubai to Kenya cost? Shipping costs from Dubai to Kenya are highly competitive. Contact Kenya Tradex for an accurate quote based on your cargo type, volume, and preferred shipping method. We provide transparent, all-inclusive pricing.",
-        "What products are commonly imported from UAE to Kenya? Common imports from UAE include textiles, machinery, electronics, re-export goods, plastics, chemicals, building materials, vehicle parts, and consumer goods. Dubai's position as a re-export hub means many goods are available with flexible minimum order quantities.",
-        "Get a shipping quote from Dubai",
-        "Share your cargo details and we'll provide shipping options from UAE to Kenya."
+      "id": "faq",
+      "faq": [
+        {
+          "question": "How long does shipping from Dubai to Kenya take?",
+          "answer": "Ocean freight from Dubai (Jebel Ali) to Mombasa takes 7-12 days. Air freight is faster at 1-2 days. Kenya Tradex handles the entire process from pickup in UAE to delivery in Kenya."
+        },
+        {
+          "question": "What UAE ports do you ship from?",
+          "answer": "We ship from Jebel Ali Port (Dubai's main container hub), Port of Khalid (Sharjah), and Abu Dhabi ports. For air freight, we work with Dubai International Airport (DXB) and Sharjah International Airport."
+        },
+        {
+          "question": "How much does shipping from Dubai to Kenya cost?",
+          "answer": "Shipping costs from Dubai to Kenya are highly competitive. Contact Kenya Tradex for an accurate quote based on your cargo type, volume, and preferred shipping method. We provide transparent, all-inclusive pricing."
+        },
+        {
+          "question": "What products are commonly imported from UAE to Kenya?",
+          "answer": "Common imports from UAE include textiles, machinery, electronics, re-export goods, plastics, chemicals, building materials, vehicle parts, and consumer goods. Dubai's position as a re-export hub means many goods are available with flexible minimum order quantities."
+        }
       ]
     }
   ],
-  "faq": [
+  "sidebar": [
     {
-      "question": "How long does shipping from Dubai to Kenya take?",
-      "answer": "Ocean freight from Dubai (Jebel Ali) to Mombasa takes 7-12 days. Air freight is faster at 1-2 days. Kenya Tradex handles the entire process from pickup in UAE to delivery in Kenya."
+      "type": "section",
+      "title": "Get a shipping quote from Dubai",
+      "level": 3,
+      "id": "quote-form",
+      "paragraphs": [
+        "Share your cargo details and we'll provide shipping options from UAE to Kenya."
+      ]
     },
     {
-      "question": "What UAE ports do you ship from?",
-      "answer": "We ship from Jebel Ali Port (Dubai's main container hub), Port of Khalid (Sharjah), and Abu Dhabi ports. For air freight, we work with Dubai International Airport (DXB) and Sharjah International Airport."
-    },
-    {
-      "question": "How much does shipping from Dubai to Kenya cost?",
-      "answer": "Shipping costs from Dubai to Kenya are highly competitive. Contact Kenya Tradex for an accurate quote based on your cargo type, volume, and preferred shipping method. We provide transparent, all-inclusive pricing."
-    },
-    {
-      "question": "What products are commonly imported from UAE to Kenya?",
-      "answer": "Common imports from UAE include textiles, machinery, electronics, re-export goods, plastics, chemicals, building materials, vehicle parts, and consumer goods. Dubai's position as a re-export hub means many goods are available with flexible minimum order quantities."
+      "type": "section",
+      "title": "Contact Kenya Tradex",
+      "level": 3,
+      "paragraphs": [
+        "[+254 721 596 259](tel:+254721596259)",
+        "[+254 786 850 801 (WhatsApp)](https://wa.me/254786850801)",
+        "[info@kenyatradex.africa](mailto:info@kenyatradex.africa)",
+        "Mombasa and Nairobi, Kenya"
+      ]
     }
   ],
   "form": {
-    "id": "shipping-from-dubai-to-kenya-form",
-    "pageName": "Shipping from Dubai to Kenya Inquiry",
-    "title": "Request Kenya Tradex support",
-    "intro": "Share the cargo file basics and Kenya Tradex will respond with the next practical step.",
-    "submitLabel": "Send quote request",
+    "id": "dubai-form",
+    "pageName": "Dubai Shipping Inquiry",
+    "title": "Get a shipping quote from Dubai",
+    "intro": "Share your cargo details and we'll provide shipping options from UAE to Kenya.",
+    "submitLabel": "Get shipping quote",
     "successMessage": "Request received. Kenya Tradex will respond shortly.",
     "fields": [
       {
@@ -157,12 +211,234 @@
         "placeholder": "(254) ___ ___ ___"
       },
       {
+        "name": "origin_port",
+        "label": "Origin location in UAE",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Origin in UAE *",
+          "Dubai (Jebel Ali)",
+          "Dubai (Other)",
+          "Sharjah",
+          "Abu Dhabi",
+          "Other UAE Location"
+        ]
+      },
+      {
+        "name": "shipping_method",
+        "label": "Shipping method",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Shipping method *",
+          "Sea Freight (FCL - Full Container)",
+          "Sea Freight (LCL - Shared Container)",
+          "Air Freight",
+          "Not sure - need advice"
+        ]
+      },
+      {
         "name": "message",
         "label": "Cargo details",
         "type": "textarea",
-        "placeholder": "Cargo details: type, volume, origin, destination, timing and any document or border requirements. *",
+        "placeholder": "Cargo details: product type, estimated volume (CBM) or weight (kg), destination in Kenya, and preferred timeline. *",
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "Quote via WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20a%20shipping%20quote%20from%20Dubai%20to%20Kenya"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Shipping from Dubai to Kenya | Jebel Ali to Mombasa Transit Time",
+      "og:description": "Shipping from Dubai to Kenya by ocean or air freight with Jebel Ali to Mombasa transit time, cargo charges, customs clearance and delivery support.",
+      "og:url": "https://kenyatradex.africa/shipping-from-dubai-to-kenya.html",
+      "og:image": "/images/dubai-shipping-hero.webp",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:locale": "en_KE"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Shipping from Dubai to Kenya | Jebel Ali to Mombasa Transit Time",
+      "twitter:description": "Shipping from Dubai to Kenya by ocean or air freight with Jebel Ali to Mombasa transit time, cargo charges, customs clearance and delivery support."
+    },
+    "meta": {
+      "author": "Kenya Tradex",
+      "geo.region": "KE",
+      "geo.placename": "Mombasa, Kenya",
+      "geo.position": "-4.0435;39.6682",
+      "ICBM": "-4.0435, 39.6682"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://kenyatradex.africa/#organization",
+        "name": "Kenya Tradex",
+        "alternateName": "Kenya Tradex Logistics",
+        "url": "https://kenyatradex.africa/",
+        "logo": "/images/kenya-tradex-logo.png",
+        "email": "info@kenyatradex.africa",
+        "telephone": "+254721596259",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ],
+        "award": "Licensed customs clearing agent - Kenya Revenue Authority",
+        "memberOf": {
+          "@type": "Organization",
+          "name": "Kenya International Freight and Warehousing Association (KIFWA)"
+        },
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "United Arab Emirates"
+          },
+          {
+            "@type": "Country",
+            "name": "Kenya"
+          },
+          {
+            "@type": "Country",
+            "name": "Uganda"
+          },
+          {
+            "@type": "Country",
+            "name": "Rwanda"
+          },
+          {
+            "@type": "Country",
+            "name": "Burundi"
+          },
+          {
+            "@type": "Country",
+            "name": "Democratic Republic of the Congo"
+          },
+          {
+            "@type": "Country",
+            "name": "South Sudan"
+          },
+          {
+            "@type": "Country",
+            "name": "Tanzania"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/shipping-from-dubai-to-kenya.html#service",
+        "name": "Shipping from Dubai to Kenya",
+        "provider": {
+          "@id": "https://kenyatradex.africa/#organization"
+        },
+        "serviceType": [
+          "Ocean freight from Dubai",
+          "Air freight from UAE",
+          "Sea shipping",
+          "Customs clearance",
+          "Door-to-door delivery"
+        ],
+        "areaServed": [
+          "United Arab Emirates",
+          "Dubai",
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan",
+          "Tanzania"
+        ],
+        "description": "Kenya Tradex provides fast, reliable shipping from Dubai to Kenya with ocean freight (7-12 days) and air freight (1-2 days) from Jebel Ali port. Full customs clearance at Mombasa port included."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How long does shipping from Dubai to Kenya take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ocean freight from Dubai (Jebel Ali) to Mombasa takes 7-12 days. Air freight is faster at 1-2 days. Kenya Tradex handles the entire process from pickup in UAE to delivery in Kenya."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What UAE ports do you ship from?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We ship from Jebel Ali Port (Dubai's main container hub), Port of Khalid (Sharjah), and Abu Dhabi ports. For air freight, we work with Dubai International Airport (DXB) and Sharjah International Airport."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does shipping from Dubai to Kenya cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Shipping costs from Dubai to Kenya are highly competitive. Contact Kenya Tradex for an accurate quote based on your cargo type, volume, and preferred shipping method. We provide transparent, all-inclusive pricing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What products are commonly imported from UAE to Kenya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Common imports from UAE include textiles, machinery, electronics, re-export goods, plastics, chemicals, building materials, vehicle parts, and consumer goods. Dubai's position as a re-export hub means many goods are available with flexible minimum order quantities."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Shipping from Dubai",
+            "item": "https://kenyatradex.africa/shipping-from-dubai-to-kenya.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.9",
+    "order": 15,
+    "image": "/images/dubai-shipping-hero.jpg",
+    "imageTitle": "Shipping from Dubai to Kenya - ocean and air freight with Kenya Tradex"
   }
 }
