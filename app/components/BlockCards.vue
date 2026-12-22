@@ -12,6 +12,14 @@ type Card = {
 };
 const props = defineProps<{ cards: Card[]; wide?: boolean }>();
 
+/** Article cards open with short lines (category, date, minutes) before the text. */
+const parts = (card: Card) => {
+  const lines = (card.body || "").split("\n");
+  return card.image && lines.length > 2
+    ? { meta: lines.slice(0, -1), body: lines.at(-1)! }
+    : { meta: [], body: card.body || "" };
+};
+
 /** What the cards say decides how they're drawn. */
 const look = computed(() => {
   const all = (test: (card: Card) => unknown) => props.cards.every(test);
@@ -46,7 +54,10 @@ const look = computed(() => {
         <InlineText v-else :text="card.title" />
       </h3>
       <div v-if="card.body || card.items?.length || card.links?.length" class="content-text">
-        <p v-if="card.body"><InlineText :text="card.body" /></p>
+        <p v-if="parts(card).meta.length" class="meta">
+          <span v-for="line in parts(card).meta" :key="line">{{ line }}</span>
+        </p>
+        <p v-if="card.body"><InlineText :text="parts(card).body" /></p>
         <ul v-if="card.items?.length" class="list-disc space-y-1 pl-5">
           <li v-for="item in card.items" :key="item"><InlineText :text="item" /></li>
         </ul>
@@ -83,6 +94,16 @@ h3 {
 .logos img {
   width: auto;
   height: 3rem;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-ink);
+  font-size: 0.875rem;
+  font-weight: 700;
 }
 
 /* A line on the manifest. */
@@ -302,6 +323,72 @@ article:nth-child(5n + 5) {
   }
   .yard article:hover::before {
     opacity: 1;
+  }
+}
+
+/* The same few words come on what cargo there carries: air waybill tags, file tabs, road signs, cartons. */
+:global(.sky .plates article) {
+  border: 0;
+  border-radius: 0.9rem 0.9rem 0 0;
+  padding-top: 2.6rem;
+  background:
+    radial-gradient(circle at 50% 1.35rem, #9fd0ff 0 0.5rem, transparent 0.55rem),
+    linear-gradient(var(--color-ink) 0 0) 0 100% / 100% 0.4rem no-repeat,
+    #fff;
+  color: var(--color-ink);
+}
+:global(.sky .plates) {
+  gap: 0.75rem;
+}
+:global(.customs .plates article) {
+  border: 0;
+  border-top: 0.6rem solid var(--color-ink);
+  background: #ffe08a;
+  color: var(--color-ink);
+}
+:global(.road .plates article) {
+  border: 0;
+  border-radius: 0.6rem;
+  background: #0b6f3a;
+  box-shadow:
+    inset 0 0 0 4px #0b6f3a,
+    inset 0 0 0 7px white;
+  padding: 1.4rem 1.4rem 1.3rem;
+  color: white;
+}
+:global(.road .plates) {
+  gap: 0.6rem;
+}
+:global(.store .plates article) {
+  border: 0;
+  background:
+    linear-gradient(90deg, transparent 42%, rgb(255 255 255 / 0.32) 42% 58%, transparent 58%),
+    linear-gradient(rgb(10 16 48 / 0.14) 0 0) 0 100% / 100% 0.45rem no-repeat,
+    #dcae74;
+  color: var(--color-ink);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .photos .photo {
+    transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .photos article:hover .photo {
+    transform: scale(1.025);
+  }
+}
+
+/* In the yard, each container is set down as you reach it. */
+@supports (animation-timeline: view()) {
+  @media (min-width: 64rem) and (prefers-reduced-motion: no-preference) {
+    .yard article {
+      animation: set-down linear backwards;
+      animation-range: entry 0% entry 90%;
+      animation-timeline: view();
+    }
+  }
+}
+@keyframes set-down {
+  from {
+    translate: 0 -2.5rem;
   }
 }
 </style>

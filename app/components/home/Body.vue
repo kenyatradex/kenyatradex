@@ -17,13 +17,13 @@ const bands = computed(() => {
   }
   return out;
 });
-const COLOURS = ["paper", "navy", "paper", "sea", "road", "paper", "sky", "paper"];
+const COLOURS = ["paper", "navy", "paper", "sea", "sky", "paper", "store", "paper"];
 </script>
 
 <template>
   <div>
     <template v-for="(band, index) in bands" :key="index">
-      <HomeCoverage v-if="band[0]?.id === 'coverage'" :block="band[0]" />
+      <CoverageMap v-if="band[0]?.id === 'coverage'" :id="band[0].id" :eyebrow="band[0].eyebrow" :title="band[0].title" :countries="band[0].paragraphs || []" />
       <section v-else class="band" :class="[COLOURS[index % COLOURS.length], { deck: band[0]?.id === 'services' }]">
         <div class="site-container"><ContentBlocks wide :blocks="band" /></div>
       </section>

@@ -5,6 +5,11 @@ import { PerspectiveCamera, PCFShadowMap, NoToneMapping, Scene, WebGLRenderer } 
  * the browser has no WebGL or would draw it in software, so the caller keeps the drawn version.
  */
 export function createStage(canvas: HTMLCanvasElement) {
+  // Asked on a spare canvas first: three writes errors to the console when it can't start.
+  const probe = document.createElement("canvas").getContext("webgl2", { failIfMajorPerformanceCaveat: true });
+  if (!probe) throw new Error("No WebGL");
+  probe.getExtension("WEBGL_lose_context")?.loseContext();
+
   const renderer = new WebGLRenderer({
     canvas,
     antialias: true,

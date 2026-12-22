@@ -18,11 +18,34 @@ useHead(getPageHead(post.value));
       :byline="post.byline"
     />
     <WhatsAppButton v-bind="post.whatsapp" />
-    <section class="site-container py-14 lg:py-24">
+    <section class="article-page site-container py-14 lg:py-24">
+      <PageContents class="article-guide" title="In This Guide" :links="post.contents" />
       <article class="article-prose">
-        <PageContents title="In This Guide" :links="post.contents" />
         <ContentRenderer :value="post" />
       </article>
     </section>
   </div>
 </template>
+
+<style scoped>
+.article-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem 5rem;
+}
+@media (min-width: 64rem) {
+  .article-page {
+    grid-template-columns: 18rem minmax(0, 1fr);
+    align-items: start;
+  }
+  .article-guide {
+    position: sticky;
+    top: 6.5rem;
+    max-height: calc(100vh - 8rem);
+    overflow-y: auto;
+  }
+  .article-prose {
+    margin-inline: 0;
+  }
+}
+</style>

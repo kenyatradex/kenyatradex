@@ -45,13 +45,19 @@ body.menu-open {
   overflow: hidden;
 }
 
+/* Anything a link can jump to stops below the floating menu. */
+:where([id]) {
+  scroll-margin-top: 7rem;
+}
+
 ::selection {
   background: color-mix(in oklab, var(--color-brand-red) 24%, white);
 }
 
 :focus-visible {
-  outline: 3px solid color-mix(in oklab, var(--color-brand-red) 75%, white);
-  outline-offset: 3px;
+  outline: 3px solid var(--color-ink);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px white;
 }
 
 .site-container {
@@ -63,7 +69,8 @@ body.menu-open {
 .sea {
   --place: #58cdc6;
 }
-.customs {
+.customs,
+.port {
   --place: #ffc21a;
 }
 .road {
@@ -71,6 +78,9 @@ body.menu-open {
 }
 .sky {
   --place: #9fd0ff;
+}
+.store {
+  --place: #86d49a;
 }
 
 .page-hero-title,
@@ -105,6 +115,14 @@ body.menu-open {
   font-weight: 800;
   line-height: 1.2;
   text-decoration: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .button {
+    transition: transform 0.2s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .button:active {
+    transform: translateY(2px);
+  }
 }
 .button.outline {
   background: transparent;
@@ -264,6 +282,15 @@ body.menu-open {
   border-color: var(--color-brand-red) !important;
   box-shadow: 0 0 0 3px
     color-mix(in oklab, var(--color-brand-red) 16%, transparent);
+}
+
+/* Moving between pages: a short cross-fade, with the menu standing still. */
+.site-header {
+  view-transition-name: site-header;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.28s;
 }
 
 @media (max-width: 390px) {

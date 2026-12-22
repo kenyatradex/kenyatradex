@@ -73,7 +73,7 @@ onBeforeUnmount(() => {
   inset: 0.4rem -1rem;
   z-index: -1;
   border-radius: 1.1rem;
-  background: rgb(255 255 255 / 0.86);
+  background: rgb(255 255 255 / 0.95);
   box-shadow: 0 0.6rem 1.6rem rgb(10 16 48 / 0.16);
   backdrop-filter: blur(14px) saturate(1.4);
   content: "";
@@ -83,6 +83,22 @@ onBeforeUnmount(() => {
 .site-header:is(.afloat, .open) .bar::before {
   opacity: 1;
 }
+/* Where the browser can, the scroll itself brings the pane in, before any script has run. */
+@supports (animation-timeline: scroll()) {
+  .site-header .bar::before {
+    animation: pane linear both;
+    animation-range: 0 3rem;
+    animation-timeline: scroll(root);
+  }
+}
+.site-header.open .bar::before {
+  animation: none;
+}
+@keyframes pane {
+  to {
+    opacity: 1;
+  }
+}
 /* Without script nothing can tell it to appear, so it always shows. */
 @media (scripting: none) {
   .site-header .bar::before {
@@ -90,6 +106,32 @@ onBeforeUnmount(() => {
   }
 }
 @media (max-width: 79.99rem) {
+  .menu {
+    gap: 0;
+  }
+  .menu li + li {
+    border-top: 1px solid rgb(10 16 48 / 0.15);
+  }
+  .menu li:last-child {
+    border: 0;
+    padding-top: 1rem;
+  }
+  .menu li a {
+    border-radius: 0.5rem;
+    font-size: 1.125rem;
+  }
+  .menu li:last-child a {
+    width: 100%;
+  }
+  .open .menu {
+    transition:
+      opacity 0.22s,
+      transform 0.32s cubic-bezier(0.2, 0.7, 0.2, 1);
+    @starting-style {
+      opacity: 0;
+      transform: translateY(-0.75rem);
+    }
+  }
   .site-header .bar::before {
     inset-inline: -0.5rem;
   }

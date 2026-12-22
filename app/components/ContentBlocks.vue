@@ -37,8 +37,8 @@ const isBig = (block: Block) => block.title && (block.level || 2) < 3;
 /** Several very short lines in a row are facts, not paragraphs. */
 const isFact = (text: string) => text.length < 48 && !/[[\n]/.test(text);
 const facts = (block: Block) => {
-  const found = block.title ? [] : (block.paragraphs || []).filter(isFact);
-  return found.length > 2 ? found : [];
+  const found = (block.paragraphs || []).filter(isFact);
+  return found.length > (block.title ? 5 : 2) ? found : [];
 };
 const paragraphs = (block: Block) => {
   const short = facts(block);
@@ -106,15 +106,7 @@ const isTerms = (items: string[]) => items.every((item) => /^\*\*[^*]+\*\*/.test
       <li v-for="step in block.steps" :key="step"><InlineText :text="step" /></li>
     </ol>
     <BlockCards v-if="block.cards?.length" class="cards-gap" :cards="block.cards" :wide="wide" />
-    <div v-if="block.faq?.length" class="faq">
-      <details v-for="item in block.faq" :key="item.question">
-        <summary>
-          <h3>{{ item.question }}</h3>
-          <Icon name="lucide:plus" aria-hidden="true" />
-        </summary>
-        <p class="content-text"><InlineText :text="item.answer" /></p>
-      </details>
-    </div>
+    <FaqList v-if="block.faq?.length" class="mt-6" :items="block.faq" />
     <p v-if="block.links?.length" class="flex flex-wrap gap-3">
       <template v-for="link in block.links" :key="link.href + link.label">
         <NuxtLink
@@ -225,42 +217,5 @@ const isTerms = (items: string[]) => items.every((item) => /^\*\*[^*]+\*\*/.test
 }
 .route li:last-child {
   padding-bottom: 0.5rem;
-}
-
-.faq {
-  margin-top: 1.5rem;
-  border-bottom: 2px solid var(--color-ink);
-}
-.faq details {
-  border-top: 2px solid var(--color-ink);
-}
-.faq summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
-  min-height: 3.75rem;
-  padding-block: 0.8rem;
-  cursor: pointer;
-  list-style: none;
-}
-.faq summary::-webkit-details-marker {
-  display: none;
-}
-.faq h3 {
-  font-size: 1.15rem;
-  font-weight: 800;
-  line-height: 1.3;
-}
-.faq summary :deep(.iconify) {
-  flex: none;
-  font-size: 1.5rem;
-  transition: transform 0.25s;
-}
-.faq [open] summary :deep(.iconify) {
-  transform: rotate(45deg);
-}
-.faq details > p {
-  padding-bottom: 1.4rem;
 }
 </style>
