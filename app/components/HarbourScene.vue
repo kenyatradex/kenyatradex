@@ -3,7 +3,7 @@
  * The harbour at work: the giraffe takes the containers off the ship one at a time and sets each on a truck, the truck
  * leaves and the other backs in. Its neck only reaches the near pile, so when that's gone the hippo noses the ship along
  * and it takes the other. When the ship is unloaded the hippo sees it out and brings it back full.
- * Lengths are the drawing's own (1600 by 1000); where things start is in art/scenes.mjs.
+ * Lengths are the drawing's own (1600 by 1130); where things start is in art/scenes.mjs.
  */
 type Point = [number, number];
 const scene = useTemplateRef("scene");
@@ -67,7 +67,7 @@ const ropeTo = (neck: number, top: number) => top - SLING - reach(neck).mouth[1]
 const now = { neck: 0, rope: SHORT, free: 1, follow: 0, ship: 0, hippo: 1, a: 0, b: AWAY, dip: 0 };
 const place: Array<"ship" | "hook" | "a" | "b" | "delivered"> = ["ship", "ship", "hook", "ship", "ship", "ship"];
 
-const { go, rest, move, show, part } = useStage(scene, [1600, 1000], now, { story: work, draw, pace: (name) => (name === "neck" || name === "rope" ? 1 - bliss : 1) });
+const { go, rest, move, show, part } = useStage(scene, [1600, 1130], now, { story: work, draw, pace: (name) => (name === "neck" || name === "rope" ? 1 - bliss : 1) });
 /** How far it has forgotten its work: it stops for as long as it's being petted. */
 let bliss = 0;
 let sway = 0;

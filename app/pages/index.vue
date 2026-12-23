@@ -213,9 +213,9 @@ h1 {
 @media (min-width: 48rem) {
   .harbour {
     /* As wide as the window, unless that would push the truck below it: then it keeps to the right and the sea goes on to the left. */
-    --wide: max(60rem, 60vw, min(100vw, 162svh));
+    --wide: max(60rem, 60vw, min(100vw, 148svh));
     display: block;
-    height: max(var(--wide) * 0.595 + 7vw, 44rem);
+    height: max(var(--wide) * 0.676 + 7vw, 44rem);
   }
   .harbour .view {
     position: absolute;
@@ -242,6 +242,12 @@ h1 {
     flex-direction: column;
     align-items: flex-start;
     gap: 0.7rem;
+  }
+}
+/* An upright tablet: the words go above the ship, not beside it. */
+@media (min-width: 48rem) and (max-width: 63.99rem) and (orientation: portrait) {
+  .harbour {
+    height: 56rem;
   }
 }
 /* On a low window the WhatsApp button would sit on the truck, so the scene moves in from the corner. */
