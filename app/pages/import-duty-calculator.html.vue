@@ -1,9 +1,7 @@
 <script setup lang="ts">
-const { data: page } = await useAsyncData("page:import-duty-calculator", () =>
-  queryCollection("pages").where("slug", "=", "import-duty-calculator").first(),
-);
+definePageMeta({ content: () => ["pages", "import-duty-calculator"] });
 
-if (!page.value) throw createError({ statusCode: 404, statusMessage: "Calculator Page Not Found" });
+const page = await usePageContent("pages", "import-duty-calculator");
 
 // The form's own title and introduction are drawn by the form.
 const blocks = computed(() => (page.value?.blocks || []).filter((block) => block.id !== "quote-form"));

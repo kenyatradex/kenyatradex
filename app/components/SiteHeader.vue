@@ -1,7 +1,7 @@
 <script setup lang="ts">
 const open = ref(false)
 const route = useRoute()
-const { data: site } = await useAsyncData('site:settings:header', () => queryCollection('site').where('slug', '=', 'settings').first())
+const { data: site } = await useContentItem("site", "settings")
 const navLinks = computed(() => site.value?.navLinks || [])
 const brand = computed(() => site.value?.brand || { name: 'Kenya Tradex', headerTagline: 'Freight, Customs & Regional Logistics', logo: '/images/kenya-tradex-logo-header.png' })
 const button = computed(() => site.value?.headerButtons?.find(({ path }) => path === route.path) || site.value?.headerButton)

@@ -16,9 +16,7 @@ defineProps<{
 }>();
 
 const place = placeOf(useRoute().path);
-const { data: site } = await useAsyncData("site:settings:footer", () =>
-  queryCollection("site").where("slug", "=", "settings").first(),
-);
+const { data: site } = await useContentItem("site", "settings");
 const stamp = computed(() => {
   const [label, number] = (
     site.value?.credentials?.find((line: string) => line.startsWith("Customs License")) || ""

@@ -1,14 +1,9 @@
 <script setup lang="ts">
-definePageMeta({ layout: "default" });
+definePageMeta({ layout: "default", content: (route) => ["downloads", String(route.params.slug)] });
 
 const route = useRoute();
 const slug = String(route.params.slug || "");
-const { data: page } = await useAsyncData(`download:${slug}`, () =>
-  queryCollection("downloads").where("slug", "=", slug).first(),
-);
-
-if (!page.value)
-  throw createError({ statusCode: 404, statusMessage: "Download Not Found" });
+const page = await usePageContent("downloads", slug);
 
 const introBlock = computed(() => page.value?.blocks?.[0]);
 

@@ -1,11 +1,9 @@
 <script setup lang="ts">
+definePageMeta({ content: (route) => ["services", String(route.params.slug)] });
+
 const route = useRoute();
 const slug = String(route.params.slug || "");
-const { data: page } = await useAsyncData(`service:${slug}`, () =>
-  queryCollection("services").where("slug", "=", slug).first(),
-);
-
-if (!page.value) throw createError({ statusCode: 404, statusMessage: "Page Not Found" });
+const page = await usePageContent("services", slug);
 
 useHead(getPageHead(page.value));
 </script>

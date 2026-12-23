@@ -22,9 +22,7 @@ const answers = computed(
 );
 
 /** Pages about moving cargo across the region also get the map. */
-const { data: site } = await useAsyncData("site:settings:footer", () =>
-  queryCollection("site").where("slug", "=", "settings").first(),
-);
+const { data: site } = await useContentItem("site", "settings");
 const mapped = /^\/(overland-transport|transit-cargo|cross-border|project-logistics)/.test(props.page.path || "");
 </script>
 

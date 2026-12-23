@@ -1,11 +1,9 @@
 <script setup lang="ts">
-definePageMeta({ layout: "blog" });
+definePageMeta({ layout: "blog", content: (route) => ["blog", `/blog/${String(route.params.slug)}.html`] });
 
 const route = useRoute();
 const path = `/blog/${String(route.params.slug || "")}.html`;
-const { data: post } = await useAsyncData(`blog:${path}`, () => queryCollection("blog").path(path).first());
-
-if (!post.value) throw createError({ statusCode: 404, statusMessage: "Blog post not found" });
+const post = await usePageContent("blog", path);
 
 useHead(getPageHead(post.value));
 </script>
