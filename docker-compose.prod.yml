@@ -1,13 +1,9 @@
 services:
   app:
-    build:
-      context: .
-      dockerfile: Dockerfile
-      args:
-        NODE_VERSION: ${NODE_VERSION:-24-bookworm-slim}
-        STUDIO_REPOSITORY_OWNER: ${STUDIO_REPOSITORY_OWNER:-PrimalDjinn}
-        STUDIO_REPOSITORY_REPO: ${STUDIO_REPOSITORY_REPO:-kenyatradex}
-        STUDIO_REPOSITORY_BRANCH: ${STUDIO_REPOSITORY_BRANCH:-main}
+    # Built by GitHub (deploy.yml): the server hasn't the memory to build it. To go back to an earlier version, set
+    # IMAGE_TAG to that commit's full SHA.
+    image: ghcr.io/kenyatradex/kenyatradex:${IMAGE_TAG:-latest}
+    pull_policy: always
     restart: unless-stopped
     environment:
       NODE_ENV: production
