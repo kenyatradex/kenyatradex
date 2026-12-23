@@ -1,5 +1,68 @@
 {
+  "path": "/",
+  "slug": "home",
   "title": "Freight Forwarding & Customs Clearance Kenya | Kenya Tradex",
+  "description": "Freight forwarding, customs clearance and regional logistics from Mombasa and Nairobi for Kenya, Uganda, Rwanda, DRC and South Sudan.",
+  "canonical": "https://kenyatradex.africa/",
+  "image": "/images/home-hero-poster.webp",
+  "hero": {
+    "eyebrow": "Mombasa & Nairobi Freight Coordination",
+    "heading": "Freight forwarding and customs clearance for East African trade.",
+    "lead": "Kenya Tradex provides freight forwarding, customs clearance, warehousing and onward delivery for cargo moving through Port of Mombasa, Nairobi and major East African trade corridors. We support importers, exporters, manufacturers and project teams shipping into or out of Kenya, Uganda, Rwanda, Burundi, DRC, South Sudan and Tanzania.",
+    "paragraphs": [
+      "**Updated November 8, 2026** | [Kenya Tradex Customs & Logistics Team](/about.html#editorial-team)"
+    ],
+    "items": [
+      "**Ocean, air & road freight** FCL, LCL and urgent cargo solutions",
+      "**Customs clearance support** Import, export and transit documentation",
+      "**Regional delivery** Kenya, Uganda, Rwanda, Burundi, DRC, South Sudan and Tanzania"
+    ],
+    "actions": [
+      {
+        "label": "Get freight quote on WhatsApp",
+        "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20a%20freight%20quote%20for%20cargo%20from%20%5Borigin%5D%20to%20%5Bdestination%5D",
+        "external": true
+      },
+      {
+        "label": "Track cargo by BL",
+        "href": "https://wa.me/254786850801?text=Track%20BL%20No%3A",
+        "external": true
+      },
+      {
+        "label": "Quote Mombasa to Kampala",
+        "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20quote%201x20ft%20container%20from%20Mombasa%20to%20Kampala",
+        "external": true
+      },
+      {
+        "label": "Track cargo by BL No.",
+        "href": "https://wa.me/254786850801?text=Track%20BL%20No%3A",
+        "external": true
+      },
+      {
+        "label": "Estimate import duty",
+        "href": "/import-duty-calculator.html"
+      }
+    ],
+    "image": "/images/home-hero-poster.webp",
+    "imageAlt": ""
+  },
+  "heroBlocks": [
+    {
+      "type": "section",
+      "title": "Why businesses choose Kenya Tradex",
+      "items": [
+        "Single-partner coordination across forwarding, clearance, warehousing & delivery",
+        "Built around Port of Mombasa, Nairobi ICD and Jomo Kenyatta International Airport",
+        "Responsive quoting for commercial cargo, project logistics & cross-border moves"
+      ],
+      "links": [
+        {
+          "label": "View customs clearance",
+          "href": "/customs-clearance-kenya.html"
+        }
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "continued",
@@ -274,8 +337,6 @@
       ]
     }
   ],
-  "canonical": "https://kenyatradex.africa/",
-  "description": "Freight forwarding, customs clearance and regional logistics from Mombasa and Nairobi for Kenya, Uganda, Rwanda, DRC and South Sudan.",
   "form": {
     "id": "quote-form",
     "pageName": "Homepage Inquiry",
@@ -324,6 +385,10 @@
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20a%20freight%20quote"
   },
   "head": {
     "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -729,68 +794,8 @@
           }
         ]
       }
-    ],
-    "article": {}
+    ]
   },
-  "hero": {
-    "eyebrow": "Mombasa & Nairobi Freight Coordination",
-    "heading": "Freight forwarding and customs clearance for East African trade.",
-    "lead": "Kenya Tradex provides freight forwarding, customs clearance, warehousing and onward delivery for cargo moving through Port of Mombasa, Nairobi and major East African trade corridors. We support importers, exporters, manufacturers and project teams shipping into or out of Kenya, Uganda, Rwanda, Burundi, DRC, South Sudan and Tanzania.",
-    "paragraphs": [
-      "**Updated November 8, 2026** | [Kenya Tradex Customs & Logistics Team](/about.html#editorial-team)"
-    ],
-    "items": [
-      "**Ocean, air & road freight** FCL, LCL and urgent cargo solutions",
-      "**Customs clearance support** Import, export and transit documentation",
-      "**Regional delivery** Kenya, Uganda, Rwanda, Burundi, DRC, South Sudan and Tanzania"
-    ],
-    "actions": [
-      {
-        "label": "Get freight quote on WhatsApp",
-        "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20a%20freight%20quote%20for%20cargo%20from%20%5Borigin%5D%20to%20%5Bdestination%5D",
-        "external": true
-      },
-      {
-        "label": "Track cargo by BL",
-        "href": "https://wa.me/254786850801?text=Track%20BL%20No%3A",
-        "external": true
-      },
-      {
-        "label": "Quote Mombasa to Kampala",
-        "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20quote%201x20ft%20container%20from%20Mombasa%20to%20Kampala",
-        "external": true
-      },
-      {
-        "label": "Track cargo by BL No.",
-        "href": "https://wa.me/254786850801?text=Track%20BL%20No%3A",
-        "external": true
-      },
-      {
-        "label": "Estimate import duty",
-        "href": "/import-duty-calculator.html"
-      }
-    ],
-    "image": "/images/home-hero-poster.webp",
-    "imageAlt": ""
-  },
-  "heroBlocks": [
-    {
-      "type": "section",
-      "title": "Why businesses choose Kenya Tradex",
-      "items": [
-        "Single-partner coordination across forwarding, clearance, warehousing & delivery",
-        "Built around Port of Mombasa, Nairobi ICD and Jomo Kenyatta International Airport",
-        "Responsive quoting for commercial cargo, project logistics & cross-border moves"
-      ],
-      "links": [
-        {
-          "label": "View customs clearance",
-          "href": "/customs-clearance-kenya.html"
-        }
-      ]
-    }
-  ],
-  "image": "/images/home-hero-poster.webp",
   "sitemap": {
     "include": true,
     "lastmod": "2026-11-08",
@@ -799,10 +804,5 @@
     "order": 0,
     "image": "/images/home-hero-og.jpg",
     "imageTitle": "Kenya Tradex logistics operations - freight forwarding and customs clearance"
-  },
-  "slug": "home",
-  "whatsapp": {
-    "label": "WhatsApp",
-    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20a%20freight%20quote"
   }
 }

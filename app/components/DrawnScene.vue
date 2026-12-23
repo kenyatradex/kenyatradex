@@ -51,7 +51,7 @@ img {
   position: absolute;
   max-width: none;
 }
-.wink {
+:is(.wink, .squint) {
   opacity: 0;
 }
 /* Still: the first container on the hook and one truck waiting for it. HarbourScene.vue takes over from there. */
@@ -90,6 +90,10 @@ img {
   .night .beam { --move: drawn-sweep; --for: 7s; }
   .night .stars { --move: drawn-twinkle; --for: 2.4s; }
   :is(.hero, .night, .shore) .wink { animation: drawn-wink 5.5s steps(1) infinite; }
+
+  .hippo > .snout { animation: drawn-yawn var(--every, 17s) 3s ease-in-out infinite; }
+  .hippo > .squint { animation: drawn-squint 17s 3s infinite; }
+  .night .hippo > .snout { --every: 9s; }
 
   /* The small ones tell their story once when they come into view, and again when pointed at. */
   .on:not(.hero, .night, .shore, .foot) .part {
@@ -141,6 +145,8 @@ img {
 @keyframes drawn-float { from { transform: translateY(-0.5%) rotate(-0.7deg); } to { transform: translateY(0.9%) rotate(0.8deg); } }
 @keyframes drawn-lap { from { transform: translateY(5%); } to { transform: translateY(-7%); } }
 @keyframes drawn-scuttle { 0%, 20% { transform: none; } 24%, 32% { transform: translate(1.2%, -4%); } 28%, 36% { transform: translate(2.4%, 0); } 40%, 60% { transform: translateX(3.4%); } 64% { transform: translate(4.6%, -4%); } 68%, 100% { transform: translateX(6%); } }
+@keyframes drawn-yawn { 0%, 24%, 100% { transform: none; } 7% { transform: rotate(-24deg); } 11% { transform: rotate(-31deg); } 16% { transform: rotate(-29deg); } 20% { transform: rotate(3deg) scaleY(0.96); } }
+@keyframes drawn-squint { 0%, 3%, 23%, 100% { opacity: 0; } 5%, 20% { opacity: 1; } }
 @keyframes drawn-tilt { from { transform: rotate(-5deg); } to { transform: rotate(5deg); } }
 @keyframes drawn-sweep { from { transform: rotate(-7deg); } to { transform: rotate(10deg); } }
 @keyframes drawn-twinkle { to { opacity: 0.45; } }

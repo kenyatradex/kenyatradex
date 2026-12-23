@@ -47,9 +47,12 @@ const ship =
   F(R(1064, 722, 40, 7, 3), "#fff", 0.6) + S(E(1090, 742, 12), C.cream, { s: 0, w: 4 }) + L("M1090 742v24m-10-6q10 12 20 0", 4);
 const hippo =
   S("M330 870q-8-78 84-84q34-34 88-24q52 12 58 58q60-2 60 50Z", "#a88fc0", { s: 18 }) + S(E(438, 766, 13, 14), "#a88fc0", { s: 4 }) + S(E(512, 762, 13, 14), "#a88fc0", { s: 4 }) +
-  S("M462 816q24-26 84-20q66 4 72 42q0 40-76 40q-78 0-88-30Z", "#bfa8d3", { s: 12 }) + F(E(562, 812, 5, 7) + E(588, 814, 5, 7), C.ink) + eye(490, 796, 8) + L("M494 852q48 18 98 0", 4) + F(E(474, 826, 12, 8), C.coral, 0.5) +
+  S("M462 836q70 14 154 4q4 42-70 42q-80 0-84-46Z", "#bfa8d3", { s: 10 }) + eye(490, 796, 8) +
   G("rotate(-6 474 756)", S("M436 756q-4-34 38-34t38 34Z", "#fff", { s: 8 }), S(R(434, 748, 80, 14, 6), C.ink, { s: 0 }), F(E(474, 736, 6), C.gold)) +
   S(E(368, 836, 25), C.coral, { s: 5, inside: F(R(340, 830, 60, 11, 0), "#fff") + F(R(363, 806, 10, 60, 0), "#fff") }) + F(E(368, 836, 10), "#a88fc0") + L(E(368, 836, 10), 4);
+/** What a yawn shows. With the mouth shut the snout covers it. */
+const hippoMouth = S("M472 834q10-26 66-28q58 2 70 32q-60 16-136-4Z", "#8d2f45", { s: 0, w: 0 }) + F(E(546, 838, 42, 9), C.pink) + [578, 596].map((x) => S(R(x - 6, 822, 13, 18, 5), "#fff", { s: 0, w: 3.5 })).join("");
+const hippoSnout = S("M460 822q22-32 86-26q66 4 72 42q-8 14-74 14q-74 0-84-30Z", "#bfa8d3", { s: 10 }) + F(E(562, 812, 5, 7) + E(588, 814, 5, 7), C.ink) + F(E(480, 828, 12, 8), C.coral, 0.5);
 const plane = (x, y, k) => G(`translate(${x} ${y}) scale(${k})`,
   S("M30 6L-6-54h32l54 52Z", C.coral, { s: 7 }), S("M96 0L128-34h26l-16 38Z", C.aqua, { s: 0 }),
   S("M10 4q90-22 200-10q52 8 54 34q-4 28-70 32H96Q22 54 10 4Z", C.cream, { s: 13, inside: F("M0 34q130 22 280 0v60H0Z", C.aqua) }), S("M216-2q30 4 38 20h-40Z", C.sky, { s: 0, w: 4 }),
@@ -64,7 +67,7 @@ const hero = { name: "hero", w: 1600, h: 1000, x: 1.3, parts: [
   part("sea-back", F(waves(706, 1640, 90, 16), "#79d2cd") + [120, 300, 470, 1130].map((x, i) => crest(x, 738 + (i % 2) * 18)).join("")),
   part("ship", ship, [850, 830]),
   part("sea-mid", F(waves(806, 1640, 120, 22), "#4fbab8") + [60, 250, 700, 860, 1010].map((x, i) => crest(x, 846 + (i % 3) * 16, 1.2)).join("")),
-  part("hippo", hippo, [470, 860]),
+  part("hippo", hippo, [470, 860]), part("mouth", hippoMouth, [474, 840], "hippo"), part("snout", hippoSnout, [474, 840], "hippo"), part("squint", F(E(490, 794, 11, 12), "#a88fc0") + L("M480 797q10 7 20 0", 4.5), [490, 796], "hippo"),
   part("sea-front", F(waves(864, 1640, 150, 24), "#2f9d9a") + [90, 330, 560, 800, 980].map((x, i) => crest(x, 912 + (i % 2) * 30, 1.4)).join("")),
   part("quay", S("M1056 828H1720V1100H1100Z", "#f8dcb4", { s: 0, inside: F(P(1050, 824, 1084, 824, 1128, 1100, 1050, 1100), "#d9a56c") + F([1190, 1290, 1390, 1490, 1590].map((x) => P(x, 978, x + 62, 978, x + 66, 990, x + 4, 990)).join(""), C.gold) }) + S("M1106 838v-20q-12-14 14-14t14 14v20Z", C.red, { s: 5 }) + S(E(1092, 916, 13, 26), "#453457", { s: 4 })),
   part("giraffe", giraffeBody, [1330, 830]), part("neck", giraffeNeck, [1276, 570]), part("rope", F(R(1033.5, 298, 5, 100, 2), C.ink) + `<path d="M1000 290h72v120h-72Z" fill="none"/>`, [1036, 298]), part("head", giraffeHead, [1160, 250]), part("wink", F(E(1122, 232, 12, 14), C.gold) + L("M1111 236q11 8 22 0", 4.5), [1122, 234], "head"),
@@ -88,7 +91,7 @@ const night = { name: "night", w: 1200, h: 420, x: 1.3, parts: [
   part("beam", F(P(300, 150, 1080, 60, 1100, 250), "#ffe9b0", 0.16), [300, 150]),
   part("tower", F("M130 400q40-96 170-92t200 92Z", "#3f7f86") + S(P(270, 180, 330, 180, 346, 330, 254, 330), "#fff5e0", { s: 14, inside: F(P(250, 214, 350, 214, 350, 248, 250, 248) + P(240, 284, 360, 284, 360, 318, 240, 318), C.red) }) + S(R(258, 168, 84, 14, 5), C.ink, { s: 0 }) + S(R(276, 130, 48, 40, 5), "#ffe48f", { s: 0 }) + S("M266 132q34-46 68 0Z", C.red, { s: 5 })),
   part("sea", F(waves(356, 1240, 110, 18), "#256f7a") + crest(620, 388, 1.2) + crest(900, 380, 1.2) + crest(120, 392, 1.2)),
-  part("hippo", G("translate(330 -500)", hippo.replace(eye(490, 796, 8), F(E(490, 794, 10, 10), "#a88fc0") + L("M481 797q9 7 18 0", 4))), [800, 370]),
+  part("hippo", G("translate(330 -500)", hippo.replace(eye(490, 796, 8), F(E(490, 794, 10, 10), "#a88fc0") + L("M481 797q9 7 18 0", 4))), [800, 370]), part("mouth", G("translate(330 -500)", hippoMouth), [804, 340], "hippo"), part("snout", G("translate(330 -500)", hippoSnout), [804, 340], "hippo"),
   part("sea-front", F(waves(384, 1240, 140, 18), "#1c5a68")),
 ] };
 /** Where the harbour runs up onto the page. The sand is the page's own colour. */
