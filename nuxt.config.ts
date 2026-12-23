@@ -46,6 +46,8 @@ export default defineNuxtConfig({
   fonts: {
     families: [
       { name: "Inter", provider: "google", weights: [300, 400, 500, 600, 700, 800, 900] },
+      // The illustrated homepage (pages/illustrated.vue).
+      { name: "Young Serif", provider: "google", weights: [400] },
       // The lettering on the container. One narrow, heavy cut.
       {
         name: "Anybody",
