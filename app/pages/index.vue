@@ -41,12 +41,6 @@ const SCENES = {
   "/shipping-from-china.html": "china",
 } as const;
 const sceneOf = (href?: string) => SCENES[href as keyof typeof SCENES];
-
-/** Pointing at a card plays its little story again. */
-const again = reactive<Record<string, number>>({});
-const replay = (event: PointerEvent, href = "") => {
-  if (event.pointerType === "mouse") again[href] = (again[href] || 0) + 1;
-};
 </script>
 
 <template>
@@ -89,8 +83,8 @@ const replay = (event: PointerEvent, href = "") => {
           <p v-for="text in services.paragraphs" :key="text">{{ text }}</p>
         </div>
         <ul class="shelf">
-          <li v-for="card in services.cards" :key="card.title" :class="sceneOf(card.href)" @pointerenter="replay($event, card.href)">
-            <DrawnScene v-if="sceneOf(card.href)" :key="again[card.href || '']" :name="sceneOf(card.href)" />
+          <li v-for="card in services.cards" :key="card.title" :class="sceneOf(card.href)">
+            <DrawnScene v-if="sceneOf(card.href)" :name="sceneOf(card.href)" />
             <div class="label">
               <h3><NuxtLink :to="card.href || '/'">{{ card.title }}</NuxtLink></h3>
               <p>{{ card.body?.split("\n")[0] }}</p>
@@ -98,8 +92,8 @@ const replay = (event: PointerEvent, href = "") => {
             </div>
           </li>
         </ul>
-        <LinkRow v-for="text in also" :key="text" class="also" :text="text" />
       </div>
+      <LinkRow v-for="text in also" :key="text" class="also" :text="text" march />
     </section>
 
     <section v-if="founder" class="evening wavy wavy-end">
@@ -199,7 +193,7 @@ h1 {
 .words {
   position: relative;
   z-index: 1;
-  padding-top: calc(var(--header-height) + 2.5rem);
+  padding-top: calc(var(--header-height) + 3.5rem);
 }
 .actions {
   display: flex;
@@ -226,17 +220,14 @@ h1 {
   }
   h1 {
     max-width: 10.5em;
-    font-size: clamp(2.3rem, 4.15vw, 5.4rem);
+    font-size: clamp(2.3rem, 4.15vw, 4.4rem);
   }
   .words {
-    padding-top: calc(var(--header-height) + 1.6vw);
+    padding-top: calc(var(--header-height) + clamp(3rem, 5.6vw, 5rem));
   }
+  /* One above the other, clear of the ship. */
   .actions {
     margin-top: 1.8vw;
-  }
-}
-@media (min-width: 48rem) and (max-width: 70rem) {
-  .actions {
     flex-direction: column;
     align-items: flex-start;
     gap: 0.7rem;
@@ -345,15 +336,6 @@ h1 {
 .also {
   margin-top: 2.5rem;
 }
-.also :deep(a) {
-  border-radius: 2rem;
-  background: #fff;
-  box-shadow: inset 0 0 0 1.5px rgb(43 27 61 / 0.35);
-}
-.also :deep(a:hover) {
-  background: var(--ink);
-}
-
 .evening {
   overflow: hidden;
   padding-top: clamp(4rem, 8vw, 7rem);

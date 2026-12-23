@@ -1,5 +1,8 @@
 import { resolve } from "node:path";
 
+/** A day without asking again, then a month of showing the kept one while asking. */
+const KEEP_IMAGES = "public, max-age=86400, stale-while-revalidate=2592000";
+
 export default defineNuxtConfig({
   compatibilityDate: "2026-06-12",
   devtools: { enabled: true },
@@ -18,6 +21,8 @@ export default defineNuxtConfig({
     fonts: false,
     colorMode: false,
     content: true,
+    // Only the styles of the parts in use: the admin's sign-in, and what articles are made of.
+    experimental: { componentDetection: true },
     theme: {
       colors: ["primary", "success", "error", "neutral"],
       defaultVariants: {
@@ -27,13 +32,15 @@ export default defineNuxtConfig({
     },
   },
   experimental: { viewTransition: true },
+  // One stylesheet the browser keeps, instead of a copy inside every page.
+  features: { inlineStyles: false },
   app: {
     head: {
       htmlAttrs: { lang: "en" },
       meta: [
         { name: "viewport", content: "width=device-width, initial-scale=1.0, user-scalable=yes" },
         { name: "author", content: "Kenya Tradex" },
-        { name: "theme-color", content: "#0b1a33" },
+        { name: "theme-color", content: "#fffaf3" },
       ],
       link: [
         { rel: "icon", type: "image/png", sizes: "32x32", href: "/images/favicon-32.png" },
@@ -44,8 +51,9 @@ export default defineNuxtConfig({
     },
   },
   fonts: {
+    defaults: { subsets: ["latin"], styles: ["normal"], preload: true },
     families: [
-      { name: "Inter", provider: "google", weights: [300, 400, 500, 600, 700, 800, 900] },
+      { name: "Inter", provider: "google", weights: ["400 900"] },
       { name: "Young Serif", provider: "google", weights: [400] },
     ],
   },
@@ -95,6 +103,8 @@ export default defineNuxtConfig({
   },
   // His live redirects for old addresses, plus this repo's earlier PDF paths.
   routeRules: {
+    "/images/**": { headers: { "cache-control": KEEP_IMAGES } },
+    "/_ipx/**": { headers: { "cache-control": KEEP_IMAGES } },
     "/index.html": { redirect: { to: "/", statusCode: 301 } },
     "/blog/kenya-import-duty-rates-2026": { redirect: { to: "/blog/kenya-import-duty-rates-2026.html", statusCode: 301 } },
     "/blog/kenya-import-duty-rates-kenya-east-african-community": { redirect: { to: "/blog/kenya-import-duty-rates-2026.html", statusCode: 301 } },
@@ -106,6 +116,8 @@ export default defineNuxtConfig({
     "/files/downloads/**": { redirect: { to: "/downloads/**", statusCode: 301 } },
   },
   nitro: {
+    // The proxy in front only compresses pages.
+    compressPublicAssets: { gzip: true, brotli: true },
     publicAssets: [
       { dir: resolve("public/images"), fallthrough: true, baseURL: "/images", maxAge: 60 * 60 * 24 * 30 },
       { dir: resolve("public/downloads"), fallthrough: true, baseURL: "/downloads", maxAge: 60 * 60 * 24 },

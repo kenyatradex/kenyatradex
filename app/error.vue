@@ -29,7 +29,7 @@ useHead({ title: "Kenya Tradex", meta: [{ name: "robots", content: "noindex" }] 
   position: relative;
   margin-top: calc(var(--header-height) * -1);
   overflow: hidden;
-  padding-top: calc(var(--header-height) + 3rem);
+  padding-top: calc(var(--header-height) + 4rem);
   background: linear-gradient(in oklch, #b9e4f2, #e6f6ee 45%, #ffe9c4 72%);
 }
 .site-container {

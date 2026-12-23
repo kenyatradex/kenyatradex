@@ -2,10 +2,10 @@
 /** A drawing in separate parts, so each can move. Drawn by art/render.mjs. `on` is set while it's on screen; without it, the finished picture. */
 import drawn from "~/data/drawn.json";
 
-type Part = { name: string; on?: string; box: number[]; size: number[]; at?: number[] };
+type Part = { name: string; v: string; on?: string; box: number[]; size: number[]; at?: number[] };
 const props = defineProps<{ name: keyof typeof drawn; eager?: boolean }>();
 /** The big ones keep moving while they're on screen; the small ones tell their story once. */
-const LOOPS = ["hero", "night", "shore", "gate", "sea", "sky", "desk", "highway", "drive", "depot", "kiosk", "crew", "lost"];
+const LOOPS = ["hero", "night", "shore", "gate", "sea", "sky", "desk", "highway", "drive", "depot", "kiosk", "crew", "lost", "butterfly"];
 const scene = computed(() => drawn[props.name] as { ratio: number; parts: Part[] });
 const parts = computed(() =>
   scene.value.parts.filter(({ on }) => !on).map((part) => ({ ...part, held: scene.value.parts.filter(({ on }) => on === part.name) })),
@@ -13,7 +13,7 @@ const parts = computed(() =>
 const place = ({ box: [x, y, w, h] }: Part) => ({ left: `${x}%`, top: `${y}%`, width: `${w}%`, height: `${h}%` });
 const turn = ({ at }: Part) => (at ? { transformOrigin: `${at[0]}% ${at[1]}%` } : undefined);
 const picture = (part: Part) => ({
-  src: `/images/drawn/${props.name}-${part.name}.webp`,
+  src: `/images/drawn/${props.name}-${part.name}.webp?v=${part.v}`,
   width: part.size[0],
   height: part.size[1],
   loading: props.eager ? ("eager" as const) : ("lazy" as const),
@@ -21,16 +21,45 @@ const picture = (part: Part) => ({
 
 const el = useTemplateRef("el");
 const on = ref(false);
+/** A small one that hasn't been seen yet holds its first frame, so its story doesn't begin with a jump. */
+const waiting = ref(false);
+/** Pointed at, it stirs: small moves that start and end at rest. Once the pointer leaves, each finishes the one it's in. */
+const lively = ref(false);
+const stirring = () => el.value?.getAnimations({ subtree: true }).filter((it) => it instanceof CSSAnimation && it.animationName.startsWith("live-")) || [];
+let pointed = false;
+async function stir(event: PointerEvent) {
+  if (event.pointerType !== "mouse") return;
+  pointed = true;
+  if (lively.value) for (const it of stirring()) it.effect?.updateTiming({ iterations: Infinity });
+  lively.value = true;
+}
+async function settle() {
+  pointed = false;
+  const last = stirring();
+  for (const it of last) it.effect?.updateTiming({ iterations: (it.effect.getComputedTiming().currentIteration || 0) + 1 });
+  await Promise.allSettled(last.map((it) => it.finished));
+  if (!pointed) lively.value = false;
+}
 defineExpose({ el, on });
 onMounted(() => {
-  const watcher = new IntersectionObserver(([entry]) => (on.value = !!entry?.isIntersecting), { threshold: props.eager ? 0 : 0.45 });
+  const loops = LOOPS.includes(props.name);
+  const watcher = new IntersectionObserver(([entry]) => (on.value = !!entry?.isIntersecting || (on.value && !loops)), { threshold: props.eager ? 0 : 0.45 });
   if (el.value) watcher.observe(el.value);
   onBeforeUnmount(() => watcher.disconnect());
+  if (loops || props.name === "foot" || !el.value) return;
+  waiting.value = el.value.getBoundingClientRect().top > innerHeight;
+  const card = el.value.closest<HTMLElement>("li") || el.value;
+  card.addEventListener("pointerenter", stir);
+  card.addEventListener("pointerleave", settle);
+  onBeforeUnmount(() => {
+    card.removeEventListener("pointerenter", stir);
+    card.removeEventListener("pointerleave", settle);
+  });
 });
 </script>
 
 <template>
-  <div ref="el" class="scene" :class="[name, { on, looping: LOOPS.includes(name) }]" :style="{ aspectRatio: scene.ratio }" aria-hidden="true">
+  <div ref="el" class="scene" :class="[name, { on, waiting, lively, looping: LOOPS.includes(name) }]" :style="{ aspectRatio: scene.ratio }" aria-hidden="true">
     <div v-for="part in parts" :key="part.name" class="part" :class="part.name" :style="turn(part)">
       <img v-bind="picture(part)" alt="" :style="place(part)" />
       <div v-for="held in part.held" :key="held.name" class="part" :class="held.name" :style="turn(held)">
@@ -58,7 +87,7 @@ img {
 }
 /* Still: the first container on the hook and one truck waiting for it. HarbourScene.vue takes over from there. */
 .hero .rope {
-  transform: scaleY(0.52);
+  transform: scaleY(0.58);
 }
 :is(.hero, .gate) :is(.truck-b, .wheel-b0, .wheel-b1, .wheel-b2) {
   visibility: hidden;
@@ -96,9 +125,8 @@ img {
   .night .stars { --move: drawn-twinkle; --for: 2.4s; }
   .looping .wink { animation: drawn-wink 5.5s steps(1) infinite; }
 
-  .hippo > .snout { animation: drawn-yawn var(--every, 17s) 3s ease-in-out infinite; }
-  .hippo > .squint { animation: drawn-squint 17s 3s infinite; }
-  .night .hippo > .snout { --every: 9s; }
+  .hippo > .snout { animation: drawn-yawn 48s 9s ease-in-out infinite; }
+  .hippo > .squint { animation: drawn-squint 48s 9s infinite; }
 
   .gulls { --move: drawn-hover; --for: 5s; }
   :is(.sea, .lost) .dhow { --move: drawn-drift; --for: 34s; --far: 9%; }
@@ -108,7 +136,7 @@ img {
   .sky .jet { --move: drawn-idle; --for: 0.24s; }
   .looping .officer, .looping .captain, .kiosk .meerkat, .crew .meerkat { --move: drawn-breathe; --for: 2.2s; }
   .crew .panda { --move: drawn-tilt; --for: 2.6s; }
-  .crew .giraffe, .kiosk .giraffe { --move: drawn-lean; --for: 4s; }
+  .crew .giraffe, .kiosk :is(.giraffe, .lip) { --move: drawn-lean; --for: 4s; }
   .kiosk .page { --move: drawn-tilt; --for: 2.1s; }
   .kiosk .news { --move: drawn-breathe; --for: 1.4s; }
   .depot .lift { --move: drawn-fetch; --for: 6s; }
@@ -129,10 +157,35 @@ img {
   .depot .meerkat { animation: drawn-peek 8s 2s ease-in-out infinite paused; }
   .looping.on :is(.pass-a, .pass-b, .pass-c, .flyer, .tug, .dolphin, .ants, .sheets, .press, .fresh, .lever, .dashes, .meerkat, [class*="wheel"]) { animation-play-state: running; }
 
-  /* The small ones tell their story once when they come into view, and again when pointed at. */
-  .on:not(.looping, .foot) .part {
+  /* The small ones tell their story once, when they come into view, and stir when pointed at. */
+  :is(.on, .waiting):not(.looping, .foot) .part {
     animation: var(--act, none) var(--for, 1s) var(--wait, 0s) var(--ease, cubic-bezier(0.3, 0.8, 0.3, 1)) var(--times, 1) both;
   }
+  .waiting:not(.on, .looping, .foot) .part {
+    animation-play-state: paused;
+  }
+  .on.lively:not(.looping, .foot) .part {
+    animation:
+      var(--act, none) var(--for, 1s) var(--wait, 0s) var(--ease, cubic-bezier(0.3, 0.8, 0.3, 1)) var(--times, 1) both,
+      var(--live, none) var(--beat, 2.4s) ease-in-out infinite;
+  }
+  .customs .stamp { --live: live-thump; --beat: 1.7s; }
+  .clearing .arm { --live: live-bar; --beat: 3s; }
+  .ocean .ship { --live: live-rock; }
+  .ocean .front { --live: live-slosh; }
+  .air .plane { --live: live-soar; }
+  .air .drop { --live: live-sway; }
+  .air .cloud, .air .cloud-far { --live: live-slosh; }
+  .road .truck { --live: live-bump; --beat: 0.36s; }
+  .road .dashes { --live: live-lane; --beat: 0.7s; }
+  .road [class*="wheel"] { --live: live-roll; --beat: 1.4s; }
+  .store .meerkat { --live: live-peek; }
+  .project .digger { --live: live-haul; --beat: 3.2s; }
+  .project [class*="ant-"] { --live: live-haul; --beat: 3.2s; }
+  .scene.car > .part:is(.car, .wheel-a, .wheel-b) { --live: live-hop; --beat: 1.3s; }
+  .china .panda { --live: live-sway; }
+  .china .lamps { --live: live-swing; }
+  .china .parcels { --live: live-hop; }
   .customs .stamp { --act: drawn-stamp; --for: 1.7s; --wait: 0.3s; --ease: ease-in-out; }
   .customs .mark { --act: drawn-marked; --for: 1.7s; --wait: 0.3s; }
   .clearing .arm { --act: drawn-raise; --for: 1.5s; --wait: 0.4s; --ease: cubic-bezier(0.4, 0, 0.2, 1.3); }
@@ -194,8 +247,8 @@ img {
 @keyframes drawn-float { from { transform: translateY(-0.5%) rotate(-0.7deg); } to { transform: translateY(0.9%) rotate(0.8deg); } }
 @keyframes drawn-lap { from { transform: translateY(5%); } to { transform: translateY(-7%); } }
 @keyframes drawn-scuttle { 0%, 20% { transform: none; } 24%, 32% { transform: translate(1.2%, -4%); } 28%, 36% { transform: translate(2.4%, 0); } 40%, 60% { transform: translateX(3.4%); } 64% { transform: translate(4.6%, -4%); } 68%, 100% { transform: translateX(6%); } }
-@keyframes drawn-yawn { 0%, 24%, 100% { transform: none; } 7% { transform: rotate(-24deg); } 11% { transform: rotate(-31deg); } 16% { transform: rotate(-29deg); } 20% { transform: rotate(3deg) scaleY(0.96); } }
-@keyframes drawn-squint { 0%, 3%, 23%, 100% { opacity: 0; } 5%, 20% { opacity: 1; } }
+@keyframes drawn-yawn { 0%, 8.5%, 100% { transform: none; } 2.5% { transform: rotate(-24deg); } 3.9% { transform: rotate(-31deg); } 5.7% { transform: rotate(-29deg); } 7.1% { transform: rotate(3deg) scaleY(0.96); } }
+@keyframes drawn-squint { 0%, 1%, 8.2%, 100% { opacity: 0; } 1.8%, 7.1% { opacity: 1; } }
 @keyframes drawn-tilt { from { transform: rotate(-5deg); } to { transform: rotate(5deg); } }
 @keyframes drawn-sweep { from { transform: rotate(-7deg); } to { transform: rotate(10deg); } }
 @keyframes drawn-twinkle { to { opacity: 0.45; } }
@@ -218,5 +271,18 @@ img {
 @keyframes drawn-ramp { from { transform: translate(-50%, -45%) rotate(4deg); opacity: 0; } 12% { opacity: 1; } 30% { transform: translate(-31%, -33%) rotate(38deg); } 66% { transform: translate(-9%, -9%) rotate(38deg); } }
 @keyframes drawn-land { from { transform: translateY(-45%); opacity: 0; } 40% { opacity: 1; } }
 @keyframes drawn-wiggle { 30% { transform: rotate(-4deg); } 70% { transform: rotate(4deg); } }
+@keyframes live-thump { 0%, 10%, 90%, 100% { translate: none; } 25% { translate: 0 -4%; } 45%, 55% { translate: 0 17%; } }
+@keyframes live-bar { 0%, 5%, 95%, 100% { rotate: 0deg; } 42%, 58% { rotate: 50deg; } }
+@keyframes live-rock { 0%, 100% { transform: none; } 25% { transform: rotate(-3deg) translateY(2%); } 75% { transform: rotate(3deg) translateY(-1%); } }
+@keyframes live-slosh { 0%, 100% { translate: none; } 50% { translate: -3% 0; } }
+@keyframes live-soar { 0%, 100% { translate: none; rotate: 0deg; } 35% { translate: 2% -6%; rotate: -5deg; } 70% { translate: 1% 2%; rotate: 2deg; } }
+@keyframes live-sway { 0%, 50%, 100% { rotate: 0deg; } 25% { rotate: -7deg; } 75% { rotate: 7deg; } }
+@keyframes live-swing { 0%, 50%, 100% { rotate: 0deg; } 25% { rotate: 1.8deg; } 75% { rotate: -1.8deg; } }
+@keyframes live-bump { 0%, 100% { translate: none; } 50% { translate: 0 0.9%; } }
+@keyframes live-lane { to { translate: -17.5% 0; } }
+@keyframes live-roll { to { rotate: 360deg; } }
+@keyframes live-peek { 0%, 12%, 88%, 100% { translate: none; } 35%, 45% { translate: 0 11%; } 62% { translate: 0 -2%; } }
+@keyframes live-haul { 0%, 100% { translate: none; } 12% { translate: -1.5% -0.9%; } 25% { translate: -3% 0; } 38% { translate: -4% -0.9%; } 50% { translate: -4.5% 0; } 62% { translate: -3.5% -0.9%; } 75% { translate: -2% 0; } 88% { translate: -0.8% -0.9%; } }
+@keyframes live-hop { 0%, 40%, 100% { translate: none; } 20% { translate: 0 -4%; } 55% { translate: 0 -1.4%; } 70% { translate: none; } }
 @keyframes drawn-swing { 25% { transform: rotate(1.8deg); } 75% { transform: rotate(-1.8deg); } }
 </style>

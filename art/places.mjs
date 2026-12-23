@@ -8,7 +8,7 @@ const clouds = (...at) => at.map(([x, y, k], i) => part(`cloud-${"abc"[i]}`, puf
 const row = (from, step, n, draw) => Array.from({ length: n }, (_, i) => draw(from + i * step, i)).join("");
 const gull = (x, y, k = 1) => L(`M${x - 22 * k} ${y - 6 * k}q${12 * k} ${-12 * k} ${22 * k} ${6 * k}q${10 * k} ${-18 * k} ${22 * k} ${-6 * k}`, 4);
 
-export const places = ({ palm, truck, plane, monkey, captain, meerkat, panda, ant, parcel, paper, zebraHead, crate, ship, hippo, hippoMouth, hippoSnout, giraffeBody, giraffeNeck, giraffeHead, waves, crest }) => {
+export const places = ({ palm, truck, plane, monkey, captain, meerkat, panda, ant, parcel, paper, zebraHead, crate, ship, hippo, hippoMouth, hippoSnout, giraffeBody, giraffeNeck, giraffeHead, giraffeBite, giraffeLip, waves, crest }) => {
   const hills = (extra = "") => part("hills", F("M-60 420q160-90 360-60q200-90 420-20q240-80 460 0q240-90 500 10v160H-60Z", "#f9c98a") + F("M-60 446q260-64 520-20q300-60 560 6q300-60 640 6v80H-60Z", C.sage) + extra);
   const tar = (c = "#5b4a78") => F("M-60 468q420-8 860-3t860-1v220H-60Z", c);
   const squint = part("squint", G("translate(20 -136) scale(.8)", F(E(490, 794, 11, 12), "#a88fc0") + L("M480 797q10 7 20 0", 4.5)), [412, 500], "hippo");
@@ -70,7 +70,7 @@ export const places = ({ palm, truck, plane, monkey, captain, meerkat, panda, an
     part("booth", S(R(790, 232, 300, 246, 8), C.aqua, { s: 18 }) + S(R(822, 276, 236, 104, 6), "#4b3a66", { s: 0 })),
     part("meerkat", G("translate(934 340) scale(1.6)", meerkat(0, 0)), [934, 380]),
     part("counter", S(R(804, 372, 272, 20, 6), "#c98d5a", { s: 4 }) + news(828, 334, 46, 42) + news(1004, 330, 46, 46) + news(820, 408, 56, 62) + news(888, 408, 56, 62) + news(956, 408, 56, 62) + news(1014, 408, 52, 62) + stripes(772, 196, 336, 7)),
-    part("giraffe", giraffe("780 58"), [1440, 340]), part("page", G("rotate(-5 1296 208)", news(1240, 200, 112, 132)), [1296, 204]),
+    part("giraffe", G("translate(780 58) scale(.5)", giraffeBody, giraffeNeck, giraffeBite), [1440, 340]), part("page", G("rotate(-5 1296 208)", news(1240, 200, 112, 132)), [1296, 204]), part("lip", G("translate(780 58) scale(.5)", giraffeLip), [1440, 340]),
     part("ground", tar("#d9a56c")),
     part("reader", S(R(330, 420, 300, 18, 6), "#c98d5a", { s: 4 }) + S(R(350, 436, 16, 62, 4), C.steel, { s: 0 }) + S(R(594, 436, 16, 62, 4), C.steel, { s: 0 }) + S("M446 424q-6-62 34-66t40 66Z", C.butter, { s: 8 }) + S("M440 420h42v66h-22v-44h-20ZM486 420h42v22h-20v44h-22Z", "#5b4a78", { s: 0 }) + monkey(480, 326, 1.5), [480, 430]),
     part("news", news(408, 348, 74, 92) + news(480, 348, 74, 92) + S(E(408, 396, 10), C.brown, { s: 0 }) + S(E(556, 396, 10), C.brown, { s: 0 }), [480, 440]));

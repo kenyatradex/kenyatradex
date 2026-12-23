@@ -30,7 +30,7 @@ const contact = computed(() => [...(closing.value ? [closing.value] : []), ...(p
       </template>
     </StoryHero>
     <StoryBlocks :blocks="main" />
-    <div v-if="related.length" class="site-container related"><LinkRow v-for="text in related" :key="text" :text="text" /></div>
+    <div v-if="related.length" class="related"><LinkRow v-for="text in related" :key="text" :text="text" march /></div>
     <StoryContact :blocks="contact" :form="page.form" />
   </div>
 </template>

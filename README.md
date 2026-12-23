@@ -13,3 +13,15 @@ The Deploy workflow builds the tested commit into the image with `RELEASE_SHA`. 
 Only a successful, verified deployment starts the separate **Newsletter Publications** workflow. It reads the verified commit artifact, rechecks the public release, then signs the exact publication payload using the existing timestamped HMAC protocol. Transient failures have bounded retries; authentication/configuration failures stop immediately. A newsletter failure sends its own notification and does not change the website deployment result. Rerun that failed workflow after recovery, rather than redeploying the website. Existing article/version duplicate protection and the 15-minute Newsletter Worker are unchanged.
 
 No database migrations, stored records, subscriber consent, credentials or permissions are changed by this fix. Run `pnpm run test:newsletter` and `pnpm run test:release` for focused regressions.
+
+## The drawings
+
+Every cartoon is code. The scenes are in `art/scenes.mjs` and `art/places.mjs`, and the pens and colours in `art/pen.mjs`. To change one, edit it and redraw it by name:
+
+```sh
+node art/render.mjs hero butterfly   # no name redraws them all
+```
+
+This needs [Playwright](https://playwright.dev); if it's installed elsewhere, set `PLAYWRIGHT` to its folder. It writes the pictures to `public/images/drawn` and the place of each moving part to `app/data/drawn.json`. Commit both. `app/components/DrawnScene.vue` puts the parts together and moves them.
+
+Shared looks (buttons, forms, tables, headings) are in `app/assets/css/story.css`. Anything only one component uses is in that component.

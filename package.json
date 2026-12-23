@@ -16,10 +16,11 @@
     "validate:routes": "node scripts/validate-route-parity.mjs",
     "validate:baseline": "node scripts/check-seo-baseline.mjs",
     "test:calculator": "node --experimental-strip-types --test tests/import-duty.test.ts",
+    "test:phone": "node --experimental-strip-types --test tests/phone.test.ts",
     "test:newsletter": "node --experimental-strip-types --test tests/newsletter.test.ts",
     "test:release": "node --experimental-strip-types --test tests/release-pipeline.test.ts",
     "typecheck": "nuxi typecheck",
-    "verify": "pnpm run lint && pnpm run typecheck && pnpm run validate:routes && pnpm run validate:content && pnpm run validate:seo && pnpm run test:calculator && pnpm run test:newsletter && pnpm run test:release && pnpm run build",
+    "verify": "pnpm run lint && pnpm run typecheck && pnpm run validate:routes && pnpm run validate:content && pnpm run validate:seo && pnpm run test:calculator && pnpm run test:phone && pnpm run test:newsletter && pnpm run test:release && pnpm run build",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "format": "prettier --write \"**/*.{ts,tsx,md}\""

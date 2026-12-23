@@ -16,10 +16,17 @@ defineProps<{ items: Array<{ question: string; answer: string }> }>();
 
 <style scoped>
 .faq {
-  border-bottom: 2px solid var(--color-ink);
+  display: grid;
+  gap: 0.8rem;
 }
 details {
-  border-top: 2px solid var(--color-ink);
+  border-radius: var(--wonky);
+  padding-inline: 1.4rem;
+  background: #fff0dc;
+  transition: background 0.25s;
+}
+details[open] {
+  background: #ffe3bf;
 }
 summary {
   display: flex;
@@ -35,7 +42,9 @@ summary::-webkit-details-marker {
   display: none;
 }
 h3 {
+  font-family: inherit;
   font-size: 1.15rem;
+  letter-spacing: 0;
   font-weight: 800;
   line-height: 1.3;
 }
@@ -49,14 +58,15 @@ i {
   flex: none;
   width: 2rem;
   height: 2rem;
-  border-radius: 50%;
-  background: var(--color-ink);
+  border: 2.5px solid var(--ink);
+  border-radius: 52% 48% 55% 45%;
+  background: #ff8f70;
 }
 i::before,
 i::after {
   position: absolute;
-  inset: calc(50% - 1.5px) 0.55rem;
-  background: white;
+  inset: calc(50% - 1.5px) 0.4rem;
+  background: var(--ink);
   content: "";
   transition: transform 0.3s;
 }
