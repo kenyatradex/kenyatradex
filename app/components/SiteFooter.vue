@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const { data: site } = await useAsyncData('site:settings:footer', () => queryCollection('site').where('slug', '=', 'settings').first())
+const { data: site } = await useContentItem("site", "settings")
 const contact = computed(() => site.value?.contact || { phone: '+254 721 596 259', phoneHref: '+254721596259', email: 'info@kenyatradex.africa', address: 'BP Plaza, 3rd Floor, Umoja Rd, Mombasa', whatsapp: 'https://wa.me/254786850801' })
 const brand = computed(() => site.value?.brand || { name: 'Kenya Tradex', tagline: 'Freight, Customs & Regional Logistics', logo: '/images/kenya-tradex-logo-header.png' })
 const primaryServices = computed(() => site.value?.services || [])

@@ -1,7 +1,7 @@
 <script setup lang="ts">
-const { data: page } = await useAsyncData("page:home", () => queryCollection("pages").where("slug", "=", "home").first());
+definePageMeta({ content: () => ["pages", "home"] });
 
-if (!page.value) throw createError({ statusCode: 404, statusMessage: "Home Page Not Found" });
+const page = await usePageContent("pages", "home");
 
 useHead(getPageHead(page.value));
 
