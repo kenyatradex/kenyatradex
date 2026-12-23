@@ -161,13 +161,7 @@ const replay = (event: PointerEvent, href = "") => {
       <FaqList :items="faq.faq || []" />
     </section>
 
-    <section class="contact wavy">
-      <div class="site-container">
-        <div><ContentBlocks :blocks="contact" /></div>
-        <div id="quote-form" class="scroll-mt-28"><QuoteForm v-if="page.form" v-bind="page.form" class="form" /></div>
-      </div>
-      <DrawnScene name="foot" class="last" />
-    </section>
+    <StoryContact :blocks="contact" :form="page.form" />
   </div>
 </template>
 
@@ -176,41 +170,10 @@ const replay = (event: PointerEvent, href = "") => {
   margin-top: calc(var(--header-height) * -1);
   overflow-x: clip;
 }
-.storybook :is(h1, h2, h3),
-.storybook :deep(.section-title) {
-  font-family: var(--font-story);
-  font-weight: 400;
-  font-stretch: 100%;
-  letter-spacing: -0.02em;
-  text-wrap: balance;
-}
 h1 {
   max-width: 12.5em;
   font-size: clamp(2.2rem, 10.4vw, 3.2rem);
   line-height: 1.04;
-}
-h2,
-.storybook :deep(.section-title) {
-  max-width: 18em;
-  font-size: clamp(2rem, 3.7vw, 3.5rem);
-  line-height: 1.1;
-}
-h3 {
-  font-size: 1.4rem;
-  line-height: 1.2;
-}
-.eyebrow {
-  margin-bottom: 0.7rem;
-  font-weight: 700;
-}
-.lead {
-  font-family: var(--font-story);
-  font-size: clamp(1.25rem, 1.9vw, 1.7rem);
-  line-height: 1.45;
-}
-.small {
-  margin-top: 1rem;
-  font-size: 0.95rem;
 }
 .more {
   color: #b3301f;
@@ -310,17 +273,6 @@ h3 {
   }
 }
 
-.middle {
-  display: grid;
-  justify-items: center;
-  margin-bottom: 3rem;
-  text-align: center;
-}
-.middle > p:last-child {
-  max-width: 44em;
-  margin-top: 1rem;
-  font-size: 1.1rem;
-}
 .services {
   padding-bottom: clamp(4rem, 8vw, 7rem);
 }
@@ -577,29 +529,4 @@ h3 {
   letter-spacing: 0;
 }
 
-.contact {
-  overflow: hidden;
-  padding-block: clamp(4.5rem, 9vw, 8rem) 0;
-  background: linear-gradient(in oklch, #ffcdb9, #ffe3bf);
-}
-.contact > .site-container {
-  display: grid;
-  gap: 3rem;
-}
-.form {
-  border: 2.5px solid var(--ink);
-  border-radius: var(--wonky);
-  padding: clamp(1.4rem, 3vw, 2.6rem);
-  background: white;
-}
-.last {
-  min-width: 60rem;
-  margin-top: -2rem;
-}
-@media (min-width: 64rem) {
-  .contact > .site-container {
-    grid-template-columns: 1fr 1.05fr;
-    gap: 5rem;
-  }
-}
 </style>

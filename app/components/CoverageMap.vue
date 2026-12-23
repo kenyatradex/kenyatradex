@@ -13,7 +13,7 @@ const CODES: Array<[RegExp, Code]> = [
   [/Uganda/, "UG"],
   [/Rwanda/, "RW"],
   [/Burundi/, "BI"],
-  [/DRC/, "CD"],
+  [/DRC|Democratic Republic/, "CD"],
   [/South Sudan/, "SS"],
   [/Tanzania/, "TZ"],
 ];
@@ -33,7 +33,7 @@ const signs = computed(() =>
   }),
 );
 
-const picked = ref<Code>("UG");
+const picked = defineModel<Code>("picked", { default: "UG" });
 const way = computed(() => (map.routes as Partial<Record<Code, string>>)[picked.value]);
 const box = useTemplateRef("box");
 const seen = ref(false);
@@ -57,7 +57,7 @@ onMounted(() => {
       <div class="side">
         <p v-if="eyebrow" class="font-bold">{{ eyebrow }}</p>
         <h2 v-if="title" class="section-title mt-3">{{ title }}</h2>
-        <div class="signs">
+        <div v-if="signs.length" class="signs">
           <button
             v-for="sign in signs"
             :key="sign.code"
@@ -69,6 +69,7 @@ onMounted(() => {
             {{ sign.text }}
           </button>
         </div>
+        <slot />
       </div>
       <svg ref="box" class="map" :class="{ seen }" :viewBox="`0 0 ${map.size[0]} ${map.size[1]}`" aria-hidden="true">
         <path class="land" :d="map.land" />

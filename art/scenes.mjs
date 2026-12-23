@@ -110,13 +110,31 @@ const foot = { name: "foot", w: 1600, h: 260, x: 1.3, parts: [
   part("road", F("M-60 218q420-8 860-3t860-1v120H-60Z", "#33224a")),
   part("truck", truck(60, 106, C.coral, { w: 182, cab: C.butter }), [200, 210]), ...[110, 158, 322].map((x, i) => part(`wheel-${i}`, wheel(x, 216, 21), [x, 216])),
 ] };
+/** A truck stops at the gate, the papers are stamped, the bar goes up. GateScene.vue tells it; the truck is drawn where it stops. */
+const lorry = (c, cab, driver) => G("translate(255 356) scale(1.25)", truck(0, 0, c, { cab, driver }));
+const gate = { name: "gate", w: 1600, h: 620, x: 1.3, parts: [
+  part("cloud-a", puff(1090, 60, 0.9, "#fff8ea"), [1150, 60]), part("cloud-b", puff(1380, 130, 0.7, "#fff8ea"), [1420, 130]),
+  part("hills", F("M-60 420q160-90 360-60q200-90 420-20q240-80 460 0q240-90 500 10v160H-60Z", "#f9c98a") + F("M-60 446q260-64 520-20q300-60 560 6q300-60 640 6v80H-60Z", "#a9d597") + palm(70, 474, 0.9) + palm(150, 476, 0.65) + palm(1540, 474, 0.9)),
+  part("giraffe", G("translate(780 58) scale(.5)", giraffeBody, giraffeNeck, F(R(1033, 298, 6, 100, 2), C.ink), giraffeHead, G("translate(0 48)", sling, crate(1036, 404, C.teal))), [1440, 340]),
+  part("stack", crate(1180, 398, C.blue) + crate(1180, 324, C.butter)),
+  part("ground", F("M-60 468q420-8 860-3t860-1v220H-60Z", "#5b4a78") + F([20, 180, 340, 500, 660, 820, 980, 1140, 1300, 1460].map((x) => R(x, 556, 84, 9, 4)).join(""), C.cream)),
+  part("booth", S(R(890, 214, 176, 262, 8), C.cream, { s: 18, inside: F(R(880, 408, 200, 24, 0), C.teal) }) + S(R(868, 190, 220, 32, 9), C.red, { s: 6 }) + S(R(914, 246, 128, 104, 8), "#4b3a66", { s: 0 })),
+  part("officer", captain(994, 316, 1.4) + S("M954 350q4-24 40-24t40 24Z", C.teal, { s: 4 }), [978, 350]),
+  part("ledge", S(R(902, 346, 152, 18, 6), "#c98d5a", { s: 4 }) + G("rotate(-4 946 344)", S(R(918, 338, 56, 8, 2), "#fff", { s: 0, w: 4 }))),
+  part("stamp", G("translate(-8 0)", S("M940 316h14v-16q-7-5-5-15h-4q2 10-5 15Z", "#c98d5a", { s: 0, w: 4 }) + S(E(947, 280, 11, 10), "#c98d5a", { s: 3, w: 4 }) + S(R(930, 314, 34, 13, 4), C.red, { s: 0, w: 4 })), [939, 330]),
+  part("mark", S("M978 168l-14-22q-46-6-44-50q6-44 60-44t58 46q-4 44-46 48Z", "#fff", { s: 8 }) + L("M954 98l18 19 32-39", 11, C.green), [978, 168]),
+  ...[["a", C.coral, C.butter, undefined], ["b", C.aqua, C.pink, meerkat(246, 48).replace("translate(246 48)", "translate(246 52) scale(.62)")]].flatMap(([n, c, cab, driver]) => [part(`truck-${n}`, lorry(c, cab, driver)), ...[320, 382, 582].map((x, i) => part(`wheel-${n}${i}`, wheel(x, 494, 26), [x, 494]))]),
+  part("arm", S(R(648, 372, 250, 17, 7), "#fff", { s: 0, inside: [670, 730, 790, 850].map((x) => F(P(x, 394, x + 16, 366, x + 44, 366, x + 28, 394), C.red)).join("") }), [896, 380]), part("post", S(R(882, 356, 30, 124, 6), C.butter, { s: 8 }) + S(E(897, 380, 9), C.steel, { s: 0, w: 4 })),
+] };
+/** The truck from above, heading down the page (StoryRoad.vue). */
+const above = { name: "above", w: 120, h: 230, x: 2, parts: [part("truck", S(R(18, 12, 84, 146, 5), C.coral, { s: 10, inside: Array.from({ length: 9 }, (_, i) => L(`M26 ${26 + i * 15}h68`, 2.6)).join("") }) + S(R(22, 162, 76, 56, 14), C.butter, { s: 6 }) + S("M30 196q30 12 60 0l-4 13q-26 8-52 0Z", C.sky, { s: 0, w: 4 }) + S(R(10, 184, 12, 9, 4), C.butter, { s: 0, w: 4 }) + S(R(98, 184, 12, 9, 4), C.butter, { s: 0, w: 4 }))] };
 /** His mark, traced from kenya-tradex-logo.png and inked. */
 const logo = { name: "logo", w: 640, h: 640, x: 0.5, parts: [part("mark", G("translate(-212 -48)",
   F("M795 236Q826 300 826 368Q820 640 532 663Q250 640 238 398L253 306Q262 100 531 73Q720 80 795 236Z", "#fff"),
   S("M806 262Q826 320 826 368Q820 500 742 573Q650 663 532 663Q410 660 318 573H434L494 514Q520 506 541 496L619 573H742L619 453Q735 380 806 262Z", "#33224a", { w: 14, s: 18 }), S("M238 398Q250 505 361 525L317 571Q245 500 238 398Z", "#33224a", { w: 14, s: 0 }),
   S("M795 236Q710 73 531 73Q390 75 300 185Q253 245 253 306Q262 455 418 461Q620 462 795 236Z", C.red, { w: 14, s: 26 }), S("M315 268H434L526 360L619 268H738L640 367Q545 418 464 418Z", "#fff", { w: 12, s: 0 })))] };
 export const scenes = [
-  hero, night, shore, foot, logo,
+  hero, night, shore, foot, logo, gate, above,
   card("customs", part("ground", ground("#ffd3c4")), part("monkey", S("M292 222q-8-92 22-118h36q34 30 26 118Z", C.brown, { s: 10, inside: F(E(332, 186, 22, 44), "#ffdcb8") }) + monkey(332, 78, 1.25)), part("papers", paper(74, 66, -9) + paper(130, 60, 4)), part("mark", G("rotate(-12 200 172)", L(E(200, 172, 29), 6, C.red), L("M186 172l11 12 20-24", 7, C.red)), [200, 172]),
     part("stamp", G("translate(6 -34)", S("M206 134h34v-26q-16-8-12-30q-2-22-5-22t-6 22q4 22-11 30Z", "#c98d5a", { s: 6 }) + S(E(223, 58, 21, 18), "#c98d5a", { s: 6 }) + S(R(186, 130, 74, 22, 6), C.red, { s: 6 }) + S("M232 74q40 14 76 34l-8 30q-50-10-78-36q-8-22 10-28Z", C.brown, { s: 6 })), [310, 110])),
   card("clearing", part("ground", ground("#ffe3a3")), part("stack", box(228, 150, 118, 60, C.aqua) + box(236, 84, 104, 58, C.coral)), part("booth", S(R(56, 108, 74, 108, 6), C.cream, { s: 10 }) + S(R(46, 94, 94, 18, 6), C.red, { s: 0 }) + S(R(68, 124, 50, 44, 5), C.sky, { s: 0 }) + meerkat(93, 156) + F(R(66, 166, 54, 46, 0), C.cream) + L("M62 168h62", 5)), part("arm", S(R(134, 168, 182, 14, 6), "#fff", { s: 0, inside: [150, 194, 238, 282].map((x) => F(P(x, 184, x + 12, 164, x + 32, 164, x + 20, 184), C.red)).join("") }), [142, 175]), part("post", S(R(130, 158, 24, 60, 5), C.butter, { s: 6 }))),

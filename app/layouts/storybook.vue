@@ -41,6 +41,60 @@
   top: 0;
 }
 
+/* Lettering. :where keeps it easy for a page to overrule. */
+.story :where(h1, h2, h3, .section-title) {
+  font-family: var(--font-story);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.story .section-title {
+  font-family: var(--font-story);
+  font-weight: 400;
+  font-stretch: 100%;
+  letter-spacing: -0.02em;
+}
+.story :where(h2, .section-title),
+.story .section-title {
+  max-width: 18em;
+  font-size: clamp(2rem, 3.7vw, 3.5rem);
+  line-height: 1.1;
+}
+.story :where(h3) {
+  font-size: 1.4rem;
+  line-height: 1.2;
+}
+.story .eyebrow {
+  margin-bottom: 0.7rem;
+  font-weight: 700;
+}
+.story .lead {
+  font-family: var(--font-story);
+  font-size: clamp(1.25rem, 1.9vw, 1.7rem);
+  line-height: 1.45;
+}
+.story .small {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+.story .middle {
+  display: grid;
+  justify-items: center;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+.story .middle > h2 ~ p {
+  max-width: 44em;
+  margin-top: 1rem;
+  font-size: 1.1rem;
+}
+.story .faq h3 {
+  font-family: inherit;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
 /* Sections meet along a hand-cut edge. */
 .story .wavy {
   position: relative;

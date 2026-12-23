@@ -58,7 +58,7 @@ img {
 .hero .rope {
   transform: scaleY(0.52);
 }
-.hero :is(.truck-b, .wheel-b0, .wheel-b1, .wheel-b2) {
+:is(.hero, .gate) :is(.truck-b, .wheel-b0, .wheel-b1, .wheel-b2) {
   visibility: hidden;
 }
 .clearing .arm {
@@ -70,10 +70,10 @@ img {
 
 @media (prefers-reduced-motion: no-preference) {
   /* The harbour keeps going gently for as long as it's on screen. */
-  :is(.hero, .night, .shore) .part {
+  :is(.hero, .night, .shore, .gate) .part {
     animation: var(--move, none) var(--for, 6s) var(--wait, 0s) ease-in-out infinite alternate paused;
   }
-  :is(.hero, .night, .shore).on .part {
+  :is(.hero, .night, .shore, .gate).on .part {
     animation-play-state: running;
   }
   .cloud-a { --move: drawn-drift; --for: 38s; }
@@ -89,14 +89,14 @@ img {
   .night .moon { --move: drawn-tilt; --for: 5s; }
   .night .beam { --move: drawn-sweep; --for: 7s; }
   .night .stars { --move: drawn-twinkle; --for: 2.4s; }
-  :is(.hero, .night, .shore) .wink { animation: drawn-wink 5.5s steps(1) infinite; }
+  :is(.hero, .night, .shore, .gate) .wink { animation: drawn-wink 5.5s steps(1) infinite; }
 
   .hippo > .snout { animation: drawn-yawn var(--every, 17s) 3s ease-in-out infinite; }
   .hippo > .squint { animation: drawn-squint 17s 3s infinite; }
   .night .hippo > .snout { --every: 9s; }
 
   /* The small ones tell their story once when they come into view, and again when pointed at. */
-  .on:not(.hero, .night, .shore, .foot) .part {
+  .on:not(.hero, .night, .shore, .foot, .gate) .part {
     animation: var(--act, none) var(--for, 1s) var(--wait, 0s) var(--ease, cubic-bezier(0.3, 0.8, 0.3, 1)) var(--times, 1) both;
   }
   .customs .stamp { --act: drawn-stamp; --for: 1.7s; --wait: 0.3s; --ease: ease-in-out; }
