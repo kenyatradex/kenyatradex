@@ -18,7 +18,9 @@ const coverage = computed(() => named("coverage"));
 const faq = computed(() => named("faq"));
 /** The two sections between the map and the questions. */
 const reasons = computed(() => blocks.value.slice(blocks.value.findIndex(({ id }) => id === "coverage") + 1, blocks.value.findIndex(({ id }) => id === "faq")));
-const contact = computed(() => blocks.value.slice(blocks.value.findIndex(({ id }) => id === "contact")));
+/** How to reach him, then the links to the port's and customs' systems. */
+const tools = computed(() => blocks.value.find(({ title }) => title === "Free Client Tools"));
+const contact = computed(() => blocks.value.slice(blocks.value.findIndex(({ id }) => id === "contact")).filter((block) => block !== tools.value));
 
 const action = (match: string) => page.value?.hero?.actions?.filter(({ href }) => href.includes(match)).slice(0, 1) || [];
 const first = computed(() => [...action("freight%20quote%20for"), ...action("Track%20BL")]);
@@ -159,6 +161,8 @@ const sceneOf = (href?: string) => SCENES[href as keyof typeof SCENES];
       <FaqList :items="faq.faq || []" />
     </section>
 
+    <ToolTags v-if="tools" :block="tools" />
+
     <StoryContact :blocks="contact" :form="page.form" />
   </div>
 </template>
@@ -220,10 +224,11 @@ h1 {
   }
   h1 {
     max-width: 10.5em;
-    font-size: clamp(2.3rem, 4.15vw, 4.4rem);
+    font-size: clamp(2.3rem, 3.9vw, 4.4rem);
   }
   .words {
     padding-top: calc(var(--header-height) + clamp(3rem, 5.6vw, 5rem));
+    padding-left: clamp(1rem, 3vw, 3.5rem);
   }
   /* One above the other, clear of the ship. */
   .actions {
@@ -447,8 +452,6 @@ h1 {
   }
 }
 
-/* The same map, in this page's hand. */
-
 .reasons {
   display: grid;
   gap: 1.5rem;
@@ -497,5 +500,4 @@ h1 {
   font-family: inherit;
   letter-spacing: 0;
 }
-
 </style>

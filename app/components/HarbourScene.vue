@@ -62,7 +62,10 @@ const ropeTo = (neck: number, top: number) => top - SLING - reach(neck).mouth[1]
 const now = { neck: 0, rope: SHORT, free: 1, follow: 0, ship: 0, hippo: 1, a: 0, b: AWAY, dip: 0 };
 const place: Array<"ship" | "hook" | "a" | "b" | "delivered"> = ["ship", "ship", "hook", "ship", "ship", "ship"];
 
-const { go, rest, move, show, part } = useStage(scene, [1600, 1000], now, { story: work, draw });
+const { go, rest, move, show, part } = useStage(scene, [1600, 1000], now, { story: work, draw, pace: (name) => (name === "neck" || name === "rope" ? 1 - bliss : 1) });
+/** How far it has forgotten its work: it stops for as long as it's being petted. */
+let bliss = 0;
+let sway = 0;
 
 async function swap(truck: "a" | "b") {
   const next = truck === "a" ? "b" : "a";
@@ -113,7 +116,10 @@ let mouthSpeed = 0;
 
 function draw(dt: number, clock: number) {
   const swell = Math.sin(clock * 1.7) * 5;
-  const nod = Math.sin(clock * 1.5) * 0.5 * now.free;
+  bliss += ((scene.value?.petted === "head" ? 1 : 0) - bliss) * Math.min(1, dt * 4);
+  if (bliss < 0.001) bliss = 0;
+  sway += ((scene.value?.loved === "head" ? 1 : 0) - sway) * Math.min(1, dt * 4);
+  const nod = Math.sin(clock * 1.5) * 0.5 * now.free + Math.sin(clock * 3.6) * 1.3 * sway;
   const { head, mouth } = reach(now.neck + nod);
   move("giraffe", roll(now.neck + nod), 0);
   move("neck", roll(now.neck + nod), 0, `rotate(${(now.neck + nod).toFixed(3)}deg)`);

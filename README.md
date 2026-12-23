@@ -24,4 +24,6 @@ node art/render.mjs hero butterfly   # no name redraws them all
 
 This needs [Playwright](https://playwright.dev); if it's installed elsewhere, set `PLAYWRIGHT` to its folder. It writes the pictures to `public/images/drawn` and the place of each moving part to `app/data/drawn.json`. Commit both. `app/components/DrawnScene.vue` puts the parts together and moves them.
 
+Animals can be petted. In a drawing, `pet()` marks where and `look()` holds the usual face and the petted one (`eye()` already has both); the redraw saves the second as `…-glad.webp`. `app/composables/usePetting.ts` decides how each animal, truck or cloud answers.
+
 Shared looks (buttons, forms, tables, headings) are in `app/assets/css/story.css`. Anything only one component uses is in that component.
