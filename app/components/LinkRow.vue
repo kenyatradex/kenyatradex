@@ -8,6 +8,17 @@ const props = defineProps<{ text: string; march?: boolean }>();
 const lead = computed(() => props.text.slice(0, props.text.indexOf("[")).trim());
 const links = computed(() => props.text.slice(props.text.indexOf("[")).split(" | "));
 
+const id = useId();
+/** No two neighbours alike: the counts share no factor, so the same leaf takes 210 to come round again. */
+const COLOURS = ["#b9dc8f", "#f5c67c", "#8fcfa6", "#dfe38a", "#f2ab86", "#a8d9c0", "#d2c26a"];
+const HEIGHTS = [3.5, 4.1, 3.7, 3.9, 3.4];
+const looks = (index: number) => ({
+  "--leaf": COLOURS[index % COLOURS.length],
+  "--tall": `${HEIGHTS[index % HEIGHTS.length]}rem`,
+  "--tilt": `${[-1.6, 0.8, -0.4, 1.7][index % 4]}deg`,
+  "--flip": index % 4 > 1 ? -1 : 1,
+});
+
 const PACE = 34;
 const GAP = 34;
 type Leaf = { el: HTMLElement; at: number; wide: number };
@@ -126,6 +137,11 @@ onBeforeUnmount(() => {
 <template>
   <div class="link-row" :class="{ marching, wide: march }">
     <p v-if="lead" class="row-name">{{ lead }}</p>
+    <svg class="kinds" aria-hidden="true">
+      <template v-for="(leaf, kind) in LEAVES.slice(0, links.length)" :key="kind">
+        <path v-for="(line, name) in leaf" :id="`${id}${name}${kind}`" :key="name" :d="line" vector-effect="non-scaling-stroke" />
+      </template>
+    </svg>
     <p
       ref="trail"
       class="trail"
@@ -136,12 +152,10 @@ onBeforeUnmount(() => {
       @focusout="hold(false)"
     >
       <template v-for="(link, index) in links" :key="link">
-        <span v-if="index" hidden> | </span><span class="leaf"
+        <span v-if="index" hidden> | </span><span class="leaf" :style="looks(index)"
           ><span class="blade"
             ><svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true">
-              <path class="edge" d="M0 40C14 9 58-3 108 1C150 4 182 11 200 19C190 45 164 54 143 56l-5-7-7 9C78 62 20 57 0 40Z" />
-              <path class="veins" d="M0 40Q96 20 200 19M42 33q7-15 20-24M88 26q9-13 22-18M136 21q8-8 18-11M52 32q10 14 24 20M98 25q12 14 26 20M146 21q8 9 20 14" />
-              <path class="stem" d="M1 40q-5 2-8 11" /></svg
+              <use v-for="name in ['edge', 'veins', 'stem']" :key="name" :class="name" :href="`#${id}${name}${index % LEAVES.length}`" /></svg
             ><InlineText :text="link" /></span
           ><i v-if="marching" class="ants" aria-hidden="true" /></span>
       </template>
@@ -166,40 +180,33 @@ onBeforeUnmount(() => {
   gap: 0.6rem;
 }
 .leaf {
-  --leaf: #b9dc8f;
   position: relative;
 }
-.leaf:nth-of-type(8n + 3) {
-  --leaf: #9fd3a0;
-}
-.leaf:nth-of-type(8n + 5) {
-  --leaf: #dbe183;
-}
-.leaf:nth-of-type(8n + 7) {
-  --leaf: #f5c67c;
+.kinds {
+  position: absolute;
+  width: 0;
+  height: 0;
 }
 .blade {
   position: relative;
   display: block;
+  rotate: var(--tilt);
 }
 /* The leaf stretches to fit its words; its outline doesn't. */
-svg {
+.blade svg {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   overflow: visible;
+  transform: scaleY(var(--flip));
 }
-.leaf:nth-of-type(4n + 3) svg {
-  transform: scaleY(-1);
-}
-path {
+use {
   fill: none;
   stroke: var(--ink);
   stroke-width: 2.5;
   stroke-linecap: round;
   stroke-linejoin: round;
-  vector-effect: non-scaling-stroke;
 }
 .edge {
   fill: var(--leaf);
@@ -219,8 +226,8 @@ path {
   position: relative;
   display: inline-flex;
   align-items: center;
-  min-height: 3.5rem;
-  padding: 0.3rem 2.3rem;
+  min-height: var(--tall);
+  padding: 0.3rem 2.4rem;
   color: var(--ink);
   font-weight: 700;
   line-height: 1.2;
@@ -231,11 +238,11 @@ path {
   position: relative;
   display: block;
   overflow: clip;
-  height: calc(var(--lines, 1) * 6rem);
+  height: calc(var(--lines, 1) * 6.4rem);
 }
 .marching .leaf {
   position: absolute;
-  top: calc(var(--line, 0) * 6rem + 0.5rem);
+  top: calc(var(--line, 0) * 6.4rem + 4.5rem - var(--tall));
   left: 0;
   white-space: nowrap;
   will-change: transform;
@@ -257,7 +264,7 @@ path {
 /* As many whole ants as fit under the leaf, in two poses. */
 .ants {
   position: absolute;
-  inset: 3.2rem 1.6rem auto;
+  inset: calc(100% - 0.35rem) 1.9rem auto;
   height: 1.75rem;
   pointer-events: none;
 }

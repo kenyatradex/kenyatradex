@@ -1,4 +1,4 @@
-import { C, E, F, G, L, P, R, S, box, eye, hat, puff, wheel } from "./pen.mjs";
+import { C, E, F, G, L, P, R, S, box, eye, glad, hat, look, pet, puff, wheel } from "./pen.mjs";
 import { places } from "./places.mjs";
 /** Each scene: its size, how sharp to render it, and its parts from back to front. `at` is the point a part turns about; `on` is the part it's attached to. */
 const part = (name, art, at, on) => ({ name, art, at, on });
@@ -9,12 +9,12 @@ const crest = (x, y, k = 1) => L(`M${x} ${y}q${12 * k} ${-9 * k} ${24 * k} 0t${2
 const spots = (list) => list.map(([x, y, r, q = 1]) => F(P(x - r, y - r * 0.5 * q, x - r * 0.1, y - r * q, x + r, y - r * 0.3, x + r * 0.7, y + r * 0.8 * q, x - r * 0.5, y + r * q), C.brown, 0.85)).join("");
 const monkey = (x, y, k = 1) => G(`translate(${x} ${y}) scale(${k})`,
   S(E(-27, 0, 9, 10), C.brown, { s: 0 }), S(E(27, 0, 9, 10), C.brown, { s: 0 }), S(E(0, 0, 27, 26), C.brown, { s: 7 }),
-  F(E(-9, -2, 11, 12) + E(9, -2, 11, 12) + E(0, 9, 16, 12), "#ffdcb8"), eye(-8, -3, 3.6), eye(8, -3, 3.6), L("M-8 11q8 8 16 0", 3), F(E(-15, 7, 4, 3) + E(15, 7, 4, 3), C.coral, 0.7));
+  F(E(-9, -2, 11, 12) + E(9, -2, 11, 12) + E(0, 9, 16, 12), "#ffdcb8"), eye(-8, -3, 3.6), eye(8, -3, 3.6), L("M-8 11q8 8 16 0", 3), F(E(-15, 7, 4, 3) + E(15, 7, 4, 3), C.coral, 0.7), pet(0, 0, 34, 30));
 const captain = (x, y, k = 1) => monkey(x, y, k) + G(`translate(${x} ${y}) scale(${k})`, S("M-25-18q-3-20 25-20t25 20Z", "#fff", { s: 5 }), S(R(-26, -22, 52, 9, 4), C.ink, { s: 0 }), F(E(0, -30, 4), C.gold));
 const zebraHead = [
   S("M-6-34q-8-18 2-22q9 6 8 20Z", "#fff", { s: 0, w: 4 }), S("M12-34q-2-18 8-20q8 8 4 22Z", "#fff", { s: 0, w: 4 }),
   S("M-12 40q-6-60 6-72q18-14 32 2q8 12 26 26q14 14 2 24q-16 8-34-4q-2 14 0 26Z", "#fff", { s: 7, inside: L("M-14-8q14-2 20 6M-14 8q12 0 18 7M-14 24q12 0 18 5M6-40q2 10 0 16M20-36q-2 8-6 12", 6) + F(E(56, 12, 15, 17), "#6b5877") }),
-  eye(20, -8, 4), L("M44 18q8 2 12-4", 3), F(E(56, 2, 2.4), C.ink)].join("");
+  eye(20, -8, 4), pet(24, -2, 44, 38), L("M44 18q8 2 12-4", 3), F(E(56, 2, 2.4), C.ink)].join("");
 const truck = (x, y, c = C.coral, { w = 182, cab = C.butter, driver = G("translate(238 46) scale(.5)", zebraHead) } = {}) => G(`translate(${x} ${y})`,
   S(R(0, 92, w + 118, 14, 4), C.steel, { s: 0 }), c ? box(4, 0, w, 88, c, 14) : "",
   G(`translate(${w - 182} 0)`, S("M206 104V26q0-12 12-12h42q12 0 18 14l12 30q14 4 14 18v28Z", cab, { s: 12, inside: F(R(200, 78, 110, 9, 0), C.red) }),
@@ -23,15 +23,18 @@ const truck = (x, y, c = C.coral, { w = 182, cab = C.butter, driver = G("transla
 // ---- hero
 const palm = (x, y, k) => G(`translate(${x} ${y}) scale(${k})`, S("M-5 0q6-50-6-96h12q8 48 8 96Z", "#c98d5a", { s: 5, w: 4 }), ...[[-62, -78], [-48, -122], [2, -146], [52, -124], [64, -80]].map(([a, b]) => S(`M0-96Q${a * 0.4} ${b - 18} ${a} ${b}Q${a * 0.5} ${b + 18} 0-92Z`, C.green, { s: 5, w: 4 })));
 const giraffeBody =
+  pet(1328, 588, 100, 76) +
   L("M1428 560q34 16 26 66", 6) + S(E(1455, 632, 9, 15), C.brown, { s: 0 }) +
   [1262, 1392].map((x) => S(P(x - 20, 660, x + 22, 660, x + 16, 806, x - 14, 806), C.gold, { s: 10, inside: spots([[x, 690, 15], [x + 6, 730, 13]]) + F(R(x - 40, 752, 80, 60, 0), C.butter) + F(P(x - 30, 806, x + 2, 752, x + 16, 752, x - 14, 806) + P(x + 4, 806, x + 34, 752, x + 50, 752, x + 20, 806), C.ink) }) + S(R(x - 32, 802, 66, 18, 6), C.steel, { s: 5 }) + wheel(x - 16, 826, 13) + wheel(x + 18, 826, 13)).join("") +
   S("M1218 596q-10-66 40-86h110q74 6 76 80v54q0 34-36 34h-152q-36 0-38-34Z", C.gold, { s: 20, inside: spots([[1262, 560, 22], [1320, 552, 24], [1384, 560, 23], [1290, 612, 24], [1330, 622, 18], [1244, 636, 16], [1330, 668, 18]]) }) +
   S(R(1352, 588, 70, 54, 8), C.cream, { s: 7 }) + F(R(1364, 601, 46, 7, 3) + R(1364, 615, 30, 7, 3), C.coral);
 const giraffeNeck =
+  pet(1168, 320, 44, 70) + pet(1226, 460, 50, 90) +
   F(E(1150, 250, 38, 36), C.gold) +
   S("M1222 596q-22-150-112-332l64-34q112 150 176 300q6 60-50 86q-60 14-78-20Z", C.gold, { s: 0, w: 0, inside: spots([[1170, 290, 20], [1196, 344, 22], [1172, 366, 13], [1222, 402, 23], [1246, 468, 23], [1218, 474, 14], [1278, 528, 22], [1240, 550, 18]]) }) +
   L("M1222 590q-24-150-112-326M1174 230q96 130 146 256", 5) + L("M1190 238q82 116 126 226", 12, C.brown);
 const giraffeHead =
+  pet(1100, 236, 108, 72) +
   L("M1180 206q6-26-2-40M1152 200q-2-24-14-36", 7) + S(E(1178, 162, 9), C.brown, { s: 0 }) + S(E(1136, 160, 9), C.brown, { s: 0 }) +
   S("M1192 218q36-22 56-4q-14 26-50 22Z", C.gold, { s: 6 }) +
   S("M1202 226q-6 50-62 54q-40 30-104 28q-32-4-28-32q4-24 40-30q40-10 66-40q52-26 88 20Z", C.gold, { s: 14, inside: F(E(1026, 284, 50, 40), C.cream) + spots([[1172, 224, 14], [1140, 262, 10]]) }) +
@@ -56,6 +59,7 @@ const ship =
   F(R(1064, 722, 40, 7, 3), "#fff", 0.6) + S(E(1090, 742, 12), C.cream, { s: 0, w: 4 }) + L("M1090 742v24m-10-6q10 12 20 0", 4);
 const loaded = crate(805, 618, C.butter) + crate(805, 544, C.aqua) + crate(805, 470, C.red) + ship;
 const hippo =
+  pet(450, 812, 122, 64) +
   S("M330 870q-8-78 84-84q34-34 88-24q52 12 58 58q60-2 60 50Z", "#a88fc0", { s: 18 }) + S(E(438, 766, 13, 14), "#a88fc0", { s: 4 }) + S(E(512, 762, 13, 14), "#a88fc0", { s: 4 }) +
   S("M462 836q70 14 154 4q4 42-70 42q-80 0-84-46Z", "#bfa8d3", { s: 10 }) + eye(490, 796, 8) +
   G("rotate(-6 474 756)", S("M436 756q-4-34 38-34t38 34Z", "#fff", { s: 8 }), S(R(434, 748, 80, 14, 6), C.ink, { s: 0 }), F(E(474, 736, 6), C.gold)) +
@@ -90,19 +94,21 @@ const hero = { name: "hero", w: 1600, h: 1000, x: 1.3, parts: [
 const card = (name, ...parts) => ({ name, w: 400, h: 260, x: 2.2, parts });
 const paper = (x, y, r = 0) => G(`rotate(${r} ${x + 60} ${y + 75})`, S(R(x, y, 124, 154, 5), "#fff", { s: 9 }), F(R(x + 16, y + 18, 58, 9, 4), C.coral), F([40, 56, 72, 88].map((v, i) => R(x + 16, y + v, [92, 80, 88, 50][i], 6, 3)).join(""), C.grey));
 const parcel = (x, y, w, h, c = "#e0a86c") => S(R(x, y, w, h, 4), c, { s: 8, inside: F(R(x + w * 0.4, y, w * 0.2, h, 0), C.cream, 0.8) });
-const meerkat = (x, y) => G(`translate(${x} ${y})`, S("M-18 26q-2-12 4-20h28q6 8 4 20Z", "#d9a066", { s: 4, inside: F(E(0, 26, 10, 14), C.cream) }), S(E(-19, -20, 6, 7), C.brown, { s: 0, w: 4 }), S(E(19, -20, 6, 7), C.brown, { s: 0, w: 4 }), S("M-22-14q2-22 22-22t22 22q-2 22-22 28q-20-6-22-28Z", "#d9a066", { s: 6, inside: F(E(-9, -12, 8, 9) + E(9, -12, 8, 9), C.brown) }), eye(-8, -12, 3.6), eye(8, -12, 3.6), F(E(0, 4, 5, 4), C.ink));
-const panda = (x, y) => G(`translate(${x} ${y})`, S("M-44 92q-10-66 14-78h60q24 12 14 78Z", "#fff", { s: 11, inside: F(R(-60, 10, 120, 30, 0), C.ink) }), S(E(-31, -44, 14), C.ink, { s: 0 }), S(E(31, -44, 14), C.ink, { s: 0 }), S(E(0, -14, 42, 37), "#fff", { s: 9 }), G("rotate(24 -16 -14)", F(E(-16, -14, 9, 13), C.ink)), G("rotate(-24 16 -14)", F(E(16, -14, 9, 13), C.ink)), F(E(-14, -15, 3.4) + E(14, -15, 3.4), "#fff"), F(E(0, -1, 6, 4), C.ink), L("M-8 6q8 7 16 0", 3), F(E(-28, 2, 6, 4) + E(28, 2, 6, 4), C.coral, 0.6));
-const ant = (x, y) => G(`translate(${x} ${y})`, L("M-10 4l-8 18M0 6v17M10 4l8 18M22-8l8-14M28-6l14-10", 3.5), S(E(-15, -2, 12, 10), "#7b3b4e", { s: 4, w: 4 }), S(E(2, 0, 8, 7), "#7b3b4e", { s: 0, w: 4 }), S(E(20, -4, 11, 10), "#7b3b4e", { s: 4, w: 4 }), F(E(24, -6, 3), "#fff"));
+const meerkat = (x, y) => G(`translate(${x} ${y})`, S("M-18 26q-2-12 4-20h28q6 8 4 20Z", "#d9a066", { s: 4, inside: F(E(0, 26, 10, 14), C.cream) }), S(E(-19, -20, 6, 7), C.brown, { s: 0, w: 4 }), S(E(19, -20, 6, 7), C.brown, { s: 0, w: 4 }), S("M-22-14q2-22 22-22t22 22q-2 22-22 28q-20-6-22-28Z", "#d9a066", { s: 6, inside: F(E(-9, -12, 8, 9) + E(9, -12, 8, 9), C.brown) }), eye(-8, -12, 3.6), eye(8, -12, 3.6), F(E(0, 4, 5, 4), C.ink), pet(0, -4, 28, 32));
+/** A hand round an upright handle: the back of it, the thumb along the top and three fingers coming round. */
+const fist = (x, y) => S(E(x + 15, y + 18, 17, 23), "#ffdcb8", { s: 5 }) + G(`rotate(-24 ${x + 4} ${y - 2})`, S(R(x - 12, y - 9, 34, 13, 6.5), "#ffdcb8", { s: 0, w: 4 })) + [0, 12, 24].map((dy, i) => S(R(x - 17 + i * 1.5, y + 3 + dy, 34 - i * 2, 13.5, 6.7), "#ffdcb8", { s: 0, w: 4 })).join("");
+const panda = (x, y) => G(`translate(${x} ${y})`, S("M-44 92q-10-66 14-78h60q24 12 14 78Z", "#fff", { s: 11, inside: F(R(-60, 10, 120, 30, 0), C.ink) }), S(E(-31, -44, 14), C.ink, { s: 0 }), S(E(31, -44, 14), C.ink, { s: 0 }), S(E(0, -14, 42, 37), "#fff", { s: 9 }), G("rotate(24 -16 -14)", F(E(-16, -14, 9, 13), C.ink)), G("rotate(-24 16 -14)", F(E(16, -14, 9, 13), C.ink)), look(F(E(-14, -15, 3.4) + E(14, -15, 3.4), "#fff"), glad(-14, -14, 4, "#fff") + glad(14, -14, 4, "#fff")), pet(0, 10, 46, 70), F(E(0, -1, 6, 4), C.ink), L("M-8 6q8 7 16 0", 3), F(E(-28, 2, 6, 4) + E(28, 2, 6, 4), C.coral, 0.6));
+const ant = (x, y) => G(`translate(${x} ${y})`, L("M-10 4l-8 18M0 6v17M10 4l8 18M22-8l8-14M28-6l14-10", 3.5), S(E(-15, -2, 12, 10), "#7b3b4e", { s: 4, w: 4 }), S(E(2, 0, 8, 7), "#7b3b4e", { s: 0, w: 4 }), S(E(20, -4, 11, 10), "#7b3b4e", { s: 4, w: 4 }), look(F(E(24, -6, 3), "#fff"), glad(23, -5, 3, "#fff")), pet(2, 0, 34, 20));
 const ground = (c, y = 222) => F(`M20 ${y}q90-10 180-4t180 0q12 18-20 24H50q-46-4-30-20Z`, c);
 const star = (x, y, r, c = C.butter) => F(`M${x} ${y - r}q${r * 0.15} ${r * 0.85} ${r} ${r}q${-r * 0.85} ${r * 0.15} ${-r} ${r}q${-r * 0.15} ${-r * 0.85} ${-r} ${-r}q${r * 0.85} ${-r * 0.15} ${r} ${-r}Z`, c);
 
 const night = { name: "night", w: 1200, h: 420, x: 1.3, parts: [
   part("stars", [[90, 70, 9], [230, 150, 6], [380, 50, 8], [560, 120, 6], [700, 40, 9], [860, 150, 6], [1130, 90, 8]].map((v) => star(...v)).join("")),
-  part("moon", S(E(980, 100, 58), "#ffe9b0", { s: 16, shade: C.gold, k: 0.6, w: 4 }) + L("M954 96q8 8 16 0M988 96q8 8 16 0", 4) + L("M972 118q8 6 16 0", 3.5) + F(E(950, 112, 8, 5) + E(1010, 112, 8, 5), C.coral, 0.6), [980, 100]),
+  part("moon", S(E(980, 100, 58), "#ffe9b0", { s: 16, shade: C.gold, k: 0.6, w: 4 }) + look(L("M954 96q8 8 16 0M988 96q8 8 16 0", 4), F(E(962, 97, 5, 6.5) + E(996, 97, 5, 6.5), C.ink)) + pet(980, 100, 58) + L("M972 118q8 6 16 0", 3.5) + F(E(950, 112, 8, 5) + E(1010, 112, 8, 5), C.coral, 0.6), [980, 100]),
   part("beam", F(P(300, 150, 1080, 60, 1100, 250), "#ffe9b0", 0.16), [300, 150]),
   part("tower", F("M130 400q40-96 170-92t200 92Z", "#3f7f86") + S(P(270, 180, 330, 180, 346, 330, 254, 330), "#fff5e0", { s: 14, inside: F(P(250, 214, 350, 214, 350, 248, 250, 248) + P(240, 284, 360, 284, 360, 318, 240, 318), C.red) }) + S(R(258, 168, 84, 14, 5), C.ink, { s: 0 }) + S(R(276, 130, 48, 40, 5), "#ffe48f", { s: 0 }) + S("M266 132q34-46 68 0Z", C.red, { s: 5 })),
   part("sea", F(waves(356, 1240, 110, 18), "#256f7a") + crest(620, 388, 1.2) + crest(900, 380, 1.2) + crest(120, 392, 1.2)),
-  part("hippo", G("translate(330 -500)", hippo.replace(eye(490, 796, 8), F(E(490, 794, 10, 10), "#a88fc0") + L("M481 797q9 7 18 0", 4))), [800, 370]), part("mouth", G("translate(330 -500)", hippoMouth), [804, 340], "hippo"), part("snout", G("translate(330 -500)", hippoSnout), [804, 340], "hippo"),
+  part("hippo", G("translate(330 -500)", hippo.replace(eye(490, 796, 8), look(L("M481 797q9 7 18 0", 4), F(E(490, 797, 8, 8), C.ink) + F(E(493, 793, 3), "#fff") + F(R(476, 782, 30, 12, 4), "#a88fc0") + L("M481 794h18", 4)))), [800, 370]), part("mouth", G("translate(330 -500)", hippoMouth), [804, 340], "hippo"), part("snout", G("translate(330 -500)", hippoSnout), [804, 340], "hippo"),
   part("sea-front", F(waves(384, 1240, 140, 18), "#1c5a68")),
 ] };
 /** Where the harbour runs up onto the page. The sand is the page's own colour. */
@@ -152,7 +158,7 @@ export const scenes = [
   ...Object.values(openings),
   hero, night, shore, foot, logo, gate, above, butterfly,
   card("customs", part("ground", ground("#ffd3c4")), part("monkey", S("M292 222q-8-92 22-118h36q34 30 26 118Z", C.brown, { s: 10, inside: F(E(332, 186, 22, 44), "#ffdcb8") }) + monkey(332, 78, 1.25)), part("papers", paper(74, 66, -9) + paper(130, 60, 4)), part("mark", G("rotate(-12 200 172)", L(E(200, 172, 29), 6, C.red), L("M186 172l11 12 20-24", 7, C.red)), [200, 172]),
-    part("stamp", G("translate(6 -34)", S("M206 134h34v-26q-16-8-12-30q-2-22-5-22t-6 22q4 22-11 30Z", "#c98d5a", { s: 6 }) + S(E(223, 58, 21, 18), "#c98d5a", { s: 6 }) + S(R(186, 130, 74, 22, 6), C.red, { s: 6 }) + S("M232 74q40 14 76 34l-8 30q-50-10-78-36q-8-22 10-28Z", C.brown, { s: 6 })), [310, 110])),
+    part("stamp", G("translate(6 -34)", S("M206 134h34v-26q-16-8-12-30q-2-22-5-22t-6 22q4 22-11 30Z", "#c98d5a", { s: 6 }) + S(E(223, 58, 21, 18), "#c98d5a", { s: 6 }) + S(R(186, 130, 74, 22, 6), C.red, { s: 6 }) + S("M244 76q42 10 74 40q2 24-20 36q-26-26-62-38q-8-20 8-38Z", C.brown, { s: 6 }) + fist(222, 78)), [310, 110])),
   card("clearing", part("ground", ground("#ffe3a3")), part("stack", box(228, 150, 118, 60, C.aqua) + box(236, 84, 104, 58, C.coral)), part("booth", S(R(56, 108, 74, 108, 6), C.cream, { s: 10 }) + S(R(46, 94, 94, 18, 6), C.red, { s: 0 }) + S(R(68, 124, 50, 44, 5), C.sky, { s: 0 }) + meerkat(93, 156) + F(R(66, 166, 54, 46, 0), C.cream) + L("M62 168h62", 5)), part("arm", S(R(134, 168, 182, 14, 6), "#fff", { s: 0, inside: [150, 194, 238, 282].map((x) => F(P(x, 184, x + 12, 164, x + 32, 164, x + 20, 184), C.red)).join("") }), [142, 175]), part("post", S(R(130, 158, 24, 60, 5), C.butter, { s: 6 }))),
   card("ocean", part("sun", F(E(300, 78, 34), "#ffe9b0")), part("back", F("M10 176q30-14 60 0t60 0 60 0 60 0 60 0 60 0q8 40-40 50h-280q-46-8-40-50Z", "#8fdcd6")), part("ship", box(140, 98, 62, 36, C.butter, 10) + box(208, 98, 62, 36, C.blue, 10) + box(140, 58, 62, 36, C.coral, 10) + S(R(86, 72, 44, 66, 5), C.cream, { s: 7 }) + S(R(80, 64, 56, 12, 4), C.coral, { s: 0 }) + F(R(94, 86, 28, 12, 3), C.ink) + S("M58 134h262q-12 52-44 66H100q-34-14-42-66Z", C.red, { s: 12, inside: F(R(40, 176, 300, 40, 0), "#8d2f45") + F(R(40, 171, 300, 6, 0), "#fff") }), [190, 190]), part("front", F("M10 196q36-17 72 0t72 0 72 0 72 0 82 0q10 36-30 42-150 14-300 0-30-10-38-42Z", C.teal) + crest(70, 214) + crest(190, 220) + crest(300, 212))),
   card("air", part("cloud", puff(70, 190, 0.62, "#fff")), part("cloud-far", puff(270, 72, 0.46, "#fff")), part("plane", plane(84, 100, 0.95), [210, 120]), part("drop", L("M282 178l-20-26M282 178l20-26", 3.5) + S("M250 154q2-34 32-34t32 34q-8-8-16 0q-8-8-16 0q-8-8-16 0q-8-8-16 0Z", C.coral, { s: 7 }) + parcel(264, 178, 36, 32), [282, 130])),

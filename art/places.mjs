@@ -1,5 +1,5 @@
 /** The opening scene of each kind of page: 1600 by 620, the ground at about 468, room for the words top left. StoryHero.vue picks one. */
-import { C, E, F, G, L, P, R, S, box, eye, puff, wheel } from "./pen.mjs";
+import { C, E, F, G, L, P, R, S, box, eye, pet, puff, wheel } from "./pen.mjs";
 
 const W = 1600;
 const part = (name, art, at, on) => ({ name, art, at, on });
@@ -22,7 +22,7 @@ export const places = ({ palm, truck, plane, monkey, captain, meerkat, panda, an
     part("sea-back", F(waves(404, W + 40, 90, 14), "#79d2cd") + crest(60, 432) + crest(470, 430) + crest(1420, 436)),
     part("ship", G("translate(250 -180) scale(.85)", ship), [980, 520]),
     part("sea-mid", F(waves(490, W + 40, 120, 20), "#4fbab8") + crest(120, 524, 1.2) + crest(640, 530, 1.2) + crest(1290, 524, 1.2)),
-    part("dolphin", S("M1330 470q34-60 112-52q26 0 44 22q22 4 34 14q-18 8-36 6q-60 26-108 10l-34 34q0-22 8-36q-14-2-20 2Z", "#7f9fd6", { s: 9, inside: F(E(1436, 484, 60, 16), C.cream) }) + S("M1408 424q-2-26-24-36q-6 22 0 42Z", "#7f9fd6", { s: 0 }) + eye(1470, 440, 4), [1420, 760]),
+    part("dolphin", S("M1330 470q34-60 112-52q26 0 44 22q22 4 34 14q-18 8-36 6q-60 26-108 10l-34 34q0-22 8-36q-14-2-20 2Z", "#7f9fd6", { s: 9, inside: F(E(1436, 484, 60, 16), C.cream) }) + S("M1408 424q-2-26-24-36q-6 22 0 42Z", "#7f9fd6", { s: 0 }) + eye(1470, 440, 4) + pet(1430, 455, 100, 50), [1420, 760]),
     ...bather("20 -136", 0.8, 20, -136), squint,
     part("sea-front", F(waves(556, W + 40, 150, 20), C.teal) + crest(200, 592, 1.4) + crest(820, 596, 1.4) + crest(1240, 590, 1.4)));
 

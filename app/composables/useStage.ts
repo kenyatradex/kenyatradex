@@ -2,7 +2,7 @@
  * Runs a drawing's story: values that ease from one to the next, and a frame that places the parts by them. It rests while
  * the drawing is off screen, and never starts for people who've asked for less motion; they keep the finished picture.
  */
-type Scene = { el: HTMLElement | null; on: boolean } | null;
+type Scene = { el: HTMLElement | null; on: boolean; petted?: string; loved?: string } | null;
 type Ease = (t: number) => number;
 type Move<Name> = { name: Name; from: number; to: number; at: number; for: number; ease: Ease; done: () => void };
 
@@ -14,7 +14,7 @@ export function useStage<T extends Record<string, number>>(
   scene: Readonly<Ref<Scene>>,
   size: [number, number],
   now: T,
-  stage: { story: () => Promise<void>; draw: (dt: number, clock: number) => void },
+  stage: { story: () => Promise<void>; draw: (dt: number, clock: number) => void; /** How fast a value is moving along just now, 1 being as told. */ pace?: (name: keyof T) => number },
 ) {
   type Name = keyof T;
   let moves: Array<Move<Name>> = [];
@@ -42,7 +42,7 @@ export function useStage<T extends Record<string, number>>(
     last = time;
     clock += dt;
     const finished = moves.filter((it) => {
-      it.at = Math.min(it.for, it.at + dt);
+      it.at = Math.min(it.for, it.at + dt * (it.name ? (stage.pace?.(it.name) ?? 1) : 1));
       if (it.name) now[it.name] = (it.from + (it.to - it.from) * it.ease(it.at / it.for)) as T[Name];
       return it.at === it.for;
     });

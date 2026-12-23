@@ -2,7 +2,8 @@
 /** A drawing in separate parts, so each can move. Drawn by art/render.mjs. `on` is set while it's on screen; without it, the finished picture. */
 import drawn from "~/data/drawn.json";
 
-type Part = { name: string; v: string; on?: string; box: number[]; size: number[]; at?: number[] };
+type Picture = { v: string; box: number[]; size: number[] };
+type Part = Picture & { name: string; on?: string; at?: number[]; pets?: number[][]; glad?: Picture };
 const props = defineProps<{ name: keyof typeof drawn; eager?: boolean }>();
 /** The big ones keep moving while they're on screen; the small ones tell their story once. */
 const LOOPS = ["hero", "night", "shore", "gate", "sea", "sky", "desk", "highway", "drive", "depot", "kiosk", "crew", "lost", "butterfly"];
@@ -10,10 +11,10 @@ const scene = computed(() => drawn[props.name] as { ratio: number; parts: Part[]
 const parts = computed(() =>
   scene.value.parts.filter(({ on }) => !on).map((part) => ({ ...part, held: scene.value.parts.filter(({ on }) => on === part.name) })),
 );
-const place = ({ box: [x, y, w, h] }: Part) => ({ left: `${x}%`, top: `${y}%`, width: `${w}%`, height: `${h}%` });
+const place = ({ box: [x, y, w, h] }: Picture) => ({ left: `${x}%`, top: `${y}%`, width: `${w}%`, height: `${h}%` });
 const turn = ({ at }: Part) => (at ? { transformOrigin: `${at[0]}% ${at[1]}%` } : undefined);
-const picture = (part: Part) => ({
-  src: `/images/drawn/${props.name}-${part.name}.webp?v=${part.v}`,
+const picture = (part: Picture, name: string) => ({
+  src: `/images/drawn/${props.name}-${name}.webp?v=${part.v}`,
   width: part.size[0],
   height: part.size[1],
   loading: props.eager ? ("eager" as const) : ("lazy" as const),
@@ -40,7 +41,8 @@ async function settle() {
   await Promise.allSettled(last.map((it) => it.finished));
   if (!pointed) lively.value = false;
 }
-defineExpose({ el, on });
+const { petted, loved, near } = usePetting(el, () => scene.value.parts, on);
+defineExpose({ el, on, petted, loved });
 onMounted(() => {
   const loops = LOOPS.includes(props.name);
   const watcher = new IntersectionObserver(([entry]) => (on.value = !!entry?.isIntersecting || (on.value && !loops)), { threshold: props.eager ? 0 : 0.45 });
@@ -61,9 +63,10 @@ onMounted(() => {
 <template>
   <div ref="el" class="scene" :class="[name, { on, waiting, lively, looping: LOOPS.includes(name) }]" :style="{ aspectRatio: scene.ratio }" aria-hidden="true">
     <div v-for="part in parts" :key="part.name" class="part" :class="part.name" :style="turn(part)">
-      <img v-bind="picture(part)" alt="" :style="place(part)" />
+      <img v-bind="picture(part, part.name)" alt="" :style="place(part)" />
+      <img v-if="near && part.glad" v-bind="picture(part.glad, `${part.name}-glad`)" loading="eager" alt="" class="glad" :class="{ seen: petted === part.name }" :style="place(part.glad)" />
       <div v-for="held in part.held" :key="held.name" class="part" :class="held.name" :style="turn(held)">
-        <img v-bind="picture(held)" alt="" :style="place(held)" />
+        <img v-bind="picture(held, held.name)" alt="" :style="place(held)" />
       </div>
     </div>
   </div>
@@ -82,8 +85,14 @@ img {
   position: absolute;
   max-width: none;
 }
-:is(.wink, .squint) {
+:is(.wink, .squint, .glad) {
   opacity: 0;
+}
+.glad {
+  transition: opacity 0.12s;
+}
+.glad.seen {
+  opacity: 1;
 }
 /* Still: the first container on the hook and one truck waiting for it. HarbourScene.vue takes over from there. */
 .hero .rope {
@@ -210,6 +219,18 @@ img {
 
 <!-- Not scoped: Vue renames scoped keyframes, but not where a variable names them. -->
 <style>
+/* From usePetting.ts. */
+.heart {
+  position: fixed;
+  z-index: 70;
+  width: 1.7rem;
+  overflow: visible;
+  fill: #ff7d5c;
+  stroke: #2b1b3d;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
 /* The last truck drives in as the end of the page does. */
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {

@@ -14,7 +14,13 @@ export const L = (d, w = 5, c = C.ink) => `<path d="${d}" fill="none" stroke="${
 /** Flat colour, no outline. */
 export const F = (d, fill, o = 1) => `<path d="${d}" fill="${fill}" opacity="${o}"/>`;
 export const G = (t, ...x) => `<g transform="${t}">${x.join("")}</g>`;
-export const eye = (x, y, r = 5) => F(E(x, y, r, r * 1.25), C.ink) + F(E(x + r * 0.3, y - r * 0.45, r * 0.36), "#fff");
+/** Drawn two ways: as it usually is, and while it's being petted. render.mjs makes a picture of each. */
+export const look = (usual, petted) => `<g class="usual">${usual}</g><g class="petted" display="none">${petted}</g>`;
+/** Where it can be petted. Not drawn: render.mjs notes the place. */
+export const pet = (x, y, a, b = a) => `<ellipse class="pet" cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="none"/>`;
+/** An eye shut in delight. */
+export const glad = (x, y, r = 5, c = C.ink) => L(`M${x - r * 1.35} ${y + r * 0.55}q${r * 1.35} ${-r * 2} ${r * 2.7} 0`, Math.max(3, r * 0.62), c);
+export const eye = (x, y, r = 5) => look(F(E(x, y, r, r * 1.25), C.ink) + F(E(x + r * 0.3, y - r * 0.45, r * 0.36), "#fff"), glad(x, y, r));
 export const ribs = (x, y, w, h, step = 13) => Array.from({ length: Math.floor((w - 8) / step) }, (_, i) => L(`M${x + 9 + i * step} ${y + 8}v${h - 16}`, 2.6)).join("");
 /** A shipping container seen a little from above. */
 export function box(x, y, w, h, c, d = 16) {

@@ -4,5 +4,6 @@
     <SiteHeader />
     <main id="main-content"><slot /></main>
     <SiteFooter />
+    <ButterflyLoop />
   </div>
 </template>
