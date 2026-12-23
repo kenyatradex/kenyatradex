@@ -80,14 +80,14 @@ const paragraphs = (block: Block) => {
       <template v-for="link in block.links" :key="link.href + link.label">
         <NuxtLink
           v-if="isLocal(link.href)"
-          class="button"
+          class="inked"
           :class="{ plain: block.links.length > 3 }"
           :to="link.href"
           >{{ link.label }}</NuxtLink
         >
         <a
           v-else
-          class="button"
+          class="inked"
           :class="{ plain: block.links.length > 3 }"
           :href="link.href"
           :target="link.external ? '_blank' : undefined"

@@ -1,49 +1,72 @@
-export function useRecaptcha() {
-  const config = useRuntimeConfig();
-  const loaded = useState("kenya-tradex:recaptcha-loaded", () => false);
-  const loading = useState("kenya-tradex:recaptcha-loading", () => false);
-
-  async function load() {
-    if (!import.meta.client) return;
-    if (window.grecaptcha || loaded.value || loading.value) return;
-    loading.value = true;
-    // TODO: use useScript
-    await new Promise<void>((resolve, reject) => {
-      const script = document.createElement("script");
-      script.src = "https://www.google.com/recaptcha/api.js?render=explicit";
-      script.async = true;
-      script.defer = true;
-      script.onload = () => {
-        loaded.value = true;
-        loading.value = false;
-        resolve();
-      };
-      script.onerror = () => {
-        loading.value = false;
-        reject(new Error("Failed to load reCAPTCHA"));
-      };
-      document.head.appendChild(script);
-    });
-  }
-
-  function render(element: HTMLElement, callbacks: { onSuccess: () => void; onExpired: () => void }) {
-    if (!import.meta.client || !window.grecaptcha) return null;
-    return window.grecaptcha.render(element, {
-      sitekey: config.public.recaptchaSiteKey,
-      callback: callbacks.onSuccess,
-      "expired-callback": callbacks.onExpired,
-    });
-  }
-
-  return { load, render };
-}
-
+type Captcha = {
+  ready: (done: () => void) => void;
+  render: (element: HTMLElement, options: Record<string, unknown>) => number;
+  getResponse: (widget?: number) => string;
+  reset: (widget?: number) => void;
+};
 declare global {
   interface Window {
-    grecaptcha?: {
-      render: (element: HTMLElement, options: Record<string, unknown>) => number;
-      getResponse: (widgetId?: number) => string;
-      reset: (widgetId?: number) => void;
-    };
+    grecaptcha?: Captcha;
   }
+}
+
+/** Google's script, asked for once however many forms need it. */
+let script: Promise<Captcha> | undefined;
+const load = () =>
+  (script ??= new Promise<Captcha>((resolve, reject) => {
+    const tag = document.createElement("script");
+    tag.src = "https://www.google.com/recaptcha/api.js?render=explicit";
+    tag.async = true;
+    tag.onload = () => window.grecaptcha!.ready(() => resolve(window.grecaptcha!));
+    tag.onerror = () => {
+      script = undefined;
+      reject(new Error("Failed to load reCAPTCHA"));
+    };
+    document.head.appendChild(tag);
+  }));
+
+/** The "I'm not a robot" box in a form. It's fetched when the form is near, or as soon as someone starts on it. */
+export function useRecaptcha(box: Readonly<Ref<HTMLElement | null>>) {
+  const sitekey = useRuntimeConfig().public.recaptchaSiteKey;
+  /** The box still has to be ticked. */
+  const missing = ref(false);
+  let captcha: Captcha | undefined;
+  let widget: number | undefined;
+
+  async function show() {
+    captcha = await load();
+    if (!box.value || widget !== undefined) return;
+    widget = captcha.render(box.value, {
+      sitekey,
+      callback: () => (missing.value = false),
+      "expired-callback": () => (missing.value = true),
+    });
+  }
+  /** What Google gave for the ticked box, or nothing. */
+  async function answer() {
+    await show().catch(() => {});
+    const given = widget === undefined ? "" : captcha!.getResponse(widget);
+    missing.value = !given;
+    return given;
+  }
+  const reset = () => widget !== undefined && captcha!.reset(widget);
+
+  onMounted(() => {
+    const el = box.value;
+    if (!el) return;
+    const start = () => void show().catch(() => {});
+    el.closest("form")?.addEventListener("focusin", start, { once: true });
+    const near = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry?.isIntersecting) return;
+        near.disconnect();
+        start();
+      },
+      { rootMargin: "500px 0px" },
+    );
+    near.observe(el);
+    onBeforeUnmount(() => near.disconnect());
+  });
+
+  return { missing, answer, reset };
 }

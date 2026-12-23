@@ -1,29 +1,57 @@
 <script setup lang="ts">
 /**
  * The floating button. It starts out as plain paper; a butterfly flies in, and where it lands the green spreads like a drop.
- * That happens once a visit: on the next pages it's already sitting there. Each page brings its own ready-written message.
+ * It flaps when the button moves under it, and after a while it flies off. All that happens once a visit. Each page brings its own ready-written message.
  */
 withDefaults(defineProps<{ label?: string; href?: string }>(), {
   label: "WhatsApp",
   href: "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20a%20freight%20quote",
 });
 
-const landed = useState("butterfly", () => false);
-const settled = landed.value;
+/** Seconds after the page opens. The first two are the length of its flight in the styles below. */
+const LANDS = 5;
+const STAYS = 30;
+const AWAY = 5;
+/** When it came, kept from page to page. */
+const came = useState("butterfly", () => 0);
+const settled = ref(came.value > 0);
 const reading = ref(false);
+const startled = ref(false);
+const leaving = ref(false);
+const gone = ref(false);
+
+let timers: Array<ReturnType<typeof setTimeout>> = [];
+const after = (seconds: number, then: () => void) => timers.push(setTimeout(then, Math.max(0, seconds) * 1000));
 const look = () => (reading.value = scrollY > 500);
+/** The button tucking in or opening out under it gives it a start. */
+watch(reading, () => {
+  if (!settled.value) return;
+  startled.value = true;
+  after(1.1, () => (startled.value = false));
+});
 onMounted(() => {
-  landed.value = true;
+  came.value ||= Date.now();
+  const since = (Date.now() - came.value) / 1000;
+  gone.value = since > STAYS;
+  if (!settled.value) after(LANDS + 1.2, () => (settled.value = true));
+  if (!gone.value && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    after(STAYS - since, () => (leaving.value = true));
+    after(STAYS - since + AWAY, () => (gone.value = true));
+  }
   addEventListener("scroll", look, { passive: true });
   look();
 });
-onBeforeUnmount(() => removeEventListener("scroll", look));
+onBeforeUnmount(() => {
+  removeEventListener("scroll", look);
+  timers.forEach(clearTimeout);
+  timers = [];
+});
 </script>
 
 <template>
-  <a :href="href" :aria-label="label" class="chat" :class="{ reading, settled }" target="_blank" rel="noopener">
+  <a :href="href" :aria-label="label" class="inked chat" :class="{ reading, settled, startled, leaving }" target="_blank" rel="noopener">
     <span class="drop" aria-hidden="true" />
-    <span class="flight" aria-hidden="true"><span class="bob"><DrawnScene name="butterfly" eager /></span></span>
+    <span v-if="!gone" class="flight" aria-hidden="true"><span class="bob"><DrawnScene name="butterfly" eager /></span></span>
     <Icon class="size-6 shrink-0" name="lucide:message-circle" aria-hidden="true" />
     <span class="words"
       ><span>{{ label }}</span></span
@@ -35,6 +63,9 @@ onBeforeUnmount(() => removeEventListener("scroll", look));
 .story main a.chat {
   --paint: #ffe7c4;
   --land: 5s;
+  position: fixed;
+  z-index: 40;
+  border-radius: 2rem 1.8rem 0.5rem 2.1rem;
   right: 1.25rem;
   bottom: 1.25rem;
   gap: 0;
@@ -80,7 +111,7 @@ onBeforeUnmount(() => removeEventListener("scroll", look));
   translate: 0.2rem -0.8rem;
 }
 
-/* On a phone the words fold away once you're reading, and the icon stays. */
+/* Once you're reading the words fold away and the icon stays. */
 .words {
   display: grid;
   grid-template-columns: 1fr;
@@ -90,6 +121,21 @@ onBeforeUnmount(() => removeEventListener("scroll", look));
   overflow: hidden;
   padding-left: 0.6rem;
   white-space: nowrap;
+  transition: padding 0.3s;
+}
+.reading:not(:focus-visible) .words {
+  grid-template-columns: 0fr;
+}
+.reading:not(:focus-visible) .words > span {
+  padding-left: 0;
+}
+@media (hover: hover) {
+  .reading:hover .words {
+    grid-template-columns: 1fr !important;
+  }
+  .reading:hover .words > span {
+    padding-left: 0.6rem !important;
+  }
 }
 @media (max-width: 47.99rem) {
   .story main a.chat {
@@ -98,12 +144,6 @@ onBeforeUnmount(() => removeEventListener("scroll", look));
     min-height: 3.5rem;
     padding-inline: 1.1rem;
     font-size: 1rem;
-  }
-  .reading:not(:focus-visible) .words {
-    grid-template-columns: 0fr;
-  }
-  .reading:not(:focus-visible) .words > span {
-    padding-left: 0;
   }
   .flight {
     top: -2rem;
@@ -122,8 +162,18 @@ onBeforeUnmount(() => removeEventListener("scroll", look));
   .chat :deep(.body) {
     animation: none;
   }
-  .chat:is(:hover, :focus-visible) :deep(.part) {
+  .chat:is(:hover, :focus-visible, .startled, .leaving) :deep(.part) {
     animation-duration: 0.13s;
+  }
+  .startled .bob {
+    animation: start 1.1s ease-in-out;
+  }
+  .chat.leaving .flight {
+    offset-path: path("M0 0C-60 -90 -150 -60 -140 -170S-330 -190 -360 -330S-640 -380 -700 -560S-960 -760 -1300 -1100");
+    offset-rotate: 0deg;
+    offset-anchor: 0 0;
+    offset-position: normal;
+    animation: leave 5s cubic-bezier(0.5, 0, 0.7, 0.6) both;
   }
   .chat:not(.settled) {
     animation: touched 0.7s var(--land) both;
@@ -161,6 +211,30 @@ onBeforeUnmount(() => removeEventListener("scroll", look));
   to {
     offset-distance: 100%;
     rotate: -16deg;
+  }
+}
+@keyframes start {
+  30% {
+    translate: 0.3rem -1.3rem;
+  }
+  55% {
+    translate: -0.4rem -0.7rem;
+  }
+  75% {
+    translate: 0.1rem -1rem;
+  }
+}
+@keyframes leave {
+  from {
+    offset-distance: 0%;
+    rotate: -16deg;
+  }
+  20% {
+    rotate: 6deg;
+  }
+  to {
+    offset-distance: 100%;
+    rotate: -24deg;
   }
 }
 @keyframes spread {

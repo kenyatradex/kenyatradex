@@ -84,6 +84,23 @@ function formatKes(value: number) {
   return `KES ${new Intl.NumberFormat('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(Number.isFinite(value) ? value : 0)}`
 }
 
+/** The rows of each result, ready to print. */
+const vehicleRows = computed(() => {
+  const it = vehicleResult.value
+  return it ? rows(['Customs Value', it.customsValue], ['Import Duty (35%)', it.importDuty], [`Excise Duty (${formatPercent(it.exciseRate)})`, it.exciseDuty], ['VAT (16%)', it.vat], ['RDL (2%)', it.rdl], ['IDF (2.5%)', it.idf]) : []
+})
+const cargoRows = computed(() => {
+  const it = cargoResult.value
+  return it ? rows(['CIF Value (KES)', it.cifKes], [`Import Duty (${formatPercent(it.dutyRate)})`, it.importDuty], ['VAT (16%)', it.vat], ['RDL (2%)', it.rdl], ['IDF (2.5%)', it.idf]) : []
+})
+const crspRows = computed((): Array<[string, string]> => {
+  const it = crspResult.value
+  return it ? [['Your Customs Value', formatKes(parseMoney(customsValue.value))], ['Depreciation Used', formatPercent(it.depreciation)], ['Divisor Used', String(it.divisor)], ['Verification (CV back)', formatKes(it.verificationCustomsValue)]] : []
+})
+function rows(...list: Array<[string, number]>) {
+  return list.map(([label, value]): [string, string] => [label, formatKes(value)])
+}
+
 function formatPercent(value: number) {
   return `${Number((value * 100).toFixed(2))}%`
 }
@@ -185,94 +202,129 @@ onMounted(() => {
 </script>
 
 <template>
-  <section class="duty-calculator bg-white shadow-[0.5rem_0.5rem_0_rgb(10_16_48/0.14)]">
-    <div class="grid grid-cols-3 bg-[var(--color-ink)]" role="tablist" aria-label="Import duty calculator sections">
-      <button v-for="tab in tabs" :key="tab.value" type="button" role="tab" :aria-selected="activeTab === tab.value" class="inline-flex min-h-14 min-w-0 flex-col items-center justify-center gap-1 px-1 py-2 text-[.7rem] font-extrabold transition sm:flex-row sm:gap-2 sm:px-4 sm:py-3 sm:text-sm" :class="activeTab === tab.value ? 'bg-[#ffd873] text-[var(--color-ink)]' : 'text-white hover:bg-white/10 hover:text-white'" @click="setTab(tab.value)">
-        <Icon class="h-[1.1em] w-[1.1em] shrink-0" :name="tab.icon" aria-hidden="true" /> <span class="truncate">{{ tab.label }}</span>
+  <section class="duty-calculator">
+    <div class="tabs" role="tablist" aria-label="Import duty calculator sections">
+      <button v-for="tab in tabs" :key="tab.value" type="button" role="tab" :aria-selected="activeTab === tab.value" @click="setTab(tab.value)">
+        <Icon :name="tab.icon" aria-hidden="true" /> <span>{{ tab.label }}</span>
       </button>
     </div>
 
-    <div class="p-4 sm:p-6 lg:p-8">
-      <div v-show="activeTab === 'vehicle'" class="grid gap-4">
-        <div class="grid gap-4 md:grid-cols-2">
-          <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>CRSP Value (KES)</span><input v-model="crsp" class="min-h-13 w-full rounded-lg border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]" inputmode="decimal" placeholder="e.g. 3,200,000" @input="crsp = formatMoneyInput(crsp)" /></label>
-          <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Engine CC</span><input v-model="engineCc" class="min-h-13 w-full rounded-lg border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]" type="number" min="0" placeholder="e.g. 1490; electric: 0" /></label>
-        </div>
-        <div class="grid gap-4 md:grid-cols-2">
-          <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Fuel Type</span><select v-model="fuel" class="min-h-13 w-full rounded-lg border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]"><option v-for="option in fuelOptions" :key="option.value" :value="option.value">{{ option.label }}</option></select></label>
-          <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Vehicle Age</span><select v-model="age" class="min-h-13 w-full rounded-lg border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]"><option v-for="option in ageOptions" :key="option.value" :value="option.value">{{ option.label }}</option></select></label>
-        </div>
-        <button class="min-h-12 rounded-lg border-2 border-[var(--color-brand-navy)] px-5 py-3 font-extrabold text-[var(--color-brand-navy)]" type="button" aria-haspopup="dialog" @click="search?.open()">Search Vehicle CRSP</button>
-        <p v-if="chosen" role="status" class="content-text text-sm">{{ chosen }}</p>
-        <VehicleCrspSearch ref="search" @select="useVehicle" />
-        <button class="inline-flex min-h-14 items-center justify-center gap-2 rounded-lg bg-[var(--color-brand-red)] px-5 py-3 font-black text-white transition hover:bg-[var(--color-brand-red-dark)]" type="button" @click="calculateVehicle"><Icon class="h-[1.1em] w-[1.1em] shrink-0" name="lucide:calculator" aria-hidden="true" /> Calculate Duty</button>
-
-        <div v-if="vehicleResult" class="mt-3 grid bg-[var(--color-ink)] p-5 text-white lg:p-7" aria-live="polite">
-          <h3 class="mb-3 text-xl font-black text-white">Tax Breakdown</h3>
-          <p v-for="row in [['Customs Value', vehicleResult.customsValue], ['Import Duty (35%)', vehicleResult.importDuty], [`Excise Duty (${formatPercent(vehicleResult.exciseRate)})`, vehicleResult.exciseDuty], ['VAT (16%)', vehicleResult.vat], ['RDL (2%)', vehicleResult.rdl], ['IDF (2.5%)', vehicleResult.idf]]" :key="String(row[0])" class="m-0 grid gap-1 border-b border-white/10 py-3 sm:grid-cols-[1fr_auto] sm:gap-4"><span>{{ row[0] }}</span><strong class="break-words sm:text-right">{{ formatKes(Number(row[1])) }}</strong></p>
-          <div class="total mt-4 grid justify-items-center rounded-md bg-[#ffd873] p-4 text-center font-bold text-[var(--color-ink)]"><span>Total Import Taxes</span><strong class=" text-4xl font-black">{{ formatKes(vehicleResult.total) }}</strong></div>
-        </div>
+    <div v-show="activeTab === 'vehicle'" class="fields">
+      <div class="pair">
+        <label class="field"><span>CRSP Value (KES)</span><input v-model="crsp" inputmode="decimal" placeholder="e.g. 3,200,000" @input="crsp = formatMoneyInput(crsp)" /></label>
+        <label class="field"><span>Engine CC</span><input v-model="engineCc" type="number" min="0" placeholder="e.g. 1490; electric: 0" /></label>
       </div>
-
-      <div v-show="activeTab === 'cargo'" class="grid gap-4">
-        <div class="grid gap-4 md:grid-cols-2">
-          <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Currency</span><select v-model="currency" class="min-h-13 w-full rounded-lg border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]"><option v-for="[value, label] in currencies" :key="value" :value="value">{{ label }}</option></select></label>
-          <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>CIF Value</span><input v-model="cif" class="min-h-13 w-full rounded-lg border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]" inputmode="decimal" placeholder="e.g. 15,000" @input="cif = formatMoneyInput(cif)" /></label>
-        </div>
-        <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]">
-          <span>Exchange Rate</span>
-          <input v-model="exchangeRate" class="min-h-13 w-full rounded-lg border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]" type="number" min="0" step="0.0001" />
-          <small v-if="loadingRate" class="font-bold text-[var(--color-text-muted)]">Fetching rate...</small>
-          <small v-else-if="rateStatus" class="font-bold text-[var(--color-text-muted)]">{{ rateStatus }} <button type="button" class="font-black text-[var(--color-brand-red-dark)]" @click="fetchExchangeRate">Refresh</button></small>
-        </label>
-        <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Category (EAC CET)</span><select v-model="cargoType" class="min-h-13 w-full rounded-lg border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]"><option v-for="option in cargoTypes" :key="option.value" :value="option.value">{{ option.label }}</option></select></label>
-        <button class="inline-flex min-h-14 items-center justify-center gap-2 rounded-lg bg-[var(--color-brand-red)] px-5 py-3 font-black text-white transition hover:bg-[var(--color-brand-red-dark)]" type="button" @click="calculateCargo"><Icon class="h-[1.1em] w-[1.1em] shrink-0" name="lucide:calculator" aria-hidden="true" /> Calculate Duty</button>
-
-        <div v-if="cargoResult" class="mt-3 grid bg-[var(--color-ink)] p-5 text-white lg:p-7" aria-live="polite">
-          <h3 class="mb-3 text-xl font-black text-white">Tax Breakdown</h3>
-          <p v-for="row in [['CIF Value (KES)', cargoResult.cifKes], [`Import Duty (${formatPercent(cargoResult.dutyRate)})`, cargoResult.importDuty], ['VAT (16%)', cargoResult.vat], ['RDL (2%)', cargoResult.rdl], ['IDF (2.5%)', cargoResult.idf]]" :key="String(row[0])" class="m-0 grid gap-1 border-b border-white/10 py-3 sm:grid-cols-[1fr_auto] sm:gap-4"><span>{{ row[0] }}</span><strong class="break-words sm:text-right">{{ formatKes(Number(row[1])) }}</strong></p>
-          <div class="total mt-4 grid justify-items-center rounded-md bg-[#ffd873] p-4 text-center font-bold text-[var(--color-ink)]"><span>Total Import Taxes</span><strong class=" text-4xl font-black">{{ formatKes(cargoResult.total) }}</strong></div>
-        </div>
+      <div class="pair">
+        <label class="field"><span>Fuel Type</span><select v-model="fuel"><option v-for="option in fuelOptions" :key="option.value" :value="option.value">{{ option.label }}</option></select></label>
+        <label class="field"><span>Vehicle Age</span><select v-model="age"><option v-for="option in ageOptions" :key="option.value" :value="option.value">{{ option.label }}</option></select></label>
       </div>
-
-      <div v-show="activeTab === 'crsp'" class="grid gap-4">
-        <p class="text-[var(--color-text-muted)]">Have a customs value? Work backwards to find the original CRSP. Then use that CRSP in the Vehicle Import tab to calculate taxes for similar vehicles of different ages.</p>
-        <div class="grid gap-4 md:grid-cols-2">
-          <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Customs Value (KES)</span><input v-model="customsValue" class="min-h-13 w-full rounded-lg border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]" inputmode="decimal" placeholder="e.g. 868,966" @input="customsValue = formatMoneyInput(customsValue)" /></label>
-          <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Engine CC</span><input v-model="crspEngineCc" class="min-h-13 w-full rounded-lg border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]" type="number" min="0" placeholder="e.g. 1490; electric: 0" /></label>
-        </div>
-        <div class="grid gap-4 md:grid-cols-2">
-          <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Fuel Type</span><select v-model="crspFuel" class="min-h-13 w-full rounded-lg border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]"><option v-for="option in fuelOptions" :key="option.value" :value="option.value">{{ option.label }}</option></select></label>
-          <label class="grid gap-2 font-extrabold text-[var(--color-text-primary)]"><span>Vehicle Age</span><select v-model="crspAge" class="min-h-13 w-full rounded-lg border-2 border-gray-200 bg-white px-4 py-3 text-[var(--color-text-primary)]"><option v-for="option in ageOptions" :key="option.value" :value="option.value">{{ option.label }}</option></select></label>
-        </div>
-        <button class="inline-flex min-h-14 items-center justify-center gap-2 rounded-lg bg-[var(--color-brand-red)] px-5 py-3 font-black text-white transition hover:bg-[var(--color-brand-red-dark)]" type="button" @click="calculateCrspValue"><Icon class="h-[1.1em] w-[1.1em] shrink-0" name="lucide:search" aria-hidden="true" /> Find CRSP</button>
-
-        <div v-if="crspResult" class="mt-3 grid bg-[var(--color-ink)] p-5 text-white lg:p-7" aria-live="polite">
-          <h3 class="mb-3 text-xl font-black text-white">CRSP Found</h3>
-          <p class="m-0 grid gap-1 border-b border-white/10 py-3 sm:grid-cols-[1fr_auto] sm:gap-4"><span>Your Customs Value</span><strong class="break-words sm:text-right">{{ formatKes(parseMoney(customsValue)) }}</strong></p>
-          <p class="m-0 grid gap-1 border-b border-white/10 py-3 sm:grid-cols-[1fr_auto] sm:gap-4"><span>Depreciation Used</span><strong class="sm:text-right">{{ formatPercent(crspResult.depreciation) }}</strong></p>
-          <p class="m-0 grid gap-1 border-b border-white/10 py-3 sm:grid-cols-[1fr_auto] sm:gap-4"><span>Divisor Used</span><strong class="sm:text-right">{{ crspResult.divisor }}</strong></p>
-          <p class="m-0 grid gap-1 border-b border-white/10 py-3 sm:grid-cols-[1fr_auto] sm:gap-4"><span>Verification (CV back)</span><strong class="break-words sm:text-right">{{ formatKes(crspResult.verificationCustomsValue) }}</strong></p>
-          <div class="total mt-4 grid justify-items-center rounded-md bg-[#ffd873] p-4 text-center font-bold text-[var(--color-ink)]"><span>Original CRSP</span><strong class=" text-4xl font-black">{{ formatKes(crspResult.crsp) }}</strong></div>
-          <p class="text-white/80">Use this CRSP value in the Vehicle Import tab to calculate taxes for similar vehicles of different ages.</p>
-        </div>
-      </div>
+      <button class="inked plain" type="button" aria-haspopup="dialog" @click="search?.open()">Search Vehicle CRSP</button>
+      <p v-if="chosen" role="status" class="content-text">{{ chosen }}</p>
+      <VehicleCrspSearch ref="search" @select="useVehicle" />
+      <button class="inked" type="button" @click="calculateVehicle"><Icon name="lucide:calculator" aria-hidden="true" /> Calculate Duty</button>
+      <TaxBreakdown v-if="vehicleResult" title="Tax Breakdown" :rows="vehicleRows" :answer="['Total Import Taxes', formatKes(vehicleResult.total)]" />
     </div>
 
-    <p v-if="feedback" class="px-4 pb-5 text-sm font-semibold text-red-700 sm:px-8" role="alert">{{ feedback }}</p>
+    <div v-show="activeTab === 'cargo'" class="fields">
+      <div class="pair">
+        <label class="field"><span>Currency</span><select v-model="currency"><option v-for="[value, label] in currencies" :key="value" :value="value">{{ label }}</option></select></label>
+        <label class="field"><span>CIF Value</span><input v-model="cif" inputmode="decimal" placeholder="e.g. 15,000" @input="cif = formatMoneyInput(cif)" /></label>
+      </div>
+      <div class="field">
+        <label for="exchange-rate">Exchange Rate</label>
+        <input id="exchange-rate" v-model="exchangeRate" type="number" min="0" step="0.0001" />
+        <small v-if="loadingRate">Fetching rate...</small>
+        <small v-else-if="rateStatus">{{ rateStatus }} <button type="button" class="again" @click="fetchExchangeRate">Refresh</button></small>
+      </div>
+      <label class="field"><span>Category (EAC CET)</span><select v-model="cargoType"><option v-for="option in cargoTypes" :key="option.value" :value="option.value">{{ option.label }}</option></select></label>
+      <button class="inked" type="button" @click="calculateCargo"><Icon name="lucide:calculator" aria-hidden="true" /> Calculate Duty</button>
+      <TaxBreakdown v-if="cargoResult" title="Tax Breakdown" :rows="cargoRows" :answer="['Total Import Taxes', formatKes(cargoResult.total)]" />
+    </div>
+
+    <div v-show="activeTab === 'crsp'" class="fields">
+      <p class="content-text">Have a customs value? Work backwards to find the original CRSP. Then use that CRSP in the Vehicle Import tab to calculate taxes for similar vehicles of different ages.</p>
+      <div class="pair">
+        <label class="field"><span>Customs Value (KES)</span><input v-model="customsValue" inputmode="decimal" placeholder="e.g. 868,966" @input="customsValue = formatMoneyInput(customsValue)" /></label>
+        <label class="field"><span>Engine CC</span><input v-model="crspEngineCc" type="number" min="0" placeholder="e.g. 1490; electric: 0" /></label>
+      </div>
+      <div class="pair">
+        <label class="field"><span>Fuel Type</span><select v-model="crspFuel"><option v-for="option in fuelOptions" :key="option.value" :value="option.value">{{ option.label }}</option></select></label>
+        <label class="field"><span>Vehicle Age</span><select v-model="crspAge"><option v-for="option in ageOptions" :key="option.value" :value="option.value">{{ option.label }}</option></select></label>
+      </div>
+      <button class="inked" type="button" @click="calculateCrspValue"><Icon name="lucide:search" aria-hidden="true" /> Find CRSP</button>
+      <TaxBreakdown v-if="crspResult" title="CRSP Found" :rows="crspRows" :answer="['Original CRSP', formatKes(crspResult.crsp)]">
+        <p>Use this CRSP value in the Vehicle Import tab to calculate taxes for similar vehicles of different ages.</p>
+      </TaxBreakdown>
+    </div>
+
+    <p v-if="feedback" class="wrong" role="alert">{{ feedback }}</p>
   </section>
 </template>
 
 <style scoped>
-@media (prefers-reduced-motion: no-preference) {
-  .total {
-    animation: settle 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+/* Three tabs in a folder. */
+.duty-calculator {
+  overflow: hidden;
+  border: 2.5px solid var(--ink);
+  border-radius: var(--wonky);
+  background: #fffdf8;
+}
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-bottom: 2.5px solid var(--ink);
+  background: #ffe3bf;
+}
+.tabs button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  min-width: 0;
+  min-height: 3.5rem;
+  padding: 0.5rem 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.tabs button + button {
+  border-left: 2.5px solid var(--ink);
+}
+.tabs button:hover {
+  background: #ffd3a6;
+}
+.tabs [aria-selected="true"],
+.tabs [aria-selected="true"]:hover {
+  background: #ff8f70;
+}
+.fields {
+  padding: clamp(1rem, 3vw, 2rem);
+}
+.pair {
+  display: grid;
+  gap: 1rem;
+}
+.again {
+  color: #a8311f;
+  font-weight: 800;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.wrong {
+  padding: 0 clamp(1rem, 3vw, 2rem) 1.25rem;
+}
+@media (min-width: 40rem) {
+  .tabs button {
+    flex-direction: row;
+    gap: 0.5rem;
+    font-size: 0.9rem;
   }
 }
-@keyframes settle {
-  from {
-    opacity: 0;
-    transform: translateY(-0.75rem);
+@media (min-width: 48rem) {
+  .pair {
+    grid-template-columns: 1fr 1fr;
   }
 }
 </style>

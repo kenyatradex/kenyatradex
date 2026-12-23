@@ -40,7 +40,7 @@ useHead({ title: "Manage Newsletter Subscription | Kenya Tradex" });
           logistics updates.
         </p>
         <button
-          class="button disabled:opacity-60"
+          class="inked"
           :disabled="!token || status === 'sending'"
           @click="unsubscribe"
         >
@@ -50,7 +50,7 @@ useHead({ title: "Manage Newsletter Subscription | Kenya Tradex" });
         </button>
         <p
           v-if="status === 'error'"
-          class="mt-4 font-semibold text-[var(--color-brand-red)]"
+          class="wrong mt-4"
           role="alert"
         >
           This unsubscribe link is invalid or expired.

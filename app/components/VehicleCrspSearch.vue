@@ -79,8 +79,8 @@ defineExpose({ open });
     <p class="content-text mt-2">
       Search chassis/model code first, for example DBA-NZE161G or NZE161G. No code? Search by make and model.
     </p>
-    <div class="duty-calculator mt-4 grid gap-4 sm:grid-cols-2">
-      <label class="grid gap-2 font-bold sm:col-span-2">
+    <div class="fields mt-4 sm:grid-cols-2">
+      <label class="field sm:col-span-2">
         Chassis code, make or model
         <input
           v-model="query"
@@ -88,19 +88,18 @@ defineExpose({ open });
           autocomplete="off"
           maxlength="80"
           placeholder="e.g. NZE161G, Toyota Fielder, BMW M240"
-          class="min-h-12 w-full bg-white px-4"
         />
       </label>
-      <label class="grid gap-2 font-bold">
+      <label class="field">
         Make
-        <select v-model="make" class="min-h-12 w-full bg-white px-4">
+        <select v-model="make">
           <option value="">All makes</option>
           <option v-for="name in makes" :key="name">{{ name }}</option>
         </select>
       </label>
-      <label class="grid gap-2 font-bold">
+      <label class="field">
         Model
-        <select v-model="model" :disabled="!make" class="min-h-12 w-full bg-white px-4">
+        <select v-model="model" :disabled="!make">
           <option value="">All models</option>
           <option v-for="name in models" :key="name">{{ name }}</option>
         </select>
@@ -118,7 +117,7 @@ defineExpose({ open });
         </p>
         <button
           type="button"
-          class="mt-2 min-h-11 rounded-xl bg-[var(--color-brand-navy)] px-4 font-bold text-white"
+          class="inked mt-2"
           @click="use(v)"
         >
           Use this CRSP

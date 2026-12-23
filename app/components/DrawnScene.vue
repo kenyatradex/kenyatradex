@@ -2,7 +2,7 @@
 /** A drawing in separate parts, so each can move. Drawn by art/render.mjs. `on` is set while it's on screen; without it, the finished picture. */
 import drawn from "~/data/drawn.json";
 
-type Part = { name: string; on?: string; box: number[]; size: number[]; at?: number[] };
+type Part = { name: string; v: string; on?: string; box: number[]; size: number[]; at?: number[] };
 const props = defineProps<{ name: keyof typeof drawn; eager?: boolean }>();
 /** The big ones keep moving while they're on screen; the small ones tell their story once. */
 const LOOPS = ["hero", "night", "shore", "gate", "sea", "sky", "desk", "highway", "drive", "depot", "kiosk", "crew", "lost", "butterfly"];
@@ -13,7 +13,7 @@ const parts = computed(() =>
 const place = ({ box: [x, y, w, h] }: Part) => ({ left: `${x}%`, top: `${y}%`, width: `${w}%`, height: `${h}%` });
 const turn = ({ at }: Part) => (at ? { transformOrigin: `${at[0]}% ${at[1]}%` } : undefined);
 const picture = (part: Part) => ({
-  src: `/images/drawn/${props.name}-${part.name}.webp`,
+  src: `/images/drawn/${props.name}-${part.name}.webp?v=${part.v}`,
   width: part.size[0],
   height: part.size[1],
   loading: props.eager ? ("eager" as const) : ("lazy" as const),
@@ -87,7 +87,7 @@ img {
 }
 /* Still: the first container on the hook and one truck waiting for it. HarbourScene.vue takes over from there. */
 .hero .rope {
-  transform: scaleY(0.52);
+  transform: scaleY(0.58);
 }
 :is(.hero, .gate) :is(.truck-b, .wheel-b0, .wheel-b1, .wheel-b2) {
   visibility: hidden;

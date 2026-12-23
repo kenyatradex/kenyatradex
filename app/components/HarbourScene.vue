@@ -1,7 +1,8 @@
 <script setup lang="ts">
 /**
  * The harbour at work: the giraffe takes the containers off the ship one at a time and sets each on a truck, the truck
- * leaves and the other backs in; when the ship is unloaded the hippo sees it out and brings it back full.
+ * leaves and the other backs in. Its neck only reaches the near pile, so when that's gone the hippo noses the ship along
+ * and it takes the other. When the ship is unloaded the hippo sees it out and brings it back full.
  * Lengths are the drawing's own (1600 by 1000); where things start is in art/scenes.mjs.
  */
 type Point = [number, number];
@@ -9,15 +10,24 @@ const scene = useTemplateRef("scene");
 
 const NECK: Point = [1276, 570];
 const HEAD: Point = [1160, 250];
-const MOUTH: Point = [1036, 298];
+/** The end of the plank in its teeth, where the rope is tied. */
+const MOUTH: Point = [955, 292];
+const HOOK: Point = [955, 350];
 /** From the hook down to the top of a container. */
 const SLING = 54;
 const SHORT = 58;
 const CRATES = [
   { name: "crate-a", drawn: [963, 618] as Point, aboard: [963, 618] as Point },
   { name: "crate-b", drawn: [963, 544] as Point, aboard: [963, 544] as Point },
-  { name: "crate-c", drawn: [1036, 404] as Point, aboard: [963, 470] as Point },
+  { name: "crate-c", drawn: [955, 404] as Point, aboard: [963, 470] as Point },
+  { name: "crate-d", drawn: [805, 618] as Point, aboard: [805, 618] as Point },
+  { name: "crate-e", drawn: [805, 544] as Point, aboard: [805, 544] as Point },
+  { name: "crate-f", drawn: [805, 470] as Point, aboard: [805, 470] as Point },
 ];
+/** Top one first. */
+const PILES = [[2, 1, 0], [5, 4, 3]];
+/** How far the ship comes along to bring the second pile where the first was. */
+const ALONG = 158;
 const BED: Point = [1203, 860];
 const TRUCKS = ["a", "b"];
 const AWAY = 600;
@@ -25,11 +35,13 @@ const OUT = -1240;
 
 const rad = Math.PI / 180;
 const spin = ([x, y]: Point, turn: number): Point => [x * Math.cos(turn * rad) - y * Math.sin(turn * rad), x * Math.sin(turn * rad) + y * Math.cos(turn * rad)];
-/** Where the head and the mouth are when the neck has turned this far. The head stays nearly level. */
+/** It's on skates: as the neck comes back over the truck, the whole giraffe rolls back with it. */
+const roll = (neck: number) => Math.max(0, neck) * 3.2;
+/** Where the head and the rope are when the neck has turned this far. The head stays nearly level. */
 const reach = (neck: number) => {
   const [hx, hy] = spin([HEAD[0] - NECK[0], HEAD[1] - NECK[1]], neck);
   const [mx, my] = spin([MOUTH[0] - HEAD[0], MOUTH[1] - HEAD[1]], neck * 0.25);
-  const head: Point = [NECK[0] + hx, NECK[1] + hy];
+  const head: Point = [NECK[0] + hx + roll(neck), NECK[1] + hy];
   return { head, mouth: [head[0] + mx, head[1] + my] as Point };
 };
 /** How far the neck turns to bring the mouth over a place. */
@@ -47,8 +59,8 @@ const OVER_TRUCK = over(BED[0]);
 const ropeTo = (neck: number, top: number) => top - SLING - reach(neck).mouth[1];
 
 /** Everything that moves. `follow` is how much the hook rides the swell with the ship, `free` how freely the load swings. */
-const now = { neck: 0, rope: 52, free: 1, follow: 0, ship: 0, hippo: 1, a: 0, b: AWAY, dip: 0 };
-const place: Array<"ship" | "hook" | "a" | "b" | "delivered"> = ["ship", "ship", "hook"];
+const now = { neck: 0, rope: SHORT, free: 1, follow: 0, ship: 0, hippo: 1, a: 0, b: AWAY, dip: 0 };
+const place: Array<"ship" | "hook" | "a" | "b" | "delivered"> = ["ship", "ship", "hook", "ship", "ship", "ship"];
 
 const { go, rest, move, show, part } = useStage(scene, [1600, 1000], now, { story: work, draw });
 
@@ -63,23 +75,26 @@ async function swap(truck: "a" | "b") {
 async function work() {
   let truck: Promise<"a" | "b"> = Promise.resolve("a");
   for (;;) {
-    for (const index of [2, 1, 0]) {
-      if (place[index] !== "hook") {
-        await go("neck", OVER_SHIP, 1.7);
-        await Promise.all([go("rope", ropeTo(OVER_SHIP, CRATES[index]!.aboard[1]), 1), go("free", 0, 0.8), go("follow", 1, 0.8)]);
-        await rest(0.25);
-        place[index] = "hook";
-        await Promise.all([go("rope", SHORT, 1.2), go("follow", 0, 1)]);
+    for (const pile of PILES) {
+      if (pile !== PILES[0]) await Promise.all([go("neck", OVER_SHIP, 2), go("ship", ALONG, 3)]);
+      for (const index of pile) {
+        if (place[index] !== "hook") {
+          await go("neck", OVER_SHIP, 1.7);
+          await Promise.all([go("rope", ropeTo(OVER_SHIP, CRATES[index]!.aboard[1]), 1), go("free", 0, 0.8), go("follow", 1, 0.8)]);
+          await rest(0.25);
+          place[index] = "hook";
+          await Promise.all([go("rope", SHORT, 1.2), go("follow", 0, 1)]);
+        }
+        const waiting = await truck;
+        await Promise.all([go("free", 1, 0.5), go("neck", OVER_TRUCK, 2.2)]);
+        await Promise.all([go("rope", ropeTo(OVER_TRUCK, BED[1]), 1.9), go("free", 0, 1.6)]);
+        place[index] = waiting;
+        await go("dip", 5, 0.12, pullUp);
+        await go("dip", 0, 0.3);
+        truck = rest(0.35).then(() => swap(waiting));
+        await go("rope", SHORT, 1.3);
+        void go("free", 1, 0.5);
       }
-      const waiting = await truck;
-      await Promise.all([go("free", 1, 0.5), go("neck", OVER_TRUCK, 2.2)]);
-      await Promise.all([go("rope", ropeTo(OVER_TRUCK, BED[1]), 1.9), go("free", 0, 1.6)]);
-      place[index] = waiting;
-      await go("dip", 5, 0.12, pullUp);
-      await go("dip", 0, 0.3);
-      truck = rest(0.35).then(() => swap(waiting));
-      await go("rope", SHORT, 1.3);
-      void go("free", 1, 0.5);
     }
     void go("neck", 0, 2);
     await truck;
@@ -100,9 +115,9 @@ function draw(dt: number, clock: number) {
   const swell = Math.sin(clock * 1.7) * 5;
   const nod = Math.sin(clock * 1.5) * 0.5 * now.free;
   const { head, mouth } = reach(now.neck + nod);
-  move("neck", 0, 0, `rotate(${(now.neck + nod).toFixed(3)}deg)`);
-  // The rope runs between them: behind the lip, over the jaw.
-  for (const half of ["head", "lip"]) move(half, head[0] - HEAD[0], head[1] - HEAD[1], `rotate(${((now.neck + nod) * 0.25).toFixed(3)}deg)`);
+  move("giraffe", roll(now.neck + nod), 0);
+  move("neck", roll(now.neck + nod), 0, `rotate(${(now.neck + nod).toFixed(3)}deg)`);
+  move("head", head[0] - HEAD[0], head[1] - HEAD[1], `rotate(${((now.neck + nod) * 0.25).toFixed(3)}deg)`);
 
   // The load is a pendulum hung from the mouth.
   const was = mouthSpeed;
@@ -115,7 +130,7 @@ function draw(dt: number, clock: number) {
   const hook: Point = [mouth[0] + Math.sin(angle * rad) * length, mouth[1] + Math.cos(angle * rad) * length];
   const hang = `rotate(${(-angle).toFixed(3)}deg)`;
   move("rope", mouth[0] - MOUTH[0], mouth[1] - MOUTH[1], `${hang} scaleY(${(length / 100).toFixed(4)})`);
-  move("sling", hook[0] - 1036, hook[1] - 350, hang);
+  move("sling", hook[0] - HOOK[0], hook[1] - HOOK[1], hang);
 
   move("ship", now.ship, swell);
   const hippo = part("hippo")?.style;

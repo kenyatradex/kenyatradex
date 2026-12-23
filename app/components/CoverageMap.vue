@@ -62,6 +62,7 @@ onMounted(() => {
             v-for="sign in signs"
             :key="sign.code"
             type="button"
+            class="inked"
             :aria-pressed="picked === sign.code"
             @click="picked = sign.code"
             @pointerenter="(e) => e.pointerType === 'mouse' && (picked = sign.code)"
@@ -138,11 +139,13 @@ onMounted(() => {
   margin-top: 2.25rem;
 }
 .signs button {
-  min-height: 3rem;
+  --paint: white;
   font-family: var(--font-story);
-  font-size: clamp(1.3rem, 2.1vw, 1.75rem);
-  line-height: 1.1;
-  cursor: pointer;
+  font-size: 1.15rem;
+  font-weight: 400;
+}
+.signs button[aria-pressed="true"] {
+  --paint: #ff8f70;
 }
 .map {
   width: calc(100% + 2 * var(--site-gutter));

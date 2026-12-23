@@ -63,8 +63,7 @@ header {
   justify-content: space-between;
   gap: 1rem;
   width: min(var(--site-width), 100% - var(--site-gutter) * 2);
-  height: 4.5rem;
-  transform: translateY(1.4rem);
+  height: 100%;
   margin-inline: auto;
   transform-origin: 50% -3rem;
   pointer-events: auto;

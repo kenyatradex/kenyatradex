@@ -193,7 +193,7 @@ h1 {
 .words {
   position: relative;
   z-index: 1;
-  padding-top: calc(var(--header-height) + 2.5rem);
+  padding-top: calc(var(--header-height) + 3.5rem);
 }
 .actions {
   display: flex;
@@ -220,17 +220,14 @@ h1 {
   }
   h1 {
     max-width: 10.5em;
-    font-size: clamp(2.3rem, 4.15vw, 5.4rem);
+    font-size: clamp(2.3rem, 4.15vw, 4.4rem);
   }
   .words {
-    padding-top: calc(var(--header-height) + 1.6vw);
+    padding-top: calc(var(--header-height) + clamp(3rem, 5.6vw, 5rem));
   }
+  /* One above the other, clear of the ship. */
   .actions {
     margin-top: 1.8vw;
-  }
-}
-@media (min-width: 48rem) and (max-width: 70rem) {
-  .actions {
     flex-direction: column;
     align-items: flex-start;
     gap: 0.7rem;

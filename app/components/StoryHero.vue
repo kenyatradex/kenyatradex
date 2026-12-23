@@ -93,7 +93,7 @@ const more = computed(() => props.hero?.paragraphs?.length || props.hero?.items?
 .words {
   position: relative;
   z-index: 1;
-  padding-top: calc(var(--header-height) + 2.5rem);
+  padding-top: calc(var(--header-height) + clamp(3.5rem, 5.6vw, 7rem));
 }
 h1 {
   max-width: 15em;

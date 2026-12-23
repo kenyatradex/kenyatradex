@@ -8,12 +8,10 @@
   --font-story: "Young Serif", Georgia, serif;
   --color-surface: oklch(100% 0 0);
   --color-surface-raised: oklch(97.1% 0.01 235);
-  --color-harbor: oklch(91.5% 0.022 225);
   --color-border: #d9cdbd;
   --color-text-primary: #2b1b3d;
   --color-text-muted: #5d4d70;
   --color-brand-navy: oklch(22% 0.075 258);
-  --color-brand-navy-deep: oklch(16% 0.062 258);
   --color-brand-red: oklch(53% 0.2 27);
   --color-brand-red-dark: oklch(42% 0.17 27);
 }
@@ -25,7 +23,7 @@
   --ui-error: oklch(57% 0.22 27);
   --ui-success: oklch(51% 0.15 148);
   --site-width: 1240px;
-  --header-height: 6rem;
+  --header-height: 4.5rem;
   --reading-width: 780px;
   --site-gutter: clamp(1rem, 4vw, 2rem);
 }
@@ -157,24 +155,6 @@ body.menu-open {
   font-style: normal;
 }
 
-.recaptcha-frame {
-  max-width: 100%;
-  overflow: hidden;
-}
-
-.duty-calculator :where(input, select) {
-  border-width: 1px !important;
-  border-color: var(--color-border) !important;
-  border-radius: 0.9rem 0.6rem 1rem 0.5rem / 0.6rem 0.9rem 0.6rem 0.9rem !important;
-  outline: none;
-}
-
-.duty-calculator :where(input, select):focus {
-  border-color: var(--color-brand-red) !important;
-  box-shadow: 0 0 0 3px
-    color-mix(in oklab, var(--color-brand-red) 16%, transparent);
-}
-
 /* Moving between pages: a short cross-fade, with the menu standing still. */
 .site-header {
   view-transition-name: site-header;
@@ -185,7 +165,7 @@ body.menu-open {
 }
 
 @media (max-width: 390px) {
-  .recaptcha-frame > div {
+  .recaptcha > div {
     transform: scale(0.82);
     transform-origin: left top;
   }
