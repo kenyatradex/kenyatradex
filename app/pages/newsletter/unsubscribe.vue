@@ -27,7 +27,7 @@ useHead({ title: "Manage Newsletter Subscription | Kenya Tradex" });
     class="site-container flex min-h-[65vh] items-center justify-center py-16"
   >
     <section
-      class="w-full max-w-xl border-t-4 border-[var(--color-brand-red)] bg-white p-6 text-[var(--color-text-primary)] sm:p-10"
+      class="sheet w-full max-w-xl"
     >
       <template v-if="status === 'success'">
         <h1 class="section-title mb-4">You are unsubscribed</h1>
@@ -42,7 +42,7 @@ useHead({ title: "Manage Newsletter Subscription | Kenya Tradex" });
           logistics updates.
         </p>
         <button
-          class="inline-flex min-h-12 items-center justify-center bg-[var(--color-brand-red)] px-5 py-3 font-extrabold text-white disabled:opacity-60"
+          class="button disabled:opacity-60"
           :disabled="!token || status === 'sending'"
           @click="unsubscribe"
         >

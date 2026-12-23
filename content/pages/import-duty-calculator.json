@@ -1,153 +1,322 @@
 {
   "path": "/import-duty-calculator.html",
   "slug": "import-duty-calculator",
-  "title": "Kenya Car Import Duty Calculator | KRA CRSP & Cargo Duty",
-  "description": "Kenya car import duty calculator for KRA CRSP, vehicle import tax, cargo customs duty, VAT, excise, IDF and RDL estimates in KES.",
+  "title": "Kenya Import Duty Calculator | KRA Car Duty, CRSP & Cargo",
+  "description": "Estimate Kenya car import duty, excise, VAT, IDF and RDL. Search reference CRSPs by chassis code or model, or calculate general cargo taxes.",
   "canonical": "https://kenyatradex.africa/import-duty-calculator.html",
-  "image": "/images/calculator-hero.jpg",
+  "image": "/images/calculator-hero.webp",
   "hero": {
     "heading": "Kenya car import duty, CRSP and cargo duty calculator.",
-    "lead": "Calculate vehicle and cargo import taxes using KRA's CRSP and customs valuation methodology. Estimate customs duty, VAT, excise duty, IDF and RDL before you ship, then use the results to brief your customs broker or request a binding quote from Kenya Tradex.",
-    "image": "/images/calculator-hero.jpg",
+    "lead": "Estimate Kenya car import duty, excise, VAT, IDF and RDL from CRSP, or cargo taxes from CIF value.",
+    "paragraphs": [
+      "Choose **Vehicle Import**, **General Cargo** or **Reverse CRSP** below.",
+      "**Updated December 3, 2026** | Published by [Kenya Tradex Customs Team](/about.html#editorial-team) | Technical review: [B. A. Collins](/about.html#founder-expertise)"
+    ],
+    "image": "/images/calculator-hero.webp",
     "imageAlt": "Kenya car import duty, CRSP and cargo duty calculator."
   },
   "blocks": [
     {
-      "type": "text",
-      "title": "Kenya car import duty, CRSP and cargo duty calculator.",
-      "body": "Calculate vehicle and cargo import taxes using KRA's CRSP and customs valuation methodology. Estimate customs duty, VAT, excise duty, IDF and RDL before you ship, then use the results to brief your customs broker or request a binding quote from Kenya Tradex.",
+      "type": "section",
+      "title": "Calculate vehicle or cargo import taxes",
       "paragraphs": [
-        "Use this tool to estimate Kenya import duty , vehicle import duty , car import tax , KRA customs duty and CRSP-based charges before you commit to a shipment.",
-        "Updated June 27, 2026 | Reviewed by Kenya Tradex customs team"
+        "Choose the matching calculator tab below."
+      ],
+      "items": [
+        "**Vehicle Import:** search or enter CRSP, then estimate taxes.",
+        "**General Cargo:** estimate taxes from CIF value and duty rate.",
+        "**Reverse CRSP:** work backwards from a customs value."
       ]
     },
     {
-      "type": "list",
-      "title": "Calculate Kenya car import duty, CRSP and cargo tax before you ship",
-      "body": "Use this Kenya import duty calculator to estimate vehicle duty, car import tax, CRSP-based customs value, and general cargo duty before committing to a shipment. The vehicle tab is best for imported cars; the cargo tab is best for commercial goods; the CRSP tab helps when you need to work backwards from a customs value.",
+      "type": "continued",
       "paragraphs": [
-        "Have a customs value? Work backwards to find the original CRSP. Then use that CRSP in the Vehicle Import tab to calculate taxes for similar vehicles of different ages.",
-        "Share your cargo details for an accurate duty assessment"
-      ],
-      "items": [
-        "For cars: estimate import duty, excise, VAT, IDF and RDL from CRSP, age and engine size.",
-        "For cargo: estimate customs duty and statutory charges from CIF value and duty category.",
-        "For KRA review: use the result as a planning estimate, then confirm with actual documents before shipment or clearance."
+        "**Planning estimate:** Cargo uses the online KES exchange rate. Confirm classification and applicable customs rulings before shipping."
       ]
     },
     {
-      "type": "list",
-      "title": "Estimate car duty, cargo duty and CRSP-based charges in one place",
-      "body": "Importers often need to compare vehicle duty, general cargo duty and CRSP-based customs values before deciding whether a shipment makes commercial sense. This calculator separates vehicle and cargo estimates while keeping the full tax picture easy to review.",
+      "type": "section",
+      "title": "Get a Binding Quote",
+      "level": 3,
+      "id": "quote-form",
       "paragraphs": [
-        "Use the vehicle tab for CRSP value, engine size, age/depreciation, import duty, excise, VAT, IDF and RDL estimates.",
-        "Use the cargo tab for CIF-based import duty planning where the HS code, cargo type and customs value drive the estimate.",
-        "Use the CRSP finder when you need to work backwards from a depreciated customs value to an indicative original CRSP."
-      ],
-      "items": [
-        "KRA car import duty calculator: Use the vehicle tab for CRSP value, engine size, age/depreciation, import duty, excise, VAT, IDF and RDL estimates.",
-        "Customs duty calculator Kenya: Use the cargo tab for CIF-based import duty planning where the HS code, cargo type and customs value drive the estimate.",
-        "CRSP calculator support: Use the CRSP finder when you need to work backwards from a depreciated customs value to an indicative original CRSP."
+        "Share your cargo details for an accurate duty assessment",
+        "**Disclaimer:** This calculator provides indicative estimates based on KRA published rates using the CRSP methodology. Actual duties may vary based on specific valuation adjustments and current KRA directives. For a binding quote, contact us with your **Commercial Invoice**, **Bill of Lading**, and **Technical Data Sheets**."
       ]
     },
     {
-      "type": "list",
-      "title": "Why Use Our Calculator?",
-      "body": "Calculations based on official KRA rates and CRSP depreciation schedule",
+      "type": "section",
+      "title": "How to use our Kenya import duty calculator",
       "paragraphs": [
-        "Get duty estimates in seconds without complex spreadsheets",
-        "Our customs team verifies calculations for precise quotes"
-      ],
-      "items": [
-        "KRA CRSP Methodology: Calculations based on official KRA rates and CRSP depreciation schedule",
-        "Instant Results: Get duty estimates in seconds without complex spreadsheets",
-        "Expert Support: Our customs team verifies calculations for precise quotes"
+        "Choose the calculator tab that matches your needs. The results are planning estimates based on the information you enter, prevailing rates and the methodology described on this page. Your final assessment may depend on the applicable KRA ruling, HS code, customs documents and current directives."
       ]
     },
     {
-      "type": "list",
-      "title": "Related Services",
-      "body": "Complete import handling",
+      "type": "section",
+      "title": "1. Vehicle Import: calculate car import taxes",
+      "level": 3,
+      "items": [
+        "Use **Search Vehicle CRSP** to find a reference by chassis code or model, or enter the applicable KRA schedule or customs-ruling value.",
+        "Enter the vehicle's **engine capacity in CC**. For a fully electric car, enter **0** or leave this field blank.",
+        "Check the **fuel type**: petrol, diesel, hybrid or electric. Vehicle selection fills it automatically; you can change it.",
+        "Select the **vehicle age** from the year-based options.",
+        "Click **Calculate Duty** to view the estimated import duty, excise duty, VAT, IDF and RDL. Fully electric cars use a **10% excise duty rate**."
+      ],
+      "ordered": true
+    },
+    {
+      "type": "section",
+      "title": "2. Reverse CRSP: work backwards from a customs value",
+      "level": 3,
       "paragraphs": [
-        "Professional clearance",
-        "China to Kenya cost & transit time",
-        "Dubai to Kenya price & transit time",
-        "Cars, SUVs and bakkies to Kenya",
-        "Duty-deferred storage support",
-        "2026 rates and HS code guidance"
+        "Reverse CRSP estimates the CRSP behind a customs value using your inputs. To search existing vehicle references instead, use Search Vehicle CRSP in the Vehicle Import tab. Confirm the exact variant and applicable ruling."
       ],
       "items": [
-        "Vehicle Import: Complete import handling Professional clearance China to Kenya cost & transit time Dubai to Kenya price & transit time Cars, SUVs and bakkies to Kenya Duty-deferred storage support 2026 rates and HS code guidance"
+        "Enter the **customs value in KES** shown in the ruling.",
+        "Enter the vehicle's **engine capacity**, fuel type and year-based age. For a fully electric car, enter **0** or leave engine capacity blank.",
+        "Click **Find CRSP** to calculate the indicative CRSP value.",
+        "Use that CRSP value in the **Vehicle Import** tab to estimate the applicable taxes."
+      ],
+      "ordered": true
+    },
+    {
+      "type": "section",
+      "title": "3. General Cargo: calculate taxes from the CIF value",
+      "level": 3,
+      "items": [
+        "Select the invoice currency, such as **USD, GBP, EUR or CNY**.",
+        "Enter the invoice's **CIF value** in that currency. CIF means cost, insurance and freight.",
+        "If your invoice is CFR, add the insurance amount in the same currency to obtain the CIF value.",
+        "Select the option matching your confirmed HS-code rate: **0%, 10%, 25%, 35% or the selected 45% rate**. Category labels are a guide; the exact classification and current customs measure determine the applicable rate.",
+        "Click **Calculate Duty** to view the estimated import duty, VAT, IDF and RDL."
+      ],
+      "ordered": true
+    },
+    {
+      "type": "continued",
+      "paragraphs": [
+        "**General-cargo limits:** Excise duty for general cargo is not included. Selecting **0% import duty** removes import duty only; VAT, IDF and RDL remain in the estimate. Confirm any exemptions and the exact HS-code rate with Kenya Tradex before relying on the result."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Kenya import duty calculator methodology and sources",
+      "paragraphs": [
+        "The calculator follows Kenya Tradex's CRSP and customs valuation workflow. Enter the CRSP or customs ruling applicable to your vehicle; confirm cargo duty rates against the exact HS code and current measures. Official references explain the valuation background and tariff classification. Our customs team led by [B. A. Collins](/about.html#founder-expertise) brings 23+ years of experience; share your invoice and transport documents for a file-specific review."
       ],
       "links": [
-        { "label": "Vehicle Import", "href": "/vehicle-import-to-kenya.html" },
-        { "label": "Customs Clearance", "href": "/customs-clearance-kenya.html" },
-        { "label": "Shipping from China", "href": "/shipping-from-china.html" },
-        { "label": "Shipping from Dubai", "href": "/shipping-from-dubai-to-kenya.html" },
-        { "label": "Bonded Warehousing", "href": "/customs-bonded-warehouse-kenya.html" },
-        { "label": "2026 Duty Guide", "href": "/blog/kenya-import-duty-rates-2026.html" }
+        {
+          "label": "KRA CRSP valuation background",
+          "href": "https://www.kra.go.ke/news-center/press-release/2224-clarification-on-implementation-of-revised-current-retail-selling-price-crsp-list-for-used-motor-vehicles",
+          "external": true
+        },
+        {
+          "label": "EAC tariff reference (June 2025 PDF)",
+          "href": "https://www.eac.int/documents?controller=download&file=45388100-f05b-4615-b2f8-dc9abfe2e9b7&name=CET+2022+VERSION+updated+June+2025.pdf&task=download.file",
+          "external": true
+        },
+        {
+          "label": "EAC June 2026 Gazette",
+          "href": "https://www.eac.int/documents?Itemid=297&controller=download&file=a3c7fa5a-b765-48ed-befa-b6b65bf5b3cc&name=EAC+Vol.+AT+1+NO.+16+JUNE+2026.pdf.pdf&task=download.file",
+          "external": true
+        },
+        {
+          "label": "HS-code and customs advice",
+          "href": "/customs-consultancy.html"
+        }
       ]
     },
     {
-      "type": "text",
+      "type": "section",
+      "title": "Kenya import duty calculator questions",
+      "id": "calculator-questions",
+      "paragraphs": [
+        "Understand the inputs, included taxes and limits before using your estimate to plan an import."
+      ],
+      "cards": [
+        {
+          "title": "What is CRSP?",
+          "body": "CRSP means Current Retail Selling Price, a reference value used in vehicle customs valuation. In Vehicle Import, use Search Vehicle CRSP to find a reference by chassis code or model. Reverse CRSP works backwards from a customs value. References are not an exhaustive official KRA schedule; confirm the exact variant and applicable ruling."
+        },
+        {
+          "title": "Which taxes are included?",
+          "body": "Vehicle Import estimates import duty, excise duty, VAT, IDF and RDL. General Cargo estimates import duty, VAT, IDF and RDL from CIF value and the selected rate. General-cargo excise is excluded; shipping, port and clearing charges are not quoted separately."
+        },
+        {
+          "title": "Is this an official KRA calculator?",
+          "body": "No. Kenya Tradex operates this independent calculator using its customs team's CRSP and valuation workflow. Estimates depend on your inputs and applicable customs rulings. KRA determines the final assessment; Kenya Tradex can review your documents for shipment-specific advice."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Worked examples from this calculator",
+      "cards": [
+        {
+          "title": "Vehicle duty example",
+          "body": "A brand-new 1,490cc petrol car with CRSP **KES 2,175,000** gives customs value **KES 1,000,000** and estimated taxes of **KES 924,200**. This includes import duty, excise duty, VAT, IDF and RDL. This is an illustration, not a vehicle-specific ruling."
+        },
+        {
+          "title": "General cargo example",
+          "body": "CIF **USD 1,000** at an illustrative **KES 130 per USD** gives CIF **KES 130,000**. Selecting 25% duty produces estimated taxes of **KES 64,350**, excluding excise. The live online exchange rate may differ."
+        },
+        {
+          "title": "Reverse CRSP example",
+          "body": "For customs value **KES 1,000,000**, petrol, 1,490cc and brand-new age, Reverse CRSP returns **KES 2,175,000**. Use that value with the same inputs in Vehicle Import to reproduce the vehicle example. Actual files depend on the applicable ruling."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Related Services",
+      "cards": [
+        {
+          "title": "Vehicle Import",
+          "href": "/vehicle-import-to-kenya.html",
+          "body": "Complete import handling"
+        },
+        {
+          "title": "Customs Clearing",
+          "href": "/clearing-forwarding.html",
+          "body": "Professional clearance"
+        },
+        {
+          "title": "Shipping from China",
+          "href": "/shipping-from-china.html",
+          "body": "China to Kenya cost & transit time"
+        },
+        {
+          "title": "Shipping from Dubai",
+          "href": "/shipping-from-dubai-to-kenya.html",
+          "body": "Dubai to Kenya price & transit time"
+        },
+        {
+          "title": "Import from South Africa",
+          "href": "/import-car-from-south-africa-to-kenya.html",
+          "body": "Cars, SUVs and bakkies to Kenya"
+        },
+        {
+          "title": "Bonded Warehouse Kenya",
+          "href": "/customs-bonded-warehouse-kenya.html",
+          "body": "Duty-deferred storage support"
+        },
+        {
+          "title": "Import Duty Guide",
+          "href": "/blog/kenya-import-duty-rates-2026.html",
+          "body": "2026 rates and HS code guidance"
+        }
+      ]
+    },
+    {
+      "type": "section",
       "title": "Need a Precise Quote?",
-      "body": "Our customs team provides accurate duty assessments based on your specific cargo. Share your documents for detailed pricing."
+      "paragraphs": [
+        "Our customs team provides accurate duty assessments based on your specific cargo. Share your documents for detailed pricing."
+      ],
+      "links": [
+        {
+          "label": "+254 721 596 259",
+          "href": "tel:+254721596259"
+        },
+        {
+          "label": "Email Us",
+          "href": "mailto:info@kenyatradex.africa"
+        },
+        {
+          "label": "WhatsApp",
+          "href": "https://wa.me/254786850801",
+          "external": true
+        }
+      ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Coverage across East and Central Africa",
-      "body": "Mombasa (Kenya) - Primary gateway for imports",
-      "paragraphs": [
-        "Jomo Kenyatta (Nairobi), Moi (Mombasa)",
-        "Nairobi, Kampala, Kigali, Juba, Dar es Salaam",
-        "Mombasa and Nairobi with bonded storage"
-      ],
-      "items": [
-        "Sea Ports: Mombasa (Kenya) - Primary gateway for imports",
-        "Airports: Jomo Kenyatta (Nairobi), Moi (Mombasa)",
-        "Road Corridors: Nairobi, Kampala, Kigali, Juba, Dar es Salaam",
-        "Warehouses: Mombasa and Nairobi with bonded storage"
+      "eyebrow": "Our Reach",
+      "id": "coverage",
+      "cards": [
+        {
+          "title": "Sea Ports",
+          "body": "Mombasa (Kenya) - Primary gateway for imports"
+        },
+        {
+          "title": "Airports",
+          "body": "Jomo Kenyatta (Nairobi), Moi (Mombasa)"
+        },
+        {
+          "title": "Road Corridors",
+          "body": "Nairobi, Kampala, Kigali, Juba, Dar es Salaam"
+        },
+        {
+          "title": "Warehouses",
+          "body": "Mombasa and Nairobi with bonded storage"
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Contact Kenya Tradex",
-      "body": "Ready to move your cargo? Reach out for a custom quote or consultation.",
+      "eyebrow": "Get in Touch",
+      "id": "contact",
       "paragraphs": [
-        "+254 721 596 259",
-        "WhatsApp Us",
-        "info@kenyatradex.africa",
+        "Ready to move your cargo? Reach out for a custom quote or consultation.",
+        "[+254 721 596 259](tel:+254721596259)",
+        "[WhatsApp Us](https://wa.me/254786850801)",
+        "[info@kenyatradex.africa](mailto:info@kenyatradex.africa)",
         "Mombasa, Kenya | Deliveries to Nairobi, Kampala, Kigali"
-      ],
-      "items": [
-        "Quick Links"
       ]
     },
     {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "📱 Install this calculator as an app for quick access"
+      "type": "section",
+      "title": "Quick Links",
+      "level": 3,
+      "links": [
+        {
+          "label": "Vehicle Import",
+          "href": "/vehicle-import-to-kenya.html"
+        },
+        {
+          "label": "Shipping from China",
+          "href": "/shipping-from-china.html"
+        },
+        {
+          "label": "Shipping from Dubai",
+          "href": "/shipping-from-dubai-to-kenya.html"
+        },
+        {
+          "label": "1 CBM Shipping Cost",
+          "href": "/shipping-cost-from-china-to-kenya-1-cbm.html"
+        },
+        {
+          "label": "Jebel Ali Transit Time",
+          "href": "/jebel-ali-to-mombasa-transit-time.html"
+        },
+        {
+          "label": "South Africa Vehicle Import",
+          "href": "/import-car-from-south-africa-to-kenya.html"
+        },
+        {
+          "label": "Customs Bonded Warehouse",
+          "href": "/customs-bonded-warehouse-kenya.html"
+        },
+        {
+          "label": "Ocean Freight",
+          "href": "/ocean-freight.html"
+        },
+        {
+          "label": "Clearing & Forwarding",
+          "href": "/clearing-forwarding.html"
+        },
+        {
+          "label": "Blog",
+          "href": "/blog.html"
+        }
       ]
-    }
-  ],
-  "faq": [
-    {
-      "question": "Is this a KRA car import duty calculator?",
-      "answer": "This calculator gives an indicative Kenya vehicle import duty estimate using CRSP value, vehicle age, engine size, import duty, excise duty, VAT, IDF and RDL. Actual KRA assessment may vary depending on the file and current directives."
-    },
-    {
-      "question": "Can I calculate cargo import duty in Kenya?",
-      "answer": "Yes. Use the cargo tab to estimate import duty, VAT, IDF and RDL from the CIF value and duty category. HS code classification and agency requirements can change the final assessment."
-    },
-    {
-      "question": "What is CRSP in Kenya vehicle duty calculation?",
-      "answer": "CRSP is the Current Retail Selling Price used as a reference value in Kenya vehicle duty assessment. The vehicle tab helps estimate taxes from CRSP and depreciation, while the CRSP finder helps work backwards from a customs value."
     }
   ],
   "form": {
-    "id": "import-duty-calculator-form",
-    "pageName": "Kenya Car Import Duty Calculator Inquiry",
+    "id": "duty-form",
+    "pageName": "Duty Calculator Inquiry",
     "title": "Get a Binding Quote",
     "intro": "Share your cargo details for an accurate duty assessment",
     "submitLabel": "Send Enquiry",
@@ -155,27 +324,27 @@
     "fields": [
       {
         "name": "name",
-        "label": "Full Name",
+        "label": "Name *",
         "type": "text",
-        "placeholder": "Full Name *",
+        "placeholder": "Full name",
         "required": true
       },
       {
         "name": "email",
-        "label": "Email Address",
+        "label": "Email *",
         "type": "email",
-        "placeholder": "Email Address *",
+        "placeholder": "your@email.com",
         "required": true
       },
       {
         "name": "phone",
-        "label": "Phone Number",
+        "label": "Phone",
         "type": "tel",
-        "placeholder": "(254) ___ ___ ___"
+        "placeholder": "(254) xxx xxx xxx"
       },
       {
         "name": "service",
-        "label": "Service",
+        "label": "Service *",
         "type": "select",
         "required": true,
         "options": [
@@ -189,11 +358,159 @@
       },
       {
         "name": "message",
-        "label": "Cargo details",
+        "label": "Cargo Details *",
         "type": "textarea",
         "placeholder": "Type, origin country, value...",
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20used%20your%20duty%20calculator%20and%20need%20a%20binding%20quote"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Kenya Import Duty Calculator | KRA Car Duty, CRSP & Cargo",
+      "og:description": "Estimate Kenya car import duty, excise, VAT, IDF and RDL. Search reference CRSPs by chassis code or model, or calculate general cargo taxes.",
+      "og:url": "https://kenyatradex.africa/import-duty-calculator.html",
+      "og:locale": "en_KE",
+      "og:image": "https://kenyatradex.africa/images/calculator-hero.webp",
+      "og:image:alt": "Kenya Tradex import duty calculator for vehicles and cargo",
+      "og:image:width": "1200",
+      "og:image:height": "630"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image"
+    },
+    "meta": {
+      "author": "Kenya Tradex"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://kenyatradex.africa/import-duty-calculator.html#webpage",
+        "url": "https://kenyatradex.africa/import-duty-calculator.html",
+        "name": "Kenya Import Duty Calculator | KRA Car Duty, CRSP & Cargo",
+        "description": "Estimate Kenya car import duty, excise, VAT, IDF and RDL. Search reference CRSPs by chassis code or model, or calculate general cargo taxes.",
+        "inLanguage": "en-KE",
+        "dateModified": "2026-12-03",
+        "mainEntity": {
+          "@id": "https://kenyatradex.africa/import-duty-calculator.html#calculator-app"
+        },
+        "breadcrumb": {
+          "@id": "https://kenyatradex.africa/import-duty-calculator.html#breadcrumb"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://kenyatradex.africa/#organization",
+          "name": "Kenya Tradex",
+          "url": "https://kenyatradex.africa/"
+        },
+        "hasPart": {
+          "@id": "https://kenyatradex.africa/import-duty-calculator.html#calculator-questions"
+        },
+        "reviewedBy": {
+          "@type": "Person",
+          "@id": "https://kenyatradex.africa/about.html#founder-expertise",
+          "name": "B. A. Collins",
+          "url": "https://kenyatradex.africa/about.html#founder-expertise",
+          "jobTitle": "Founder, Kenya Tradex"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is CRSP?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CRSP means Current Retail Selling Price, a reference value used in vehicle customs valuation. In Vehicle Import, use Search Vehicle CRSP to find a reference by chassis code or model. Reverse CRSP works backwards from a customs value. References are not an exhaustive official KRA schedule; confirm the exact variant and applicable ruling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which taxes are included?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Vehicle Import estimates import duty, excise duty, VAT, IDF and RDL. General Cargo estimates import duty, VAT, IDF and RDL from CIF value and the selected rate. General-cargo excise is excluded; shipping, port and clearing charges are not quoted separately."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this an official KRA calculator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Kenya Tradex operates this independent calculator using its customs team's CRSP and valuation workflow. Estimates depend on your inputs and applicable customs rulings. KRA determines the final assessment; Kenya Tradex can review your documents for shipment-specific advice."
+            }
+          }
+        ],
+        "@id": "https://kenyatradex.africa/import-duty-calculator.html#calculator-questions"
+      },
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "@id": "https://kenyatradex.africa/import-duty-calculator.html#calculator-app",
+            "name": "Kenya Tradex Import Duty Calculator",
+            "url": "https://kenyatradex.africa/import-duty-calculator.html",
+            "description": "Independent vehicle and general cargo import-tax estimates, vehicle CRSP search and reverse CRSP calculation.",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript and a modern web browser.",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": 0,
+              "priceCurrency": "KES"
+            },
+            "publisher": {
+              "@id": "https://kenyatradex.africa/#organization"
+            },
+            "featureList": [
+              "Search vehicle reference CRSPs by chassis code or model",
+              "Estimate vehicle import taxes",
+              "Estimate general cargo taxes from CIF",
+              "Reverse-calculate CRSP from customs value"
+            ],
+            "inLanguage": "en-KE"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://kenyatradex.africa/import-duty-calculator.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://kenyatradex.africa/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Import Duty Calculator",
+                "item": "https://kenyatradex.africa/import-duty-calculator.html"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "weekly",
+    "priority": "0.9",
+    "order": 27,
+    "image": "/images/calculator-hero.jpg",
+    "imageTitle": "Kenya Import Duty Calculator - calculate vehicle and cargo taxes with Kenya Tradex"
   }
 }

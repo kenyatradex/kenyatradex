@@ -1,134 +1,274 @@
 {
   "path": "/cross-border-consulting.html",
   "slug": "cross-border-consulting",
-  "title": "Cross-Border Trade Consulting | EAC & AfCFTA Trade Advisory | Kenya Tradex",
-  "description": "Cross-border trade consulting for East Africa, including EAC rules, AfCFTA planning, tariff classification and export documents.",
+  "title": "EAC & AfCFTA Trade Consulting | Kenya Tradex",
+  "description": "Cross-border trade consulting for EAC and AfCFTA markets: product-specific origin checks, agreement eligibility, export documents and market-entry planning.",
   "canonical": "https://kenyatradex.africa/cross-border-consulting.html",
-  "image": "/images/cross-border-hero.jpg",
+  "image": "/images/cross-border-hero-1200.webp",
   "hero": {
-    "eyebrow": "",
+    "eyebrow": "Strategic Trade Advisory | EAC & AfCFTA",
     "heading": "Cross-Border Trade Consulting for East Africa & African Continental Free Trade Area",
-    "lead": "Kenya Tradex helps businesses expand across borders with strategic advisory on EAC trade regulations, AfCFTA opportunities, market entry, tariff classification, rules of origin, and export documentation.",
-    "image": "/images/cross-border-hero.jpg",
-    "imageAlt": "Cross-Border Trade Consulting for East Africa & African Continental Free Trade Area"
+    "lead": "Kenya Tradex helps businesses assess whether a product qualifies under an EAC, AfCFTA or other applicable trade arrangement, what origin evidence is needed and how destination requirements affect market-entry and export planning.",
+    "paragraphs": [
+      "**Updated November 8, 2026** | Published by [Kenya Tradex Customs Team](/about.html#editorial-team)"
+    ],
+    "actions": [
+      {
+        "label": "Request a consultation",
+        "href": "#quote-form"
+      },
+      {
+        "label": "Learn more",
+        "href": "#details"
+      }
+    ],
+    "image": "/images/cross-border-hero-1200.webp",
+    "imageAlt": "Cross-border trade consulting for East Africa and AfCFTA markets"
   },
+  "contents": [
+    {
+      "label": "Trade agreements (EAC, AfCFTA)",
+      "href": "#trade-agreements"
+    },
+    {
+      "label": "EAC vs AfCFTA comparison",
+      "href": "#comparison"
+    },
+    {
+      "label": "Target markets",
+      "href": "#markets"
+    },
+    {
+      "label": "Consulting services",
+      "href": "#services"
+    },
+    {
+      "label": "How it works",
+      "href": "#process"
+    },
+    {
+      "label": "FAQs",
+      "href": "#faq"
+    }
+  ],
   "blocks": [
     {
-      "type": "text",
-      "title": "Cross-Border Trade Consulting for East Africa & African Continental Free Trade Area",
-      "body": "Kenya Tradex helps businesses expand across borders with strategic advisory on EAC trade regulations, AfCFTA opportunities, market entry, tariff classification, rules of origin, and export documentation.",
+      "type": "continued",
+      "id": "details",
       "paragraphs": [
-        "Updated April 20, 2026 | Reviewed by Kenya Tradex trade advisory team"
+        "EAC & AfCFTA",
+        "Rules of origin",
+        "Market entry strategy",
+        "23+ years expertise",
+        "Related services: [Clearing & Forwarding](/clearing-forwarding.html) | [Customs Consultancy](/customs-consultancy.html) | [Overland Transport](/overland-transport.html) | [Import Duty Calculator](/import-duty-calculator.html)"
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Strategic Trade Advisory for Regional & Continental Markets",
-      "body": "With 23+ years of customs and logistics expertise in East African trade, Kenya Tradex provides strategic consulting to help businesses navigate the complex landscape of regional and continental trade agreements. Whether you're exporting to Uganda, Rwanda, or looking to access the broader African market under AfCFTA, we provide actionable guidance.",
-      "items": [
-        "East African Community (EAC): Deep integration among 7 member states with common external tariff, free movement of goods, and zero duty on qualifying EAC-origin goods. Savings: Up to 35% on import duties.",
-        "African Continental Free Trade Area (AfCFTA): World's largest free trade area by population (1.4 billion people, $3.4 trillion GDP). Phased tariff reductions across 54 countries. Strategic opportunity for Kenyan exporters.",
-        "COMESA (Common Market for Eastern and Southern Africa): 21 member states with existing preferential trade arrangements. Complementary to EAC and AfCFTA."
+      "id": "trade-agreements",
+      "paragraphs": [
+        "With **23+ years of customs and logistics expertise** behind the company, Kenya Tradex reviews agreement eligibility, origin evidence and destination requirements for a proposed product and market. This is distinct from the entry-level classification, valuation and KRA query work covered by our [technical customs consultancy](/customs-consultancy.html). Advice is based on the specific trade flow, not a promise of preferential access to every member country."
+      ],
+      "cards": [
+        {
+          "title": "23+",
+          "body": "Years Expertise"
+        },
+        {
+          "title": "EAC",
+          "body": "Regional Trade Rules"
+        },
+        {
+          "title": "8",
+          "body": "EAC Partner States"
+        },
+        {
+          "title": "HS",
+          "body": "Product-specific Review"
+        }
       ]
     },
     {
-      "type": "text",
+      "type": "section",
+      "title": "Understanding Your Trade Agreement Options",
+      "level": 3,
+      "items": [
+        "**East African Community (EAC):** The [EAC has eight Partner States](https://www.eac.int/eac-partner-states). Preferential treatment requires qualifying origin and valid evidence; membership is not a statement that Kenya Tradex serves all eight markets.",
+        "**African Continental Free Trade Area (AfCFTA):** Phased continental trade arrangements require a check of the trading countries, tariff concession, product-specific origin rule and documentation before preference is claimed.",
+        "**COMESA (Common Market for Eastern and Southern Africa):** Preference depends on the participating countries and applicable product rules. Compare the available arrangements for the transaction rather than assuming benefits can be combined."
+      ]
+    },
+    {
+      "type": "section",
       "title": "EAC vs AfCFTA: Which Trade Agreement Works for You?",
-      "body": "*AfCFTA implementation is phased. Kenya Tradex provides readiness assessments for businesses looking to leverage AfCFTA opportunities."
+      "id": "comparison",
+      "table": {
+        "head": [
+          "Feature",
+          "East African Community (EAC)",
+          "African Continental FTA (AfCFTA)"
+        ],
+        "rows": [
+          [
+            "**Agreement scope**",
+            "Eight EAC Partner States",
+            "Continental agreement with phased implementation"
+          ],
+          [
+            "**Market-access check**",
+            "Origin status and applicable destination procedures",
+            "Country-pair participation and tariff concessions"
+          ],
+          [
+            "**Evidence to prepare**",
+            "Product specifications, input origins and production records",
+            "Product specifications, input origins and production records"
+          ],
+          [
+            "**Duty treatment**",
+            "Preferential import duty for qualifying originating goods",
+            "Applicable concession and phase-down for the tariff line"
+          ],
+          [
+            "**Rules of origin**",
+            "Apply the relevant product rule; no single threshold fits all goods",
+            "Apply the relevant product rule; no single threshold fits all goods"
+          ],
+          [
+            "**Planning focus**",
+            "Regional origin eligibility and destination compliance",
+            "Product- and market-specific readiness assessment"
+          ]
+        ]
+      }
     },
     {
-      "type": "text",
+      "type": "continued",
+      "paragraphs": [
+        "\\*Agreement membership, preferential origin and operational customs procedures are separate checks. As [KRA's Single Customs Territory guidance](https://www.kra.go.ke/helping-tax-payers/faqs/single-customs-territory-sct) explains, procedures depend on the customs regime; EAC membership alone does not establish the arrangements for a shipment."
+      ]
+    },
+    {
+      "type": "section",
       "title": "Strategic Markets We Cover",
-      "body": "Plus AfCFTA markets: Nigeria, Ghana, South Africa, Egypt, Ethiopia, and 48 other African nations. We help you identify priority markets based on your product and strategy."
+      "id": "markets",
+      "cards": [
+        {
+          "title": "Uganda",
+          "body": "Kampala, Jinja"
+        },
+        {
+          "title": "Rwanda",
+          "body": "Kigali"
+        },
+        {
+          "title": "Burundi",
+          "body": "Bujumbura"
+        },
+        {
+          "title": "DRC",
+          "body": "Goma, Bukavu, Lubumbashi"
+        },
+        {
+          "title": "South Sudan",
+          "body": "Juba"
+        },
+        {
+          "title": "Tanzania",
+          "body": "Dar es Salaam"
+        }
+      ]
     },
     {
-      "type": "list",
+      "type": "continued",
+      "paragraphs": [
+        "**Market selection:** assess the product, buyer, destination requirements and available tariff arrangement before choosing an expansion market. The locations above are advisory planning examples, not confirmation of a delivery service, local office or preferential rate; Goma, Bukavu and Lubumbashi require different route assessments."
+      ]
+    },
+    {
+      "type": "section",
       "title": "Our Cross-Border Consulting Services",
+      "id": "services",
       "items": [
-        "Trade Agreement Analysis – Which agreement (EAC, AfCFTA, COMESA) offers the best duty savings for your product?",
-        "Rules of Origin Advisory – Determine eligibility and complete Certificates of Origin for preferential rates.",
-        "Tariff Classification (HS Code) – Correct classification to maximize savings and ensure compliance.",
-        "Market Entry Strategy – Regulatory requirements, logistics planning, and partner identification.",
-        "Export Documentation – Complete paperwork for customs clearance (Certificate of Origin, Form C, IDF, Bill of Lading).",
-        "AfCFTA Readiness Assessment – Evaluate your business for continental trade opportunities.",
-        "Transit Bond Management – For cargo moving through Kenya to landlocked EAC countries.",
-        "Regulatory Compliance – Stay ahead of changing EAC and AfCFTA requirements."
+        "**Trade Agreement Analysis** – Compare applicable EAC, AfCFTA or COMESA treatment for the product and trading countries.",
+        "**Rules of Origin Advisory** – Review the bill of materials, input countries, supplier evidence, production steps and cost records against the product rule.",
+        "**Tariff Classification (HS Code)** – Establish the tariff line used to check origin rules and destination concessions.",
+        "**Market Entry Strategy** – Identify destination permits, product standards, buyer requirements and route options.",
+        "**Export Documentation** – Map the invoice, packing list, transport document, customs declaration and applicable origin proof to the transaction.",
+        "**AfCFTA Readiness Assessment** – Record country-pair implementation, tariff-line coverage and evidence gaps before preference is assumed.",
+        "**Transit Planning** – Identify customs-controlled movement and security needs separately from preferential-origin eligibility.",
+        "**Regulatory Compliance** – Prepare a destination-specific checklist and flag requirements needing authority confirmation."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "How our cross-border consulting works",
+      "id": "process",
       "items": [
-        "Step 1: Initial consultation to understand your product, target markets, and trade goals.",
-        "Step 2: Trade agreement analysis and rules of origin assessment for your product.",
-        "Step 3: Duty and tax optimization strategy using preferential rates (EAC, AfCFTA, COMESA).",
-        "Step 4: Documentation preparation (Certificate of Origin, Form C, IDF, Bill of Lading).",
-        "Step 5: Ongoing compliance monitoring and market expansion support."
+        "**Step 1:** Share product specifications, HS code if known, source inputs, production country and target market.",
+        "**Step 2:** Check the applicable agreement, country-pair implementation and product-specific origin rule.",
+        "**Step 3:** Compare ordinary and potentially preferential duty treatment, stating assumptions and evidence gaps.",
+        "**Step 4:** Prepare the origin-evidence checklist and map required export, transport and destination documents.",
+        "**Step 5:** Record the recommended next actions, authority confirmations and requirements to recheck before shipment."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Cross-border trade questions",
-      "items": [
-        "What is AfCFTA and how can my business benefit? \nThe African Continental Free Trade Area (AfCFTA) creates a single continental market for goods and services, covering 1.4 billion people with a combined GDP of $3.4 trillion. Kenyan businesses can access preferential duty rates when exporting to 54 African countries. Kenya Tradex provides AfCFTA readiness assessments and rules of origin guidance.",
-        "How can I benefit from EAC rules of origin? \nEAC rules of origin allow qualifying goods to be imported at zero or reduced duty rates within the East African Community. Kenya Tradex helps you determine eligibility, complete the Certificate of Origin, and maximize your duty savings.",
-        "What documents are required for cross-border trade from Kenya? \nKey documents include a Certificate of Origin (for EAC or AfCFTA preferential rates), Commercial Invoice, Packing List, Bill of Lading, Transit Bond, and Customs Declaration. Kenya Tradex handles all documentation for seamless cross-border movement.",
-        "What is the difference between EAC and AfCFTA? \nEAC (East African Community) is a regional bloc of 7 countries with deeper integration including a common external tariff. AfCFTA is a continent-wide agreement covering 54 countries, phasing in over time. Both offer preferential duty rates but with different rules of origin. Kenya Tradex helps navigate both frameworks.",
-        "What is a transit bond and why do I need it? \nA transit bond is a customs guarantee that allows cargo to move from Mombasa port to landlocked EAC countries without paying import duties until final destination. Kenya Tradex manages transit bonds for Uganda, Rwanda, Burundi, DRC, and South Sudan."
-      ]
-    },
-    {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "▶ Trade agreements (EAC, AfCFTA)",
-        "Related services: Clearing & Forwarding | Customs Consultancy | Overland Transport | Import Duty Calculator",
-        "Understanding Your Trade Agreement Options",
-        "African Continental FTA (AfCFTA)",
-        "54 (entire African continent)",
-        "Phased reductions (up to 90% over time)",
-        "35% value addition or specific process rules",
-        "40% value addition or change in tariff heading",
-        "EAC regional trade, immediate duty savings",
-        "Pan-African expansion, long-term strategy",
-        "What is AfCFTA and how can my business benefit? The African Continental Free Trade Area (AfCFTA) creates a single continental market for goods and services, covering 1.4 billion people with a combined GDP of $3.4 trillion. Kenyan businesses can access preferential duty rates when exporting to 54 African countries. Kenya Tradex provides AfCFTA readiness assessments and rules of origin guidance.",
-        "How can I benefit from EAC rules of origin? EAC rules of origin allow qualifying goods to be imported at zero or reduced duty rates within the East African Community. Kenya Tradex helps you determine eligibility, complete the Certificate of Origin, and maximize your duty savings.",
-        "What documents are required for cross-border trade from Kenya? Key documents include a Certificate of Origin (for EAC or AfCFTA preferential rates), Commercial Invoice, Packing List, Bill of Lading, Transit Bond, and Customs Declaration. Kenya Tradex handles all documentation for seamless cross-border movement.",
-        "What is the difference between EAC and AfCFTA? EAC (East African Community) is a regional bloc of 7 countries with deeper integration including a common external tariff. AfCFTA is a continent-wide agreement covering 54 countries, phasing in over time. Both offer preferential duty rates but with different rules of origin. Kenya Tradex helps navigate both frameworks.",
-        "What is a transit bond and why do I need it? A transit bond is a customs guarantee that allows cargo to move from Mombasa port to landlocked EAC countries without paying import duties until final destination. Kenya Tradex manages transit bonds for Uganda, Rwanda, Burundi, DRC, and South Sudan.",
-        "Request a cross-border consultation",
-        "Tell us about your expansion plans. We respond within 24 hours ."
+      "id": "faq",
+      "faq": [
+        {
+          "question": "What is AfCFTA and how can my business benefit?",
+          "answer": "AfCFTA is a continental trade agreement with phased implementation. Preferential treatment depends on the trading countries, applicable tariff concession, product-specific origin rule and valid evidence; membership alone does not make every shipment duty-free. Kenya Tradex assesses readiness for the proposed product and market."
+        },
+        {
+          "question": "How can I benefit from EAC rules of origin?",
+          "answer": "Qualifying EAC-origin goods may receive preferential import-duty treatment. We review the HS code, input origins, production process and supporting records against the applicable product rule, then identify the origin evidence required. Shipping from an EAC country is not enough by itself."
+        },
+        {
+          "question": "What documents are required for cross-border trade from Kenya?",
+          "answer": "Start with the commercial invoice, packing list, transport document and importer/exporter details. The route and regime determine the customs declarations, permits, origin proof and any transit security required. A transit bond is not required for every cross-border transaction."
+        },
+        {
+          "question": "What is the difference between EAC and AfCFTA?",
+          "answer": "The EAC has eight Partner States and a regional customs-union framework. AfCFTA is a continental agreement implemented through phased tariff arrangements. Neither membership nor an agreement name alone establishes eligibility: the product rule, country pair, tariff treatment and required evidence must be checked."
+        },
+        {
+          "question": "What is a transit bond and why do I need it?",
+          "answer": "Transit security protects customs revenue while goods move under a customs-controlled regime. The applicable bond or regional guarantee and destination procedures must be confirmed for the route; it does not replace destination taxes or clearance. Proof of exit or arrival is needed to close the security exposure."
+        }
       ]
     }
   ],
-  "faq": [
+  "sidebar": [
     {
-      "question": "What is AfCFTA and how can my business benefit?",
-      "answer": "The African Continental Free Trade Area (AfCFTA) creates a single continental market for goods and services, covering 1.4 billion people with a combined GDP of $3.4 trillion. Kenyan businesses can access preferential duty rates when exporting to 54 African countries. Kenya Tradex provides AfCFTA readiness assessments and rules of origin guidance."
+      "type": "section",
+      "title": "Request a cross-border consultation",
+      "level": 3,
+      "id": "quote-form",
+      "paragraphs": [
+        "Tell us about your expansion plans. We respond within **24 hours**."
+      ]
     },
     {
-      "question": "How can I benefit from EAC rules of origin?",
-      "answer": "EAC rules of origin allow qualifying goods to be imported at zero or reduced duty rates within the East African Community. Kenya Tradex helps you determine eligibility, complete the Certificate of Origin, and maximize your duty savings."
-    },
-    {
-      "question": "What documents are required for cross-border trade from Kenya?",
-      "answer": "Key documents include a Certificate of Origin (for EAC or AfCFTA preferential rates), Commercial Invoice, Packing List, Bill of Lading, Transit Bond, and Customs Declaration. Kenya Tradex handles all documentation for seamless cross-border movement."
-    },
-    {
-      "question": "What is the difference between EAC and AfCFTA?",
-      "answer": "EAC (East African Community) is a regional bloc of 7 countries with deeper integration including a common external tariff. AfCFTA is a continent-wide agreement covering 54 countries, phasing in over time. Both offer preferential duty rates but with different rules of origin. Kenya Tradex helps navigate both frameworks."
-    },
-    {
-      "question": "What is a transit bond and why do I need it?",
-      "answer": "A transit bond is a customs guarantee that allows cargo to move from Mombasa port to landlocked EAC countries without paying import duties until final destination. Kenya Tradex manages transit bonds for Uganda, Rwanda, Burundi, DRC, and South Sudan."
+      "type": "section",
+      "title": "Contact Kenya Tradex",
+      "level": 3,
+      "paragraphs": [
+        "[+254 721 596 259](tel:+254721596259)",
+        "[+254 786 850 801 (WhatsApp)](https://wa.me/254786850801)",
+        "[info@kenyatradex.africa](mailto:info@kenyatradex.africa)",
+        "Mombasa and Nairobi, Kenya"
+      ]
     }
   ],
   "form": {
-    "id": "cross-border-consulting-form",
-    "pageName": "Cross-Border Trade Consulting Inquiry",
-    "title": "Request Kenya Tradex support",
-    "intro": "Share the cargo file basics and Kenya Tradex will respond with the next practical step.",
-    "submitLabel": "Send quote request",
+    "id": "crossborder-form",
+    "pageName": "Cross-Border Consulting Inquiry",
+    "title": "Request a cross-border consultation",
+    "intro": "Tell us about your expansion plans. We respond within 24 hours.",
+    "submitLabel": "Send request",
     "successMessage": "Request received. Kenya Tradex will respond shortly.",
     "fields": [
       {
@@ -152,12 +292,250 @@
         "placeholder": "(254) ___ ___ ___"
       },
       {
+        "name": "target_country",
+        "label": "Target market for expansion",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Target market for expansion *",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan",
+          "Tanzania",
+          "Tanzania",
+          "AfCFTA (Pan-African market)",
+          "Multiple countries"
+        ]
+      },
+      {
+        "name": "product_type",
+        "label": "Product / Industry type",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Product / Industry type *",
+          "Agricultural Goods",
+          "Manufactured Goods",
+          "Machinery & Equipment",
+          "Consumer Goods",
+          "Pharmaceuticals / Medical",
+          "Other (specify in message)"
+        ]
+      },
+      {
         "name": "message",
-        "label": "Cargo details",
+        "label": "Consultation details",
         "type": "textarea",
-        "placeholder": "Cargo details: type, volume, origin, destination, timing and any document or border requirements. *",
+        "placeholder": "Describe your product, target market, and specific questions about cross-border trade, trade agreements (EAC/AfCFTA), rules of origin, documentation, or market entry strategy. *",
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "Consult via WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20cross-border%20trade%20consulting%20support"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "EAC & AfCFTA Trade Consulting | Kenya Tradex",
+      "og:description": "Cross-border trade consulting for EAC and AfCFTA markets: product-specific origin checks, agreement eligibility, export documents and market-entry planning.",
+      "og:url": "https://kenyatradex.africa/cross-border-consulting.html",
+      "og:image": "/images/cross-border-hero.webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "EAC & AfCFTA Trade Consulting | Kenya Tradex",
+      "twitter:description": "Cross-border trade consulting for EAC and AfCFTA markets: product-specific origin checks, agreement eligibility, export documents and market-entry planning."
+    },
+    "article": {
+      "article:modified_time": "2026-11-08"
+    },
+    "meta": {
+      "author": "Kenya Tradex",
+      "geo.region": "KE",
+      "geo.placename": "Mombasa, Kenya",
+      "geo.position": "-4.0435;39.6682",
+      "ICBM": "-4.0435, 39.6682"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://kenyatradex.africa/#organization",
+        "name": "Kenya Tradex",
+        "alternateName": "Kenya Tradex Logistics",
+        "url": "https://kenyatradex.africa/",
+        "logo": "/images/kenya-tradex-logo.png",
+        "email": "info@kenyatradex.africa",
+        "telephone": "+254721596259",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Kenya"
+          },
+          {
+            "@type": "Country",
+            "name": "Uganda"
+          },
+          {
+            "@type": "Country",
+            "name": "Rwanda"
+          },
+          {
+            "@type": "Country",
+            "name": "Burundi"
+          },
+          {
+            "@type": "Country",
+            "name": "Democratic Republic of the Congo"
+          },
+          {
+            "@type": "Country",
+            "name": "South Sudan"
+          },
+          {
+            "@type": "Country",
+            "name": "Tanzania"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/cross-border-consulting.html#service",
+        "name": "Cross-Border Trade Consulting Services",
+        "provider": {
+          "@id": "https://kenyatradex.africa/#organization"
+        },
+        "serviceType": [
+          "Cross-border trade consulting",
+          "EAC trade regulations",
+          "AfCFTA advisory",
+          "Market entry strategy",
+          "Tariff classification",
+          "Rules of origin",
+          "Export documentation",
+          "Trade compliance"
+        ],
+        "areaServed": [
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan",
+          "Tanzania",
+          "African Continental Free Trade Area"
+        ],
+        "description": "Kenya Tradex helps businesses assess whether a product qualifies under an EAC, AfCFTA or other applicable trade arrangement, what origin evidence is needed and how destination requirements affect market-entry and export planning."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is AfCFTA and how can my business benefit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AfCFTA is a continental trade agreement with phased implementation. Preferential treatment depends on the trading countries, applicable tariff concession, product-specific origin rule and valid evidence; membership alone does not make every shipment duty-free. Kenya Tradex assesses readiness for the proposed product and market."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I benefit from EAC rules of origin?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Qualifying EAC-origin goods may receive preferential import-duty treatment. We review the HS code, input origins, production process and supporting records against the applicable product rule, then identify the origin evidence required. Shipping from an EAC country is not enough by itself."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What documents are required for cross-border trade from Kenya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Start with the commercial invoice, packing list, transport document and importer/exporter details. The route and regime determine the customs declarations, permits, origin proof and any transit security required. A transit bond is not required for every cross-border transaction."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between EAC and AfCFTA?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The EAC has eight Partner States and a regional customs-union framework. AfCFTA is a continental agreement implemented through phased tariff arrangements. Neither membership nor an agreement name alone establishes eligibility: the product rule, country pair, tariff treatment and required evidence must be checked."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a transit bond and why do I need it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Transit security protects customs revenue while goods move under a customs-controlled regime. The applicable bond or regional guarantee and destination procedures must be confirmed for the route; it does not replace destination taxes or clearance. Proof of exit or arrival is needed to close the security exposure."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://kenyatradex.africa/cross-border-consulting.html#webpage",
+        "url": "https://kenyatradex.africa/cross-border-consulting.html",
+        "name": "EAC & AfCFTA Trade Consulting | Kenya Tradex",
+        "dateModified": "2026-11-08",
+        "mainEntity": {
+          "@id": "https://kenyatradex.africa/cross-border-consulting.html#service"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cross-Border Consulting",
+            "item": "https://kenyatradex.africa/cross-border-consulting.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.8",
+    "order": 11
   }
 }

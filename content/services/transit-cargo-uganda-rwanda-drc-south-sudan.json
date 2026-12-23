@@ -1,100 +1,112 @@
 {
   "path": "/transit-cargo-uganda-rwanda-drc-south-sudan.html",
   "slug": "transit-cargo-uganda-rwanda-drc-south-sudan",
-  "title": "Mombasa to Juba & Kigali Road Freight | Transit Cargo",
+  "title": "Mombasa to Kampala, Kigali & Juba | Transit Cargo Services",
   "description": "Mombasa to Juba, Kigali, Kampala, DRC and South Sudan road freight with transit cargo, bond, customs and corridor planning from Kenya.",
   "canonical": "https://kenyatradex.africa/transit-cargo-uganda-rwanda-drc-south-sudan.html",
-  "image": "/images/overland-transport-hero-1200.jpg",
+  "image": "/images/overland-transport-hero-1200.webp",
   "hero": {
     "eyebrow": "Regional transit cargo support",
     "heading": "Transit cargo and road freight from Mombasa to Juba, Kigali, Kampala, DRC and South Sudan.",
     "lead": "Kenya Tradex helps importers and traders plan cargo movement from the Port of Mombasa into landlocked East and Central African markets with transit bond coordination, customs documentation and road freight planning.",
-    "image": "/images/overland-transport-hero-1200.jpg",
+    "actions": [
+      {
+        "label": "Request a transit cargo quote",
+        "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20transit%20cargo%20support%20from%20Mombasa",
+        "external": true
+      }
+    ],
+    "image": "/images/overland-transport-hero-1200.webp",
     "imageAlt": "Transit cargo and road freight from Mombasa to Juba, Kigali, Kampala, DRC and South Sudan."
   },
   "blocks": [
     {
-      "type": "text",
-      "title": "Transit cargo and road freight from Mombasa to Juba, Kigali, Kampala, DRC and South Sudan.",
-      "body": "Kenya Tradex helps importers and traders plan cargo movement from the Port of Mombasa into landlocked East and Central African markets with transit bond coordination, customs documentation and road freight planning."
-    },
-    {
-      "type": "list",
+      "type": "section",
       "title": "Transit routes supported",
-      "body": "Transit cargo needs more than a truck booking. The customs file, bond, corridor, border point and final delivery instructions should be planned around the destination country before cargo leaves Mombasa.",
       "paragraphs": [
-        "Road freight and transit cargo planning for Kampala, Jinja and inland Uganda routes through the Northern Corridor, with border and delivery coordination.",
-        "Transit cargo planning for Kigali and Bujumbura using suitable corridor and border arrangements for the shipment profile.",
-        "Selected cargo movement to Juba, Goma, Bukavu and related destinations where route, document and timing control matter."
+        "Transit cargo needs more than a truck booking. The customs file, bond, corridor, border point and final delivery instructions should be planned around the destination country before cargo leaves Mombasa."
       ],
-      "items": [
-        "Mombasa to Kampala: Road freight and transit cargo planning for Kampala, Jinja and inland Uganda routes through the Northern Corridor, with border and delivery coordination.",
-        "Mombasa to Kigali: Transit cargo planning for Kigali and Bujumbura using suitable corridor and border arrangements for the shipment profile.",
-        "Mombasa to Juba and DRC: Selected cargo movement to Juba, Goma, Bukavu and related destinations where route, document and timing control matter."
+      "cards": [
+        {
+          "title": "Mombasa to Kampala",
+          "body": "Road freight and transit cargo planning for Kampala, Jinja and inland Uganda routes through the Northern Corridor, with border and delivery coordination."
+        },
+        {
+          "title": "Mombasa to Kigali",
+          "body": "Transit cargo planning for Kigali and Bujumbura using suitable corridor and border arrangements for the shipment profile."
+        },
+        {
+          "title": "Mombasa to Juba and DRC",
+          "body": "Selected cargo movement to Juba, Goma, Bukavu and related destinations where route, document and timing control matter."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "What transit cargo usually requires",
       "items": [
-        "Correct consignee, destination and customs documentation before release from Mombasa.",
-        "Transit bond coordination and matching the route to the final country requirements.",
-        "Road manifest, border planning and communication between clearing, transport and receiving teams.",
-        "Delivery planning around cargo type, value, urgency, weight and final destination access.",
-        "Route-aware updates so the importer, consignee and transporter are working from the same release and border plan."
+        "Consignee, destination-agent and final-country documents matched before Mombasa release.",
+        "Identify bonded transit versus SCT duty-paid treatment; security obligations depend on the declared movement.",
+        "Match manifest, entry, tracking/seal requirements and border sequence with the clearing and transport teams.",
+        "Agree truck/equipment, site access, receiving windows and delivery restrictions for the destination.",
+        "Retain exit, destination receipt and customs-accounting evidence needed to close the movement or discharge the security."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Plan by country, not just by distance",
-      "body": "These routes often need close coordination around transit bond details, border crossing, consignee readiness and delivery windows in Kampala, Jinja, Kigali or nearby industrial areas.",
-      "paragraphs": [
-        "Route, security, cargo suitability, document completeness and receiving-site access matter more because delivery conditions can vary sharply by destination.",
-        "Smaller or mixed consignments need clear cargo descriptions, route selection and handover planning so documentation follows the correct final destination."
-      ],
-      "items": [
-        "Uganda and Rwanda: These routes often need close coordination around transit bond details, border crossing, consignee readiness and delivery windows in Kampala, Jinja, Kigali or nearby industrial areas.",
-        "South Sudan and DRC: Route, security, cargo suitability, document completeness and receiving-site access matter more because delivery conditions can vary sharply by destination.",
-        "Burundi and mixed cargo: Smaller or mixed consignments need clear cargo descriptions, route selection and handover planning so documentation follows the correct final destination."
+      "cards": [
+        {
+          "title": "Uganda and Rwanda",
+          "body": "These routes often need close coordination around transit bond details, border crossing, consignee readiness and delivery windows in Kampala, Jinja, Kigali or nearby industrial areas."
+        },
+        {
+          "title": "South Sudan and DRC",
+          "body": "Route, security, cargo suitability, document completeness and receiving-site access matter more because delivery conditions can vary sharply by destination."
+        },
+        {
+          "title": "Burundi and mixed cargo",
+          "body": "Smaller or mixed consignments need clear cargo descriptions, route selection and handover planning so documentation follows the correct final destination."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Transit cargo questions",
-      "body": "Cargo that enters through Mombasa but is destined for another country, requiring customs-controlled movement, bond coordination and destination-aware road freight planning.",
-      "paragraphs": [
-        "Cargo description, weight, dimensions, container type, origin, destination, consignee, value, timing and any special handling or permit needs.",
-        "Incomplete destination documents, bond or manifest issues, border congestion, inspection selection, unclear consignee instructions or unsuitable truck planning."
-      ],
-      "items": [
-        "What is transit cargo?: Cargo that enters through Mombasa but is destined for another country, requiring customs-controlled movement, bond coordination and destination-aware road freight planning.",
-        "What details are needed?: Cargo description, weight, dimensions, container type, origin, destination, consignee, value, timing and any special handling or permit needs.",
-        "What delays transit cargo?: Incomplete destination documents, bond or manifest issues, border congestion, inspection selection, unclear consignee instructions or unsuitable truck planning."
+      "cards": [
+        {
+          "title": "What is transit cargo?",
+          "body": "Cargo that enters through Mombasa but is destined for another country, requiring customs-controlled movement, bond coordination and destination-aware road freight planning."
+        },
+        {
+          "title": "What details are needed?",
+          "body": "Cargo description, weight, dimensions, container type, origin, destination, consignee, value, timing and any special handling or permit needs."
+        },
+        {
+          "title": "What delays transit cargo?",
+          "body": "Incomplete destination documents, bond or manifest issues, border congestion, inspection selection, unclear consignee instructions or unsuitable truck planning."
+        }
       ]
     },
     {
-      "type": "text",
+      "type": "section",
       "title": "Build the transit file around the destination",
-      "body": "For detailed customs guidance, read the transit bond guide for Uganda and Rwanda . For related services, see overland transport from Mombasa , customs clearance in Kenya , clearing and forwarding , and cross-border trade consulting ."
+      "paragraphs": [
+        "Use the [Uganda/Rwanda transit guide](/blog/transit-bond-uganda-rwanda.html) for customs treatment and [overland transport](/overland-transport.html) for equipment and routing. Indicative standard dry-container planning examples for combined shipping-line demurrage and detention, from discharge to empty return, are 9 calendar days for Kenya, 28 for Uganda/Tanzania and 35 for Rwanda/Burundi/South Sudan/DRC. These are planning examples, not carrier entitlements: booking, line and equipment terms control. Separately, KPA import-container storage allows 5 consecutive free days for domestic cargo and 15 for transit cargo under the applicable tariff. See [carrier versus port free time](/ocean-freight.html#container-free-time); CFS storage terms are separate."
+      ]
     },
     {
-      "type": "text",
+      "type": "section",
       "title": "Move transit cargo with route, bond and border planning aligned.",
-      "body": "Share the cargo description, origin, final destination, weight, dimensions and timing so Kenya Tradex can advise the right transit path."
-    }
-  ],
-  "faq": [
-    {
-      "question": "What is transit cargo from Mombasa?",
-      "answer": "Transit cargo is cargo that enters through Mombasa but is destined for another country, such as Uganda, Rwanda, Burundi, DRC or South Sudan. It requires customs-controlled movement, transit bond coordination and destination-aware road freight planning."
-    },
-    {
-      "question": "What details are needed for a transit cargo quote?",
-      "answer": "Useful details include cargo description, weight, dimensions, container type, origin, final destination, consignee, value, required delivery timing and whether the cargo needs special handling, permits or bonded movement."
-    },
-    {
-      "question": "What commonly delays regional transit cargo?",
-      "answer": "Delays can come from incomplete destination documents, bond or manifest issues, border congestion, route restrictions, inspection selection, unclear consignee instructions, unsuitable truck planning or missing delivery access information."
+      "paragraphs": [
+        "Share the cargo description, origin, final destination, weight, dimensions and timing so Kenya Tradex can advise the right transit path."
+      ],
+      "links": [
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20transit%20cargo%20support%20from%20Mombasa"
+        }
+      ]
     }
   ],
   "form": {
@@ -133,5 +145,105 @@
         "required": true
       }
     ]
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Mombasa to Kampala, Kigali & Juba | Transit Cargo Services",
+      "og:description": "Mombasa to Juba, Kigali, Kampala, DRC and South Sudan road freight with transit cargo, bond, customs and corridor planning from Kenya.",
+      "og:url": "https://kenyatradex.africa/transit-cargo-uganda-rwanda-drc-south-sudan.html",
+      "og:image": "https://kenyatradex.africa/images/overland-transport-hero-1200.webp"
+    },
+    "twitter": {},
+    "meta": {},
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/transit-cargo-uganda-rwanda-drc-south-sudan.html#service",
+        "name": "Mombasa to Juba and Kigali Transit Cargo Road Freight",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://kenyatradex.africa/#organization",
+          "name": "Kenya Tradex"
+        },
+        "areaServed": [
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan",
+          "Kenya"
+        ],
+        "serviceType": [
+          "Transit cargo clearance",
+          "Transit bond support",
+          "Cross-border cargo movement",
+          "Regional road freight",
+          "Mombasa to Juba road freight",
+          "Mombasa to Kigali road freight"
+        ],
+        "description": "Kenya Tradex helps importers and traders plan cargo movement from the Port of Mombasa into landlocked East and Central African markets with transit bond coordination, customs documentation and road freight planning."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is transit cargo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cargo that enters through Mombasa but is destined for another country, requiring customs-controlled movement, bond coordination and destination-aware road freight planning."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What details are needed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cargo description, weight, dimensions, container type, origin, destination, consignee, value, timing and any special handling or permit needs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What delays transit cargo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Incomplete destination documents, bond or manifest issues, border congestion, inspection selection, unclear consignee instructions or unsuitable truck planning."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Transit Cargo",
+            "item": "https://kenyatradex.africa/transit-cargo-uganda-rwanda-drc-south-sudan.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.9",
+    "order": 25,
+    "image": "/images/overland-transport-hero-1200.jpg",
+    "imageTitle": "Mombasa to Juba Kigali Kampala DRC and South Sudan transit cargo by Kenya Tradex"
   }
 }

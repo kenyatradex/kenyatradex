@@ -4,63 +4,103 @@
   "title": "Customs Clearance Kenya | KRA, KPA & KEBS Import Support",
   "description": "Licensed customs clearance in Kenya with KRA, KPA and KEBS support. See how long clearance takes, documents needed, duty planning and release steps.",
   "canonical": "https://kenyatradex.africa/customs-clearance-kenya.html",
-  "image": "/images/clearing-forwarding-hero-1200.jpg",
+  "image": "/images/clearing-forwarding-hero-1200.webp",
   "hero": {
-    "eyebrow": "",
+    "eyebrow": "Licensed Kenya customs clearance support",
     "heading": "Customs clearance in Kenya for importers who need KRA, KPA and KEBS steps handled clearly.",
-    "lead": "Kenya Tradex supports import, export and transit cargo files through document review, duty planning, agency requirement checks and release coordination for cargo moving through Mombasa, Nairobi ICD and JKIA.",
-    "image": "/images/clearing-forwarding-hero-1200.jpg",
+    "lead": "Kenya Tradex supports import, export and transit cargo files through document review, duty planning, agency requirement checks and release coordination for cargo moving through Mombasa, Nairobi ICD and JKIA. Content updated December 7, 2026.",
+    "paragraphs": [
+      "KIFWA Member No: M2294 | Customs License: CAL/001526/24 | KPA No. 10\\*\\*39 | KRA PIN: P051\\*\\*\\*680R"
+    ],
+    "actions": [
+      {
+        "label": "Send documents on WhatsApp",
+        "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20customs%20clearance%20support%20in%20Kenya",
+        "external": true
+      },
+      {
+        "label": "Estimate import duty",
+        "href": "/import-duty-calculator.html"
+      }
+    ],
+    "image": "/images/clearing-forwarding-hero-1200.webp",
     "imageAlt": "Customs clearance in Kenya for importers who need KRA, KPA and KEBS steps handled clearly."
   },
   "blocks": [
     {
-      "type": "text",
-      "title": "Customs clearance in Kenya for importers who need KRA, KPA and KEBS steps handled clearly.",
-      "body": "Kenya Tradex supports import, export and transit cargo files through document review, duty planning, agency requirement checks and release coordination for cargo moving through Mombasa, Nairobi ICD and JKIA.",
-      "paragraphs": [
-        "KIFWA Member No: M2294 | Customs License: CAL/001526/24 | KPA No. 10**39 | KRA PIN: P051***680R"
-      ]
-    },
-    {
-      "type": "list",
+      "type": "section",
       "title": "When this service is the right fit",
-      "body": "For containers, air freight, loose cargo, vehicles, machinery and commercial goods that need documents checked before release.",
-      "paragraphs": [
-        "For shipments moving from Mombasa to Uganda, Rwanda, Burundi, DRC or South Sudan where bond, route and border planning matter.",
-        "For cargo that may need KEBS, PVOC, permits, valuation review, HS code guidance or extra agency coordination."
-      ],
-      "items": [
-        "Import cargo arriving in Kenya: For containers, air freight, loose cargo, vehicles, machinery and commercial goods that need documents checked before release.",
-        "Transit cargo through Kenya: For shipments moving from Mombasa to Uganda, Rwanda, Burundi, DRC or South Sudan where bond, route and border planning matter.",
-        "Regulated or sensitive cargo: For cargo that may need KEBS, PVOC, permits, valuation review, HS code guidance or extra agency coordination."
+      "cards": [
+        {
+          "title": "Import cargo arriving in Kenya",
+          "body": "For containers, air freight, loose cargo, vehicles, machinery and commercial goods that need documents checked before release."
+        },
+        {
+          "title": "Transit cargo through Kenya",
+          "body": "For shipments moving from Mombasa to Uganda, Rwanda, Burundi, DRC or South Sudan where bond, route and border planning matter."
+        },
+        {
+          "title": "Regulated or sensitive cargo",
+          "body": "For cargo that may need KEBS, PVOC, permits, valuation review, HS code guidance or extra agency coordination."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "How long does customs clearance take in Kenya?",
-      "body": "Customs clearance in Kenya can move faster when documents are complete, duties are paid on time and no inspection or agency query arises. In practice, many import shipments need one to four working days depending on cargo type, KRA review, KEBS or other agency requirements, payment timing and port, ICD or airport workflows.",
       "paragraphs": [
+        "**Clearance timing depends on a complete customs file, payment and any inspection or agency queries.** Allow for one to several working days after documents and cargo are available, with longer periods possible for regulated or queried shipments. This is a planning guide, not a release guarantee; customs release does not by itself authorise collection from the carrier, terminal, ICD or airport handler.",
         "Kenya Tradex reduces avoidable delays by checking the bill of lading or airway bill, commercial invoice, packing list, HS code exposure, permits and release requirements before the file becomes urgent."
-      ],
-      "items": [
-        "How long does customs clearance take in Kenya?: Customs clearance in Kenya can move faster when documents are complete, duties are paid on time and no inspection or agency query arises. In practice, many import shipments need one to four working days depending on cargo type, KRA review, KEBS or other agency requirements, payment timing and port, ICD or airport workflows. Kenya Tradex reduces avoidable delays by checking the bill of lading or airway bill, commercial invoice, packing list, HS code exposure, permits and release requirements before the file becomes urgent."
       ]
     },
     {
-      "type": "list",
-      "title": "What Kenya Tradex checks before clearance starts",
-      "body": "Most customs delays start before the cargo reaches release stage. Our practical approach is to build a clean customs file early, then align the port, airport, consignee and delivery steps around it. Kenya Tradex handles 200+ cargo files monthly and maintains a zero cargo-loss record to date.",
+      "type": "section",
+      "title": "Documents required for customs clearance in Kenya",
       "paragraphs": [
-        "KRA PIN: P051***680R\nKIFWA Member No: M2294\nCustoms License: CAL/001526/24\nKPA No. 10**39",
-        "23+ years customs and logistics experience, including former KRA Customs Manager, former AGL Customs Support Services Manager and former AGL C&F Operations Manager.",
+        "A prepared customs file helps reduce avoidable queries. Kenya Tradex checks documents and cargo requirements early, then coordinates the customs, carrier, handling and delivery steps. Use our [Kenya import duty calculator](/import-duty-calculator.html) to estimate taxes before shipment; the final assessment depends on classification and customs value. Written planning uses IDF at 2.5% of CIF and RDL at 2% of CIF where applicable, with exemptions and the assessed entry checked for each consignment. Use a pro-forma invoice for IDF preparation; the remaining documents support clearance, with cargo-specific requirements identified below."
+      ],
+      "items": [
+        "**Pro-forma invoice:** For IDF preparation before shipment.",
+        "**Bill of Lading or Sea Waybill:** Provide the endorsed Bill of Lading or the carrier's applicable release confirmation. For air cargo, provide the Air Waybill.",
+        "**Commercial invoice:** The final supplier invoice showing the goods, transaction value, currency and agreed delivery terms.",
+        "**Packing list:** Package quantities, cargo descriptions, weights and dimensions consistent with the shipment documents.",
+        "**Export Declaration:** Issued in the country of export.",
+        "**Marine cargo insurance:** Insurance certificate or evidence of marine cover for the shipment.",
+        "**Letter of Appointment:** Authorising the clearing agent to act for the importer during clearance.",
+        "**Importer KRA PIN:** The importer's PIN certificate and matching consignee details.",
+        "**Certificate of Incorporation:** Or the relevant business-registration document, where applicable, for the clearance file.",
+        "**Import Declaration Form (IDF):** Approved IDF details where applicable to the import.",
+        "**PVoC Certificate of Conformity (CoC):** For goods subject to the programme, or the relevant exemption or destination-inspection documentation.",
+        "**Manufacturer's SDS/MSDS:** Safety Data Sheet or Material Safety Data Sheet for chemicals and relevant hazardous goods.",
+        "**Advance Cargo Declaration (ACD):** Reference code or documentation where applicable to the shipment.",
+        "**Certificate of Origin:** For preferential tariff treatment.",
+        "**Product-specific permits or approvals:** Additional documents for regulated goods or an approved exemption, according to the cargo and customs procedure."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Company reference details",
+      "level": 3,
+      "paragraphs": [
+        "KRA PIN: P051\\*\\*\\*680R\nKIFWA Member No: M2294\nCustoms License: CAL/001526/24\nKPA No. 10\\*\\*39"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Founder-led expertise",
+      "level": 3,
+      "paragraphs": [
+        "[B. A. Collins, Founder, Kenya Tradex](/about.html#founder-expertise), holds a Master's in Customs Law, Policy & Administration and a Master's in Business Management. His background includes customs and logistics roles; see the founder profile for the published experience details."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Client-ready document checklist",
+      "level": 3,
+      "paragraphs": [
         "Share what you have now. We will identify what is missing before the file becomes urgent."
       ],
       "items": [
-        "Bill of lading, airway bill, commercial invoice and packing list consistency.",
-        "HS code, customs value and landed-cost exposure.",
-        "Applicable IDF, KEBS, PVOC and other agency requirements.",
-        "Consignee, destination and transit information for the cargo route.",
-        "Release, storage, demurrage and onward delivery risks.",
         "Bill of lading or airway bill",
         "Commercial invoice",
         "Packing list",
@@ -69,94 +109,105 @@
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Customs clearance process",
-      "body": "We review the cargo file and flag missing, inconsistent or risky details before entry work begins.",
-      "paragraphs": [
-        "The file is checked against KRA, KPA, KEBS and relevant agency requirements for the cargo type.",
-        "Payment timing, inspection status, port or airport handling and onward delivery are coordinated into one workflow."
-      ],
-      "items": [
-        "1. Document review: We review the cargo file and flag missing, inconsistent or risky details before entry work begins.",
-        "2. Duty and agency planning: The file is checked against KRA, KPA, KEBS and relevant agency requirements for the cargo type.",
-        "3. Release coordination: Payment timing, inspection status, port or airport handling and onward delivery are coordinated into one workflow."
+      "cards": [
+        {
+          "title": "1. Document review",
+          "body": "We review the cargo file and flag missing, inconsistent or risky details before entry work begins."
+        },
+        {
+          "title": "2. Duty and agency planning",
+          "body": "The file is checked against KRA, KPA, KEBS and relevant agency requirements for the cargo type."
+        },
+        {
+          "title": "3. Release coordination",
+          "body": "Confirm KRA release and any agency clearance, then carrier or handler release, paid handling charges and collection authority before dispatching transport."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Common delays we help importers prevent",
-      "body": "Missing invoices, packing details, consignee information or certificates can slow release and increase storage exposure.",
-      "paragraphs": [
-        "Transit cargo needs destination-aware planning, not the same workflow as local Kenya clearance.",
-        "Importers need duty, VAT, IDF, RDL and related cost exposure early enough to make commercial decisions."
-      ],
-      "items": [
-        "Incomplete cargo documents: Missing invoices, packing details, consignee information or certificates can slow release and increase storage exposure.",
-        "Wrong route assumptions: Transit cargo needs destination-aware planning, not the same workflow as local Kenya clearance.",
-        "Late duty visibility: Importers need duty, VAT, IDF, RDL and related cost exposure early enough to make commercial decisions."
+      "cards": [
+        {
+          "title": "Incomplete cargo documents",
+          "body": "Missing invoices, packing details, consignee information or certificates can slow release and increase storage exposure."
+        },
+        {
+          "title": "Wrong route assumptions",
+          "body": "Transit cargo needs destination-aware planning, not the same workflow as local Kenya clearance."
+        },
+        {
+          "title": "Late duty visibility",
+          "body": "Importers need duty, VAT, IDF, RDL and related cost exposure early enough to make commercial decisions."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Customs clearance FAQs",
-      "body": "Common documents include the bill of lading or airway bill, commercial invoice, packing list, import declaration details where applicable, certificates or permits required for the cargo, and consignee details.",
-      "paragraphs": [
-        "Many files need one to several working days depending on document completeness, cargo type, inspection requirements, payment timing and port or airport workflows. Straightforward files may move faster, while regulated or inspected cargo can take longer.",
-        "Yes. Kenya Tradex helps importers identify applicable KEBS, PVOC and other agency requirements so documents are prepared before cargo release is delayed.",
-        "Yes. Kenya Tradex supports transit cargo documentation and coordination for shipments moving through Kenya to Uganda, Rwanda, Burundi, DRC and South Sudan."
-      ],
-      "items": [
-        "What documents are needed for customs clearance in Kenya?: Common documents include the bill of lading or airway bill, commercial invoice, packing list, import declaration details where applicable, certificates or permits required for the cargo, and consignee details.",
-        "How long does customs clearance in Kenya take?: Many files need one to several working days depending on document completeness, cargo type, inspection requirements, payment timing and port or airport workflows. Straightforward files may move faster, while regulated or inspected cargo can take longer.",
-        "Can Kenya Tradex help with KEBS and other agency requirements?: Yes. Kenya Tradex helps importers identify applicable KEBS, PVOC and other agency requirements so documents are prepared before cargo release is delayed.",
-        "Do you clear transit cargo through Kenya?: Yes. Kenya Tradex supports transit cargo documentation and coordination for shipments moving through Kenya to Uganda, Rwanda, Burundi, DRC and South Sudan."
+      "cards": [
+        {
+          "title": "What documents are needed for customs clearance in Kenya?",
+          "body": "Prepare the transport document, commercial invoice, packing list, export declaration, insurance cover, importer KRA PIN, Letter of Appointment and business-registration document where applicable. Use a pro-forma invoice for IDF preparation; the detailed checklist also identifies cargo-specific certificates and preferential-origin documents."
+        },
+        {
+          "title": "How long does customs clearance in Kenya take?",
+          "body": "Allow for one to several working days after documents and cargo are available, depending on KRA review, permits, inspection and payment. Queried or regulated cargo can take longer. Customs release and physical collection are separate milestones, not a guaranteed delivery deadline."
+        },
+        {
+          "title": "Can Kenya Tradex help with KEBS and other agency requirements?",
+          "body": "Yes. Kenya Tradex helps importers identify applicable KEBS, PVOC and other agency requirements so documents are prepared before cargo release is delayed."
+        },
+        {
+          "title": "Do you clear transit cargo through Kenya?",
+          "body": "Yes. Kenya Tradex supports transit cargo documentation and coordination for shipments moving through Kenya to Uganda, Rwanda, Burundi, DRC and South Sudan."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Related customs clearance services",
-      "body": "This national page is the starting point. For location-specific clearance, use the relevant page below so the advice matches the cargo gateway.",
+      "paragraphs": [
+        "This national page is the starting point. For location-specific clearance, use the relevant page below so the advice matches the cargo gateway."
+      ],
+      "items": [
+        "[Mombasa customs clearance](/mombasa-customs-clearance.html) for port cargo and containers.",
+        "[Nairobi ICD clearance](/nairobi-icd-customs-clearance.html) for inland container depot workflows.",
+        "[JKIA air cargo clearance](/jkia-air-cargo-clearance.html) for urgent air freight.",
+        "[KRA customs bonds CB1, CB1A and CB10](/kra-customs-bonds-cb1-cb1a-cb10-kenya.html) for bond-purpose guidance; confirm the required instrument against the customs procedure and approval.",
+        "[Transit cargo](/transit-cargo-uganda-rwanda-drc-south-sudan.html) for Uganda, Rwanda, DRC and South Sudan routes."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Quick action",
+      "level": 3,
       "paragraphs": [
         "Send your BL number, invoice, packing list or cargo description for a first review."
       ],
-      "items": [
-        "Mombasa customs clearance for port cargo and containers.",
-        "Nairobi ICD clearance for inland container depot workflows.",
-        "JKIA air cargo clearance for urgent air freight.",
-        "Transit cargo for Uganda, Rwanda, DRC and South Sudan routes.",
-        "KRA customs bonds CB1, CB1A and CB10 for perishables, project goods and temporary importation."
+      "links": [
+        {
+          "label": "WhatsApp documents",
+          "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20please%20review%20my%20customs%20clearance%20documents",
+          "external": true
+        }
       ]
     },
     {
-      "type": "text",
+      "type": "section",
       "title": "Clear your Kenya import file with the documents, costs and release steps aligned.",
-      "body": "Share your cargo type, origin, BL number or expected arrival date and destination. Kenya Tradex will advise the practical next step."
-    },
-    {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "KRA PIN: P051***680R KIFWA Member No: M2294 Customs License: CAL/001526/24 KPA No. 10**39",
-        "Client-ready document checklist"
+      "paragraphs": [
+        "Share your cargo type, origin, BL number or expected arrival date and destination. Kenya Tradex will advise the practical next step."
+      ],
+      "links": [
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20customs%20clearance%20support%20in%20Kenya",
+          "external": true
+        }
       ]
-    }
-  ],
-  "faq": [
-    {
-      "question": "What documents are needed for customs clearance in Kenya?",
-      "answer": "Common documents include the bill of lading or airway bill, commercial invoice, packing list, import declaration form where applicable, certificates or permits required for the cargo, and consignee details. Requirements vary by cargo type."
-    },
-    {
-      "question": "How long does customs clearance in Kenya take?",
-      "answer": "Customs clearance in Kenya can be completed faster when documents are complete and no inspection or agency issue arises, but many files need one to several working days depending on cargo type, KRA review, KEBS or other agency requirements, payment timing and port or airport workflows."
-    },
-    {
-      "question": "Can Kenya Tradex help with KEBS and other agency requirements?",
-      "answer": "Yes. Kenya Tradex helps importers identify applicable KEBS, PVOC and other agency requirements so documents are prepared before cargo release is delayed."
-    },
-    {
-      "question": "Do you clear transit cargo through Kenya?",
-      "answer": "Yes. Kenya Tradex supports transit cargo documentation and coordination for shipments moving through Kenya to Uganda, Rwanda, Burundi, DRC and South Sudan."
     }
   ],
   "form": {
@@ -195,5 +246,134 @@
         "required": true
       }
     ]
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Customs Clearance Kenya | KRA, KPA & KEBS Import Support",
+      "og:description": "Licensed customs clearance in Kenya with KRA, KPA and KEBS support. See how long clearance takes, documents needed, duty planning and release steps.",
+      "og:url": "https://kenyatradex.africa/customs-clearance-kenya.html",
+      "og:image": "https://kenyatradex.africa/images/clearing-forwarding-hero-1200.webp"
+    },
+    "twitter": {},
+    "meta": {},
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/customs-clearance-kenya.html#service",
+        "name": "Customs Clearance Kenya",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://kenyatradex.africa/#organization",
+          "name": "Kenya Tradex",
+          "identifier": [
+            {
+              "@type": "PropertyValue",
+              "name": "KRA PIN",
+              "value": "P051***680R"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "KIFWA Member Number",
+              "value": "M2294"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Customs License",
+              "value": "CAL/001526/24"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "KPA Number",
+              "value": "10**39"
+            }
+          ]
+        },
+        "areaServed": [
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan"
+        ],
+        "serviceType": [
+          "Customs clearance",
+          "Import documentation",
+          "Export documentation",
+          "Transit cargo clearance",
+          "Duty planning"
+        ],
+        "description": "Kenya Tradex supports import, export and transit cargo files through document review, duty planning, agency requirement checks and release coordination for cargo moving through Mombasa, Nairobi ICD and JKIA. Content updated December 7, 2026."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What documents are needed for customs clearance in Kenya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prepare the transport document, commercial invoice, packing list, export declaration, insurance cover, importer KRA PIN, Letter of Appointment and business-registration document where applicable. Use a pro-forma invoice for IDF preparation; the detailed checklist also identifies cargo-specific certificates and preferential-origin documents."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does customs clearance in Kenya take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Allow for one to several working days after documents and cargo are available, depending on KRA review, permits, inspection and payment. Queried or regulated cargo can take longer. Customs release and physical collection are separate milestones, not a guaranteed delivery deadline."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can Kenya Tradex help with KEBS and other agency requirements?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Kenya Tradex helps importers identify applicable KEBS, PVOC and other agency requirements so documents are prepared before cargo release is delayed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you clear transit cargo through Kenya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Kenya Tradex supports transit cargo documentation and coordination for shipments moving through Kenya to Uganda, Rwanda, Burundi, DRC and South Sudan."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Customs Clearance Kenya",
+            "item": "https://kenyatradex.africa/customs-clearance-kenya.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.9",
+    "order": 21,
+    "image": "/images/clearing-forwarding-hero-1200.jpg",
+    "imageTitle": "Customs clearance in Kenya with KRA KPA and KEBS support by Kenya Tradex"
   }
 }

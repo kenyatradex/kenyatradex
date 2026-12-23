@@ -1,160 +1,241 @@
 {
   "path": "/shipping-cost-from-china-to-kenya-1-cbm.html",
   "slug": "shipping-cost-from-china-to-kenya-1-cbm",
-  "title": "1 CBM Shipping Cost China to Kenya | LCL Rates Guide",
-  "description": "Estimate 1 CBM shipping cost from China to Kenya and compare LCL charges, transit time, customs clearance and landed cost factors.",
+  "title": "1 CBM Shipping China to Kenya | LCL Cost Guide",
+  "description": "Estimate 1 CBM shipping cost from China to Kenya with LCL freight pricing, transit time, customs clearance and landed-cost factors.",
   "canonical": "https://kenyatradex.africa/shipping-cost-from-china-to-kenya-1-cbm.html",
-  "image": "/images/china-shipping-hero-1200.jpg",
+  "image": "/images/china-shipping-hero-1200.webp",
   "hero": {
-    "eyebrow": "",
+    "eyebrow": "1 CBM Shipping Cost from China to Kenya",
     "heading": "Estimate 1 CBM shipping cost from China to Kenya and understand what really drives the landed price.",
     "lead": "Kenya Tradex helps importers price small LCL shipments from China to Kenya by breaking down freight, handling, customs clearance, and delivery factors so a 1 CBM estimate is useful for real buying decisions.",
-    "image": "/images/china-shipping-hero-1200.jpg",
-    "imageAlt": "Estimate 1 CBM shipping cost from China to Kenya and understand what really drives the landed price."
+    "paragraphs": [
+      "**Updated November 8, 2026** | Published by [Kenya Tradex Logistics Team](/about.html#editorial-team)"
+    ],
+    "actions": [
+      {
+        "label": "Get 1 CBM quote",
+        "href": "#quote-form"
+      },
+      {
+        "label": "Learn more",
+        "href": "#details"
+      }
+    ],
+    "image": "/images/china-shipping-hero-1200.webp",
+    "imageAlt": "Container ship at Chinese port - ocean freight from China to Kenya"
   },
   "blocks": [
     {
-      "type": "text",
-      "title": "Estimate 1 CBM shipping cost from China to Kenya and understand what really drives the landed price.",
-      "body": "Kenya Tradex helps importers price small LCL shipments from China to Kenya by breaking down freight, handling, customs clearance, and delivery factors so a 1 CBM estimate is useful for real buying decisions.",
+      "type": "continued",
+      "id": "details",
       "paragraphs": [
-        "Updated April 23, 2026 | Reviewed by Kenya Tradex China shipping team"
+        "Related services: [Ocean Freight](/ocean-freight.html) | [Clearing & Forwarding](/clearing-forwarding.html) | [Import Duty Calculator](/import-duty-calculator.html) | [Shipping from Dubai](/shipping-from-dubai-to-kenya.html) | [Jebel Ali Transit Time](/jebel-ali-to-mombasa-transit-time.html)"
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "What 1 CBM shipping cost means in practice",
-      "body": "When importers search for 1 CBM shipping cost from China to Kenya , they usually want to know whether a small LCL shipment still makes commercial sense after freight, destination handling, clearance, and delivery are all included. Kenya Tradex helps break that estimate down so the cost reflects the real move, not just the ocean leg.",
       "paragraphs": [
-        "Need the broader lane too? See shipping from China to Kenya , shipping from Dubai , or our import duty calculator .",
-        "* Final cost changes with port, season, cargo type, destination charges, and delivery scope."
+        "**1 CBM shipping cost from China to Kenya** includes more than a sea-freight rate. Check chargeable weight/measurement, the consolidator's minimum bill, origin charges, destination/CFS handling, clearance, taxes and delivery. A low freight rate does not necessarily produce the lowest delivered total.",
+        "Need the broader lane too? See [shipping from China to Kenya](/shipping-from-china.html), [shipping from Dubai](/shipping-from-dubai-to-kenya.html), or our [import duty calculator](/import-duty-calculator.html)."
+      ],
+      "cards": [
+        {
+          "title": "1 CBM",
+          "body": "Typical LCL entry-point shipment size"
+        },
+        {
+          "title": "LCL",
+          "body": "Usually the right mode for small cargo"
+        },
+        {
+          "title": "20-30",
+          "body": "Typical sea-freight window"
+        },
+        {
+          "title": "Total",
+          "body": "Landed cost includes more than freight"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "How importers compare 1 CBM options",
+      "level": 3,
+      "table": {
+        "head": [
+          "Option",
+          "Transit Time",
+          "Typical Pricing Logic",
+          "Best For"
+        ],
+        "rows": [
+          [
+            "**LCL Sea Freight**",
+            "20-30+ days",
+            "Rated per CBM plus origin and destination handling",
+            "Small commercial cargo that does not justify FCL"
+          ],
+          [
+            "**FCL Sea Freight**",
+            "20-30 days",
+            "Container-level pricing",
+            "Higher volume shipments where cost per CBM improves"
+          ],
+          [
+            "**Air Freight**",
+            "3-5 days",
+            "Rated mostly by chargeable weight",
+            "Urgent, high-value, or very time-sensitive cargo"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "continued",
+      "paragraphs": [
+        "\\* Final cost changes with port, season, cargo type, destination charges, and delivery scope."
       ],
       "items": [
-        "LCL-friendly pricing: 1 CBM cargo is usually assessed as an LCL move, not a full-container move.",
-        "Freight is only one line item: Small shipments often feel expensive because destination handling and clearance make up a bigger share of the total.",
-        "Transit time can stretch: Consolidation and deconsolidation can add days around the standard sea-freight window.",
-        "Dense vs light cargo matters: Packing style, chargeable volume, and handling requirements can influence the quote.",
-        "Clearance still matters: The import file and destination process affect the real landed cost and timeline.",
-        "Door delivery changes the total: Delivery to Nairobi or another inland point should be estimated together with freight."
+        "**LCL-friendly pricing:** 1 CBM cargo is usually assessed as an LCL move, not a full-container move.",
+        "**Freight is only one line item:** Small shipments often feel expensive because destination handling and clearance make up a bigger share of the total.",
+        "**Transit time can stretch:** Consolidation and deconsolidation can add days around the standard sea-freight window.",
+        "**Dense vs light cargo matters:** Packing style, chargeable volume, and handling requirements can influence the quote.",
+        "**Clearance still matters:** The import file and destination process affect the real landed cost and timeline.",
+        "**Door delivery changes the total:** Delivery to Nairobi or another inland point should be estimated together with freight."
       ]
     },
     {
-      "type": "list",
+      "type": "continued",
+      "paragraphs": [
+        "Licensed by Kenya Revenue Authority | Member of KIFWA\nUseful for buyers comparing LCL, FCL, and air freight for small cargo"
+      ]
+    },
+    {
+      "type": "section",
       "title": "What usually makes 1 CBM cost go up",
       "items": [
-        "Origin city and port: Shanghai, Ningbo, Guangzhou, and Shenzhen do not always price or sail the same way.",
-        "Origin handling: Local handling, export paperwork, and warehouse charges can materially change a 1 CBM quote.",
-        "Destination handling: Small shipments can feel expensive because destination-side LCL charges are spread over a small cargo volume.",
-        "Customs and delivery: Clearance scope and inland delivery distance should always be included in your budgeting.",
-        "Cargo type: Fragile, regulated, or awkwardly packed cargo can attract extra handling or compliance costs."
+        "**Origin city and port:** Shanghai, Ningbo, Guangzhou, and Shenzhen do not always price or sail the same way.",
+        "**Origin handling:** Local handling, export paperwork, and warehouse charges can materially change a 1 CBM quote.",
+        "**Destination handling:** Small shipments can feel expensive because destination-side LCL charges are spread over a small cargo volume.",
+        "**Customs and delivery:** Clearance scope and inland delivery distance should always be included in your budgeting.",
+        "**Cargo type:** Fragile, regulated, or awkwardly packed cargo can attract extra handling or compliance costs."
       ]
     },
     {
-      "type": "list",
+      "type": "continued",
+      "paragraphs": [
+        "**Need help calculating volume?** CBM (Cubic Meters) = Length × Width × Height in meters. If your shipment is close to 1 CBM, small measurement errors can distort the quote, so it is worth confirming the actual packing dimensions. [Ask us for a volume check](#quote-form)."
+      ]
+    },
+    {
+      "type": "section",
       "title": "When 1 CBM LCL is a good idea",
       "items": [
-        "Test orders: Good for importers validating a product before committing to larger volumes.",
-        "Low-volume replenishment: Useful when you need stock but do not want to wait until you can fill a container.",
-        "Mixed cartons: Small retail cargo or bundled supplier purchases can fit well into an LCL model.",
-        "Market testing: Suitable for SMEs and traders who want to limit exposure while still importing from China.",
-        "Not always the cheapest total option: If volume grows, FCL or a different consolidation strategy may become better value."
+        "**Test orders:** Good for importers validating a product before committing to larger volumes.",
+        "**Low-volume replenishment:** Useful when you need stock but do not want to wait until you can fill a container.",
+        "**Mixed cartons:** Small retail cargo or bundled supplier purchases can fit well into an LCL model.",
+        "**Market testing:** Suitable for SMEs and traders who want to limit exposure while still importing from China.",
+        "**Not always the cheapest total option:** If volume grows, FCL or a different consolidation strategy may become better value."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "What you need before asking for a 1 CBM quote",
-      "body": "Kenya Tradex can turn these details into a practical landed-cost estimate. Request quote →",
       "items": [
-        "Dimensions and weight: Accurate carton or pallet measurements are essential for a reliable estimate.",
-        "Product description: The cargo type affects compliance checks, clearance handling, and delivery planning.",
-        "Origin city: Knowing where the cargo starts in China improves both timing and cost accuracy.",
-        "Delivery point in Kenya: A Mombasa-only estimate is different from a Nairobi-delivered estimate.",
-        "Importer details: Clearance planning gets easier when the importer and destination setup are known early."
+        "**Dimensions and weight:** Accurate carton or pallet measurements are essential for a reliable estimate.",
+        "**Product description:** The cargo type affects compliance checks, clearance handling, and delivery planning.",
+        "**Origin city:** Knowing where the cargo starts in China improves both timing and cost accuracy.",
+        "**Delivery point in Kenya:** A Mombasa-only estimate is different from a Nairobi-delivered estimate.",
+        "**Importer details:** Clearance planning gets easier when the importer and destination setup are known early."
       ]
     },
     {
-      "type": "list",
+      "type": "continued",
+      "paragraphs": [
+        "**Illustrative tax component, not a freight quote:** a CIF value of USD 1,000 converted at KES 130/USD gives KES 130,000. At 25% duty, import duty is KES 32,500, VAT KES 26,000, IDF KES 3,250 and RDL KES 2,600: total estimated taxes KES 64,350, excluding excise. Freight already included in CIF must not be added twice. Add separately quoted local handling, clearing and delivery charges to build the shipment budget; the [calculator's online exchange rate](/import-duty-calculator.html) may differ. [Request a scoped quote →](#quote-form)"
+      ]
+    },
+    {
+      "type": "section",
       "title": "How the 1 CBM process works",
       "items": [
-        "Step 1: Share your cargo dimensions, weight, origin city, and delivery point.",
-        "Step 2: Kenya Tradex reviews whether 1 CBM should move as LCL, air freight, or alongside a wider consolidation strategy.",
-        "Step 3: We estimate freight, handling, clearance, and delivery as a combined landed-cost view.",
-        "Step 4: Once approved, the shipment is booked and tracked through the China to Kenya route.",
-        "Step 5: We support customs clearance and onward delivery after arrival."
+        "**Step 1:** Share your cargo dimensions, weight, origin city, and delivery point.",
+        "**Step 2:** Kenya Tradex reviews whether 1 CBM should move as LCL, air freight, or alongside a wider consolidation strategy.",
+        "**Step 3:** We estimate freight, handling, clearance, and delivery as a combined landed-cost view.",
+        "**Step 4:** Once approved, the shipment is booked and tracked through the China to Kenya route.",
+        "**Step 5:** We support customs clearance and onward delivery after arrival."
       ]
     },
     {
-      "type": "list",
-      "title": "1 CBM shipping cost questions",
+      "type": "section",
+      "title": "Check the scope of a 1 CBM quotation",
       "items": [
-        "How much is 1 CBM from China to Kenya? \nThe answer depends on more than the ocean rate. You need freight, origin handling, destination handling, customs clearance, and delivery in one estimate.",
-        "Is 1 CBM always best as LCL? \nUsually yes, but not always. Very urgent cargo may fit air freight better, while growing volume may eventually justify FCL.",
-        "How long will it take? \nExpect the standard China sea-freight window plus extra time for LCL consolidation and destination handling.",
-        "What if I only know cartons and not CBM? \nThat is fine. Kenya Tradex can estimate the volume from the packing dimensions and help you avoid underestimating the shipment.",
-        "Can I get a delivered-to-Nairobi estimate? \nYes. A proper quote can include destination clearance and inland delivery, not only the port-to-port movement."
+        "**Incoterm and collection point:**\nConfirm whether collection and export-side charges are included or payable separately by the supplier/importer.",
+        "**Chargeable quantity:**\nCheck the W/M rule and minimum charge; one physical cubic metre may not equal one billable unit for dense cargo.",
+        "**Availability milestone:**\nSeparate vessel ETA from destination unpacking and the date the LCL consignment is available for release.",
+        "**Destination charges:**\nAsk for the receiving CFS, handling/documentation charges and storage terms before dispatch.",
+        "**Delivered scope:**\nConfirm clearing, taxes, final address, unloading and quote validity; compare totals on the same basis."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Frequently asked questions about 1 CBM shipping",
-      "items": [
-        "How much does 1 CBM shipping from China to Kenya cost? \nThe real answer depends on freight, origin charges, destination charges, customs clearance, cargo type, and inland delivery. A useful quote combines all of those.",
-        "Is LCL the normal option for 1 CBM? \nYes. For most small commercial shipments, 1 CBM is handled as LCL because a full container would not be economical.",
-        "Can small cargo still be expensive? \nYes. Small LCL cargo can look costly because destination and handling charges are spread across a small shipment size.",
-        "How long will a 1 CBM shipment take? \nUsually within the broader China-to-Kenya sea-freight window, but LCL can add days at both origin and destination.",
-        "Can Kenya Tradex help me estimate the full landed cost? \nYes. Kenya Tradex can estimate a more complete landed cost by combining freight, clearance, and delivery into one planning figure."
+      "id": "faq",
+      "faq": [
+        {
+          "question": "How much does 1 CBM shipping from China to Kenya cost?",
+          "answer": "The real answer depends on freight, origin charges, destination charges, customs clearance, cargo type, and inland delivery. A useful quote combines all of those."
+        },
+        {
+          "question": "Is LCL the normal option for 1 CBM?",
+          "answer": "Yes. For most small commercial shipments, 1 CBM is handled as LCL because a full container would not be economical."
+        },
+        {
+          "question": "Can small cargo still be expensive?",
+          "answer": "Yes. Small LCL cargo can look costly because destination and handling charges are spread across a small shipment size."
+        },
+        {
+          "question": "How long will a 1 CBM shipment take?",
+          "answer": "Usually within the broader China-to-Kenya sea-freight window, but LCL can add days at both origin and destination."
+        },
+        {
+          "question": "Can Kenya Tradex help me estimate the full landed cost?",
+          "answer": "Yes. Kenya Tradex can estimate a more complete landed cost by combining freight, clearance, and delivery into one planning figure."
+        }
+      ]
+    }
+  ],
+  "sidebar": [
+    {
+      "type": "section",
+      "title": "Get a 1 CBM shipping quote",
+      "level": 3,
+      "id": "quote-form",
+      "paragraphs": [
+        "Share your dimensions and destination details and we’ll estimate the likely cost for a small shipment from China to Kenya."
       ]
     },
     {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "Related services: Ocean Freight | Clearing & Forwarding | Import Duty Calculator | Shipping from Dubai | Jebel Ali Transit Time",
-        "How importers compare 1 CBM options",
-        "Rated per CBM plus origin and destination handling",
-        "Small commercial cargo that does not justify FCL",
-        "Higher volume shipments where cost per CBM improves",
-        "Rated mostly by chargeable weight",
-        "Urgent, high-value, or very time-sensitive cargo",
-        "How much is 1 CBM from China to Kenya? The answer depends on more than the ocean rate. You need freight, origin handling, destination handling, customs clearance, and delivery in one estimate.",
-        "Is 1 CBM always best as LCL? Usually yes, but not always. Very urgent cargo may fit air freight better, while growing volume may eventually justify FCL.",
-        "How long will it take? Expect the standard China sea-freight window plus extra time for LCL consolidation and destination handling.",
-        "What if I only know cartons and not CBM? That is fine. Kenya Tradex can estimate the volume from the packing dimensions and help you avoid underestimating the shipment.",
-        "Can I get a delivered-to-Nairobi estimate? Yes. A proper quote can include destination clearance and inland delivery, not only the port-to-port movement.",
-        "How much does 1 CBM shipping from China to Kenya cost? The real answer depends on freight, origin charges, destination charges, customs clearance, cargo type, and inland delivery. A useful quote combines all of those.",
-        "Is LCL the normal option for 1 CBM? Yes. For most small commercial shipments, 1 CBM is handled as LCL because a full container would not be economical.",
-        "Can small cargo still be expensive? Yes. Small LCL cargo can look costly because destination and handling charges are spread across a small shipment size.",
-        "How long will a 1 CBM shipment take? Usually within the broader China-to-Kenya sea-freight window, but LCL can add days at both origin and destination.",
-        "Can Kenya Tradex help me estimate the full landed cost? Yes. Kenya Tradex can estimate a more complete landed cost by combining freight, clearance, and delivery into one planning figure.",
-        "Share your dimensions and destination details and we’ll estimate the likely cost for a small shipment from China to Kenya.",
+      "type": "section",
+      "title": "Contact Kenya Tradex",
+      "level": 3,
+      "paragraphs": [
+        "[+254 721 596 259](tel:+254721596259)",
+        "[+254 786 850 801 (WhatsApp)](https://wa.me/254786850801)",
+        "[info@kenyatradex.africa](mailto:info@kenyatradex.africa)",
+        "Mombasa and Nairobi, Kenya",
         "Office hours: Mon-Fri 8am-5pm EAT"
       ]
     }
   ],
-  "faq": [
-    {
-      "question": "How much does 1 CBM shipping from China to Kenya cost?",
-      "answer": "The freight component for 1 CBM often follows LCL pricing rather than full-container pricing, but the real landed cost also depends on origin charges, destination charges, customs clearance, delivery, and the cargo type."
-    },
-    {
-      "question": "When does LCL make sense for China to Kenya cargo?",
-      "answer": "LCL usually makes sense when your cargo is too small to justify a full container, especially for low-volume commercial cargo such as 1 CBM, a few cartons, or a small palletized shipment."
-    },
-    {
-      "question": "What affects 1 CBM shipping cost the most?",
-      "answer": "The biggest factors are origin port, carrier rate level, destination handling charges, customs clearance, cargo density, documentation requirements, and whether delivery is needed beyond Mombasa."
-    },
-    {
-      "question": "How long does 1 CBM shipping from China to Kenya take?",
-      "answer": "Small LCL cargo from China to Kenya is commonly planned around the standard China sea-freight window, but LCL can add consolidation and deconsolidation time compared with FCL."
-    }
-  ],
   "form": {
-    "id": "shipping-cost-from-china-to-kenya-1-cbm-form",
-    "pageName": "1 CBM Shipping Cost China to Kenya Inquiry",
-    "title": "Request Kenya Tradex support",
-    "intro": "Share the cargo file basics and Kenya Tradex will respond with the next practical step.",
-    "submitLabel": "Send quote request",
+    "id": "china-form",
+    "pageName": "China 1 CBM Shipping Inquiry",
+    "title": "Get a 1 CBM shipping quote",
+    "intro": "Share your dimensions and destination details and we’ll estimate the likely cost for a small shipment from China to Kenya.",
+    "submitLabel": "Get shipping quote",
     "successMessage": "Request received. Kenya Tradex will respond shortly.",
     "fields": [
       {
@@ -178,12 +259,237 @@
         "placeholder": "(254) ___ ___ ___"
       },
       {
+        "name": "origin_port",
+        "label": "Origin port in China",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Origin port in China *",
+          "Shanghai",
+          "Ningbo",
+          "Guangzhou (Huangpu/Nansha)",
+          "Shenzhen (Yantian)",
+          "Tianjin",
+          "Other (specify below)"
+        ]
+      },
+      {
+        "name": "shipping_method",
+        "label": "Shipping method",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Shipping method *",
+          "Sea Freight (FCL - Full Container)",
+          "Sea Freight (LCL - Shared Container)",
+          "Air Freight",
+          "Not sure - need advice"
+        ]
+      },
+      {
         "name": "message",
         "label": "Cargo details",
         "type": "textarea",
-        "placeholder": "Cargo details: type, volume, origin, destination, timing and any document or border requirements. *",
+        "placeholder": "Cargo details: product type, carton or pallet dimensions, estimated weight, origin city in China, and destination in Kenya. *",
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "Quote via WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20a%20shipping%20quote%20from%20China%20to%20Kenya"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "1 CBM Shipping China to Kenya | LCL Cost Guide",
+      "og:description": "Estimate 1 CBM shipping cost from China to Kenya with LCL freight pricing, transit time, customs clearance and landed-cost factors.",
+      "og:url": "https://kenyatradex.africa/shipping-cost-from-china-to-kenya-1-cbm.html",
+      "og:image": "https://kenyatradex.africa/images/china-shipping-hero-1200.webp",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:locale": "en_KE"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "1 CBM Shipping China to Kenya | LCL Cost Guide",
+      "twitter:description": "Estimate 1 CBM shipping cost from China to Kenya with LCL freight pricing, transit time, customs clearance and landed-cost factors."
+    },
+    "meta": {
+      "author": "Kenya Tradex",
+      "geo.region": "KE",
+      "geo.placename": "Mombasa, Kenya",
+      "geo.position": "-4.0435;39.6682",
+      "ICBM": "-4.0435, 39.6682"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://kenyatradex.africa/#organization",
+        "name": "Kenya Tradex",
+        "alternateName": "Kenya Tradex Logistics",
+        "logo": "/images/kenya-tradex-logo.png",
+        "email": "info@kenyatradex.africa",
+        "telephone": "+254721596259",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ],
+        "award": "Licensed customs clearing agent - Kenya Revenue Authority",
+        "memberOf": {
+          "@type": "Organization",
+          "name": "Kenya International Freight and Warehousing Association (KIFWA)"
+        },
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "China"
+          },
+          {
+            "@type": "Country",
+            "name": "Kenya"
+          },
+          {
+            "@type": "Country",
+            "name": "Uganda"
+          },
+          {
+            "@type": "Country",
+            "name": "Rwanda"
+          },
+          {
+            "@type": "Country",
+            "name": "Burundi"
+          },
+          {
+            "@type": "Country",
+            "name": "Democratic Republic of the Congo"
+          },
+          {
+            "@type": "Country",
+            "name": "South Sudan"
+          },
+          {
+            "@type": "Country",
+            "name": "Tanzania"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/shipping-cost-from-china-to-kenya-1-cbm.html#service",
+        "name": "1 CBM Shipping Cost from China to Kenya",
+        "provider": {
+          "@id": "https://kenyatradex.africa/#organization"
+        },
+        "serviceType": [
+          "LCL shipping from China",
+          "1 CBM shipping estimate",
+          "Sea freight cost planning",
+          "Customs clearance support",
+          "Door-to-door delivery"
+        ],
+        "areaServed": [
+          "China",
+          "Kenya",
+          "Mombasa",
+          "Nairobi"
+        ],
+        "description": "Kenya Tradex helps importers price small LCL shipments from China to Kenya by breaking down freight, handling, customs clearance, and delivery factors so a 1 CBM estimate is useful for real buying decisions."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much does 1 CBM shipping from China to Kenya cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The real answer depends on freight, origin charges, destination charges, customs clearance, cargo type, and inland delivery. A useful quote combines all of those."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is LCL the normal option for 1 CBM?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. For most small commercial shipments, 1 CBM is handled as LCL because a full container would not be economical."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can small cargo still be expensive?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Small LCL cargo can look costly because destination and handling charges are spread across a small shipment size."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long will a 1 CBM shipment take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usually within the broader China-to-Kenya sea-freight window, but LCL can add days at both origin and destination."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can Kenya Tradex help me estimate the full landed cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Kenya Tradex can estimate a more complete landed cost by combining freight, clearance, and delivery into one planning figure."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "1 CBM Shipping Cost from China to Kenya",
+            "item": "https://kenyatradex.africa/shipping-cost-from-china-to-kenya-1-cbm.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.8",
+    "order": 19,
+    "image": "/images/china-shipping-hero-1200.jpg",
+    "imageTitle": "1 CBM shipping cost from China to Kenya guide by Kenya Tradex"
   }
 }

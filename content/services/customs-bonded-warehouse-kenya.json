@@ -4,118 +4,170 @@
   "title": "Bonded Warehouses in Nairobi & Mombasa | Kenya Tradex",
   "description": "Bonded warehouse support in Nairobi and Mombasa for customs-controlled storage, duty-deferred handling and phased cargo release.",
   "canonical": "https://kenyatradex.africa/customs-bonded-warehouse-kenya.html",
-  "image": "/images/warehousing-hero.jpg",
+  "image": "/images/warehousing-hero-1200.webp",
   "hero": {
-    "eyebrow": "",
+    "eyebrow": "Customs Bonded Warehouse Kenya",
     "heading": "Customs bonded warehouse support in Kenya for importers who need bonded storage before final release.",
     "lead": "Kenya Tradex helps importers plan bonded storage in Kenya when cargo needs customs-controlled handling around Mombasa arrival, phased release, inland transfer, or structured inventory holding before final distribution.",
-    "image": "/images/warehousing-hero.jpg",
-    "imageAlt": "Customs bonded warehouse support in Kenya for importers who need bonded storage before final release."
+    "paragraphs": [
+      "**Updated November 8, 2026** | Published by [Kenya Tradex Logistics Team](/about.html#editorial-team)"
+    ],
+    "actions": [
+      {
+        "label": "Request bonded storage support",
+        "href": "#quote-form"
+      },
+      {
+        "label": "Learn more",
+        "href": "#details"
+      }
+    ],
+    "image": "/images/warehousing-hero-1200.webp",
+    "imageAlt": "Cargo warehousing and storage support in Mombasa and Nairobi with 24/7 security"
   },
   "blocks": [
     {
-      "type": "text",
-      "title": "Customs bonded warehouse support in Kenya for importers who need bonded storage before final release.",
-      "body": "Kenya Tradex helps importers plan bonded storage in Kenya when cargo needs customs-controlled handling around Mombasa arrival, phased release, inland transfer, or structured inventory holding before final distribution.",
+      "type": "continued",
       "paragraphs": [
-        "Updated April 23, 2026 | Reviewed by Kenya Tradex warehousing team"
+        "Bonded warehouse planning",
+        "24/7 CCTV security",
+        "Mombasa & Nairobi",
+        "Distribution support",
+        "Related services: [Clearing & Forwarding](/clearing-forwarding.html) | [Ocean Freight](/ocean-freight.html) | [Overland Transport](/overland-transport.html) | [Air Freight](/air-freight.html) | [Import Duty Calculator](/import-duty-calculator.html)"
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "What a customs bonded warehouse is used for",
-      "body": "A customs bonded warehouse in Kenya is useful when imported cargo needs to remain under customs-controlled storage before final release or distribution. For businesses moving inventory through Mombasa and Nairobi, bonded storage can help structure the import process when cargo cannot move directly from arrival to immediate local delivery.",
-      "items": [
-        "Bonded storage planning: For cargo that should remain under customs-controlled handling after arrival.",
-        "Mombasa-linked support: Useful for cargo that lands at port but is not ready for direct final release.",
-        "Inland coordination: Helps when the importer wants a structured move toward Nairobi or another inland destination.",
-        "Phased release: Useful where inventory should be managed in stages rather than all at once.",
-        "Customs alignment: Bonded handling works best when paired with proper clearance planning and document control.",
-        "Distribution planning: Supports importers who need time to coordinate inland delivery or customer release schedules."
+      "id": "details",
+      "paragraphs": [
+        "A **customs bonded warehouse in Kenya** is useful when imported cargo needs to remain under customs-controlled storage before final release or distribution. For businesses moving inventory through Mombasa and Nairobi, bonded storage can help structure the import process when cargo cannot move directly from arrival to immediate local delivery."
+      ],
+      "cards": [
+        {
+          "title": "Bonded",
+          "body": "Customs-controlled storage support"
+        },
+        {
+          "title": "Mombasa",
+          "body": "Useful for port-linked cargo flow"
+        },
+        {
+          "title": "Nairobi",
+          "body": "Supports inland inventory planning"
+        },
+        {
+          "title": "Release",
+          "body": "Useful when cargo moves in stages"
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "continued",
+      "items": [
+        "**Bonded storage planning:** For cargo that should remain under customs-controlled handling after arrival.",
+        "**Mombasa-linked support:** Useful for cargo that lands at port but is not ready for direct final release.",
+        "**Inland coordination:** Helps when the importer wants a structured move toward Nairobi or another inland destination.",
+        "**Phased release:** Match partial withdrawals to authorised entries and stock balances; home-use release, transfer and re-export are distinct customs movements.",
+        "**Customs alignment:** Bonded handling works best when paired with proper clearance planning and document control.",
+        "**Distribution planning:** Supports importers who need time to coordinate inland delivery or customer release schedules."
+      ]
+    },
+    {
+      "type": "section",
       "title": "When bonded warehousing makes sense",
-      "body": "Bonded storage is not just another warehouse option. It is most useful when the cargo flow itself requires customs-controlled handling before the final release plan is complete.",
+      "paragraphs": [
+        "Confirm the authorised warehouse, cargo suitability, bond responsibility and entry route before transfer. Bonded stock requires controlled receipt and reconciliation, not unrestricted local distribution. Duty-paid stock without a bonded requirement may suit [ordinary warehousing and distribution](/warehousing.html)."
+      ],
       "items": [
-        "Mombasa port arrivals: Cargo arrives, but release timing, documentation, or distribution planning still needs structure.",
-        "Inland inventory staging: The importer needs a bonded strategy before the goods move into wider Kenya distribution.",
-        "Importers – When goods cannot move immediately into normal local release.",
-        "Distributors – When inventory needs phased allocation to different buyers or sites.",
-        "Regional cargo planners – When inland or onward movement needs coordination after arrival.",
-        "SMEs and growing importers – When operational timing matters as much as storage itself.",
-        "Project cargo teams – When equipment or staged releases must be controlled carefully."
+        "**Mombasa port arrivals:** Cargo arrives, but release timing, documentation, or distribution planning still needs structure.",
+        "**Inland inventory staging:** The importer needs a bonded strategy before the goods move into wider Kenya distribution."
       ]
     },
     {
-      "type": "list",
+      "type": "continued",
+      "items": [
+        "**Importers** – When goods cannot move immediately into normal local release.",
+        "**Distributors** – When inventory needs phased allocation to different buyers or sites.",
+        "**Regional cargo planners** – When inland or onward movement needs coordination after arrival.",
+        "**SMEs and growing importers** – When operational timing matters as much as storage itself.",
+        "**Project cargo teams** – When equipment or staged releases must be controlled carefully."
+      ]
+    },
+    {
+      "type": "section",
       "title": "Bonded warehouses in Nairobi and Mombasa",
-      "body": "Importers looking for bonded warehouses in Nairobi , Mombasa or other Kenya logistics points usually need more than storage space. They need customs-controlled handling, release timing, distribution planning and documentation support working together before final delivery.",
+      "paragraphs": [
+        "Importers looking for **bonded warehouses in Nairobi**, Mombasa or other Kenya logistics points usually need more than storage space. They need customs-controlled handling, release timing, distribution planning and documentation support working together before final delivery."
+      ],
       "items": [
-        "Nairobi bonded storage planning: Useful when importers need inventory positioned closer to Nairobi customers or regional distribution routes.",
-        "Mombasa bonded handling: Useful when cargo needs controlled storage near port arrival before release, transfer or onward delivery.",
-        "Customs-linked workflow: Bonded storage works best when the clearance, release timing and delivery plan are reviewed together."
+        "**Nairobi bonded storage planning:** Useful when importers need inventory positioned closer to Nairobi customers or regional distribution routes.",
+        "**Mombasa bonded handling:** Useful when cargo needs controlled storage near port arrival before release, transfer or onward delivery.",
+        "**Customs-linked workflow:** Bonded storage works best when the clearance, release timing and delivery plan are reviewed together."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "How bonded warehouse support works",
       "items": [
-        "Step 1: Share the cargo type, arrival timing, and why bonded storage is needed.",
-        "Step 2: Kenya Tradex reviews whether a bonded handling model fits the cargo and release plan.",
-        "Step 3: The storage and customs process is aligned before or around arrival.",
-        "Step 4: Cargo is managed under the agreed bonded workflow while release timing is coordinated.",
-        "Step 5: Final clearance and delivery planning follow the agreed release sequence."
+        "**Step 1:** Share the cargo type, arrival timing, and why bonded storage is needed.",
+        "**Step 2:** Kenya Tradex reviews whether a bonded handling model fits the cargo and release plan.",
+        "**Step 3:** The storage and customs process is aligned before or around arrival.",
+        "**Step 4:** Reconcile received packages, stock balances and approved withdrawals, with importer, operator and clearing-agent responsibilities agreed.",
+        "**Step 5:** Final clearance and delivery planning follow the agreed release sequence."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Customs bonded warehouse questions",
-      "items": [
-        "What is a customs bonded warehouse in Kenya? \nIt is a customs-controlled storage arrangement used when imported goods need to remain under bond before final release or distribution steps are completed.",
-        "When should I use bonded storage? \nIt is useful when cargo arrives but cannot move directly to final local release, especially where phased release, inland planning, or controlled handling is needed.",
-        "Can this work with Mombasa port cargo? \nYes. Bonded storage is often relevant for cargo moving through Mombasa when the importer needs structure between arrival and final distribution.",
-        "Can Kenya Tradex combine bonded warehousing with customs support? \nYes. Kenya Tradex helps link bonded storage planning with customs clearance and onward delivery coordination."
-      ]
-    },
-    {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "Related services: Clearing & Forwarding | Ocean Freight | Overland Transport | Air Freight | Import Duty Calculator",
-        "What is a customs bonded warehouse in Kenya? It is a customs-controlled storage arrangement used when imported goods need to remain under bond before final release or distribution steps are completed.",
-        "When should I use bonded storage? It is useful when cargo arrives but cannot move directly to final local release, especially where phased release, inland planning, or controlled handling is needed.",
-        "Can this work with Mombasa port cargo? Yes. Bonded storage is often relevant for cargo moving through Mombasa when the importer needs structure between arrival and final distribution.",
-        "Can Kenya Tradex combine bonded warehousing with customs support? Yes. Kenya Tradex helps link bonded storage planning with customs clearance and onward delivery coordination.",
-        "Request bonded warehouse support",
-        "Share the cargo and timing details and our team will review the most suitable bonded handling approach for your shipment."
+      "id": "faq",
+      "faq": [
+        {
+          "question": "What is a customs bonded warehouse in Kenya?",
+          "answer": "It is a customs-controlled storage arrangement used when imported goods need to remain under bond before final release or distribution steps are completed."
+        },
+        {
+          "question": "When should I use bonded storage?",
+          "answer": "It is useful when cargo arrives but cannot move directly to final local release, especially where phased release, inland planning, or controlled handling is needed."
+        },
+        {
+          "question": "Can this work with Mombasa port cargo?",
+          "answer": "Yes. Bonded storage is often relevant for cargo moving through Mombasa when the importer needs structure between arrival and final distribution."
+        },
+        {
+          "question": "Can Kenya Tradex combine bonded warehousing with customs support?",
+          "answer": "Yes. Kenya Tradex helps link bonded storage planning with customs clearance and onward delivery coordination."
+        }
       ]
     }
   ],
-  "faq": [
+  "sidebar": [
     {
-      "question": "What is a customs bonded warehouse in Kenya?",
-      "answer": "A customs bonded warehouse is a customs-controlled storage arrangement that allows eligible imported cargo to remain in storage under bond before final local release steps are completed."
+      "type": "section",
+      "title": "Request bonded warehouse support",
+      "level": 3,
+      "id": "quote-form",
+      "paragraphs": [
+        "Share the cargo and timing details and our team will review the most suitable bonded handling approach for your shipment."
+      ]
     },
     {
-      "question": "When does bonded storage make sense?",
-      "answer": "Bonded storage can make sense when cargo needs controlled holding after arrival, when release will happen in phases, or when the importer wants a structured customs-controlled storage process before final distribution."
-    },
-    {
-      "question": "Do you support bonded warehousing in Mombasa and Nairobi?",
-      "answer": "Kenya Tradex supports bonded warehouse planning linked to Mombasa port activity and inland handling requirements, depending on cargo profile and storage needs."
-    },
-    {
-      "question": "Can bonded warehousing be combined with customs clearance support?",
-      "answer": "Yes. Bonded storage works best when it is planned together with customs clearance, release timing, and onward distribution requirements."
+      "type": "section",
+      "title": "Contact Kenya Tradex",
+      "level": 3,
+      "paragraphs": [
+        "[+254 721 596 259](tel:+254721596259)",
+        "[+254 786 850 801 (WhatsApp)](https://wa.me/254786850801)",
+        "[info@kenyatradex.africa](mailto:info@kenyatradex.africa)",
+        "Mombasa and Nairobi, Kenya"
+      ]
     }
   ],
   "form": {
-    "id": "customs-bonded-warehouse-kenya-form",
-    "pageName": "Bonded Warehouses in Nairobi & Mombasa Inquiry",
-    "title": "Request Kenya Tradex support",
-    "intro": "Share the cargo file basics and Kenya Tradex will respond with the next practical step.",
+    "id": "warehouse-form",
+    "pageName": "Customs Bonded Warehouse Inquiry",
+    "title": "Request bonded warehouse support",
+    "intro": "Share the cargo and timing details and our team will review the most suitable bonded handling approach for your shipment.",
     "submitLabel": "Send quote request",
     "successMessage": "Request received. Kenya Tradex will respond shortly.",
     "fields": [
@@ -140,12 +192,224 @@
         "placeholder": "(254) ___ ___ ___"
       },
       {
+        "name": "location",
+        "label": "Preferred location",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Preferred location *",
+          "Mombasa (near port)",
+          "Nairobi (distribution hub)",
+          "Either location"
+        ]
+      },
+      {
+        "name": "storage_type",
+        "label": "Storage type",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Storage type *",
+          "Bonded storage (duty-deferred)",
+          "Private warehousing (duty paid)",
+          "Cross-docking support",
+          "Not sure yet"
+        ]
+      },
+      {
+        "name": "duration",
+        "label": "Storage duration",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Storage duration *",
+          "Short-term (days/weeks)",
+          "Medium-term (months)",
+          "Long-term (year+)"
+        ]
+      },
+      {
         "name": "message",
         "label": "Cargo details",
         "type": "textarea",
-        "placeholder": "Cargo details: type, volume, origin, destination, timing and any document or border requirements. *",
+        "placeholder": "Cargo details: type, volume, expected arrival timing, whether bonded handling is needed at Mombasa or Nairobi, and final delivery plan. *",
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "Quote via WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20warehousing%20support%20in%20Mombasa%20or%20Nairobi"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Bonded Warehouses in Nairobi & Mombasa | Kenya Tradex",
+      "og:description": "Bonded warehouse support in Nairobi and Mombasa for customs-controlled storage, duty-deferred handling and phased cargo release.",
+      "og:url": "https://kenyatradex.africa/customs-bonded-warehouse-kenya.html",
+      "og:image": "/images/warehousing-hero.webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Bonded Warehouses in Nairobi & Mombasa | Kenya Tradex",
+      "twitter:description": "Bonded warehouse support in Nairobi and Mombasa for customs-controlled storage, duty-deferred handling and phased cargo release.",
+      "twitter:image": "/images/warehousing-hero.webp"
+    },
+    "meta": {
+      "author": "Kenya Tradex",
+      "geo.region": "KE",
+      "geo.placename": "Mombasa, Kenya",
+      "geo.position": "-4.0435;39.6682",
+      "ICBM": "-4.0435, 39.6682"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://kenyatradex.africa/#organization",
+        "name": "Kenya Tradex",
+        "alternateName": "Kenya Tradex Logistics",
+        "url": "https://kenyatradex.africa/",
+        "logo": "/images/kenya-tradex-logo.png",
+        "email": "info@kenyatradex.africa",
+        "telephone": "+254721596259",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Kenya"
+          },
+          {
+            "@type": "Country",
+            "name": "Uganda"
+          },
+          {
+            "@type": "Country",
+            "name": "Rwanda"
+          },
+          {
+            "@type": "Country",
+            "name": "Burundi"
+          },
+          {
+            "@type": "Country",
+            "name": "Democratic Republic of the Congo"
+          },
+          {
+            "@type": "Country",
+            "name": "South Sudan"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/customs-bonded-warehouse-kenya.html#service",
+        "name": "Customs Bonded Warehouse Services in Kenya",
+        "provider": {
+          "@id": "https://kenyatradex.africa/#organization"
+        },
+        "serviceType": [
+          "Bonded storage",
+          "Customs bonded warehouse",
+          "Duty-deferred storage",
+          "Mombasa bonded handling",
+          "Nairobi bonded storage",
+          "Customs clearance support"
+        ],
+        "areaServed": [
+          "Kenya",
+          "Mombasa",
+          "Nairobi"
+        ],
+        "description": "Kenya Tradex helps importers plan bonded storage in Kenya when cargo needs customs-controlled handling around Mombasa arrival, phased release, inland transfer, or structured inventory holding before final distribution."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a customs bonded warehouse in Kenya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is a customs-controlled storage arrangement used when imported goods need to remain under bond before final release or distribution steps are completed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When should I use bonded storage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is useful when cargo arrives but cannot move directly to final local release, especially where phased release, inland planning, or controlled handling is needed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can this work with Mombasa port cargo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Bonded storage is often relevant for cargo moving through Mombasa when the importer needs structure between arrival and final distribution."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can Kenya Tradex combine bonded warehousing with customs support?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Kenya Tradex helps link bonded storage planning with customs clearance and onward delivery coordination."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Customs Bonded Warehouse Kenya",
+            "item": "https://kenyatradex.africa/customs-bonded-warehouse-kenya.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.8",
+    "order": 20,
+    "image": "/images/warehousing-hero.jpg",
+    "imageTitle": "Customs bonded warehouse Kenya guide by Kenya Tradex"
   }
 }

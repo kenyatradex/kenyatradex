@@ -1,0 +1,452 @@
+{
+  "path": "/customs-exemption-processing-kenya.html",
+  "slug": "customs-exemption-processing-kenya",
+  "title": "Kenya Customs Exemptions | Returning Residents, NCPWD and Pro 1B",
+  "description": "Customs exemption processing in Kenya for returning residents, NCPWD vehicle imports, Pro 1B and qualifying goods under the EACCMA Fifth Schedule.",
+  "canonical": "https://kenyatradex.africa/customs-exemption-processing-kenya.html",
+  "image": "/images/customs-exemptions-hero-1200.webp",
+  "hero": {
+    "eyebrow": "Returning residents, NCPWD, Pro 1B & EACCMA",
+    "heading": "Kenya customs exemption processing for duty-free vehicles and qualifying imported goods.",
+    "lead": "Kenya Tradex helps importers assess exemption eligibility, organise supporting documents and coordinate the customs exemption process for returning residents, persons with disabilities, Pro 1B or first-arrival shipments and qualifying goods under the Fifth Schedule of EACCMA.",
+    "paragraphs": [
+      "Updated November 8, 2026 | Technical review: [B. A. Collins](/about.html#founder-expertise) | [Kenya Tradex Customs Team](/about.html#editorial-team) | KIFWA Member No: M2294 | Customs License: CAL/001526/24"
+    ],
+    "actions": [
+      {
+        "label": "Review my exemption file",
+        "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20customs%20exemption%20processing%20support%20in%20Kenya",
+        "external": true
+      },
+      {
+        "label": "Vehicle import guidance",
+        "href": "/vehicle-import-to-kenya.html"
+      }
+    ],
+    "image": "/images/customs-exemptions-hero-1200.webp"
+  },
+  "blocks": [
+    {
+      "type": "section",
+      "title": "Which Kenya customs exemption route may apply?",
+      "paragraphs": [
+        "Exemption eligibility depends on the importer, consignee, goods, supporting documents and the specific legal or approval route. We start by identifying the correct category before any customs entry or shipment decision is made."
+      ],
+      "cards": [
+        {
+          "title": "Returning resident vehicle exemption",
+          "items": [
+            "Proof of residence and return.",
+            "Vehicle personally owned and used outside Kenya for at least 1 year.",
+            "Vehicle age, category, timing and previous-exemption conditions."
+          ],
+          "body": "Kenyan citizens permanently changing residence back to Kenya may qualify for one personal-use motor vehicle and certain personal or household effects, subject to KRA conditions."
+        },
+        {
+          "title": "NCPWD vehicle exemption",
+          "items": [
+            "Medical and disability documentation.",
+            "Recommendation, identity and domestic tax exemption documents.",
+            "Vehicle, payment and import documents."
+          ],
+          "body": "Persons living with disabilities may apply for a personal-use vehicle exemption through the required KRA and NCPWD process, medical evidence and physical verification."
+        },
+        {
+          "title": "Pro 1B and first-arrival personal effects",
+          "items": [
+            "Confirm the qualifying status and contract.",
+            "Match goods to the approval or authority letter.",
+            "Coordinate the customs exemption processing and release of goods."
+          ],
+          "body": "Applicable diplomatic, first-arrival and entitled-person files may require Pro 1B or other authority documentation linked to the importer’s status, contract and goods."
+        },
+        {
+          "title": "Fifth Schedule exempt goods",
+          "items": [
+            "Project, donor or government-linked goods where applicable.",
+            "Privileged persons and institutions where applicable.",
+            "Shipment-specific documents and approvals."
+          ],
+          "body": "The Fifth Schedule to EACCMA contains specific and general exemptions for qualifying persons, institutions and goods. The correct paragraph and evidence must be established for each file."
+        },
+        {
+          "title": "Project and approval-linked imports",
+          "items": [
+            "Project award, approval or master list.",
+            "Invoice, packing list and transport documents.",
+            "Authority letters and approval trail."
+          ],
+          "body": "Master-list or project approval does not automatically clear every shipment. Each consignment still needs matching documents, entry treatment and any required bond or exemption follow-up. See our [CB1, CB1A and CB10 customs bond support](/kra-customs-bonds-cb1-cb1a-cb10-kenya.html) for the security and discharge requirements that may apply."
+        },
+        {
+          "title": "Customs and iCMS coordination",
+          "items": [
+            "Eligibility and document-gap review.",
+            "Customs entry and release coordination.",
+            "Follow-up on approval, perfection or discharge."
+          ],
+          "body": "We help organise the file for the clearing process, follow up on missing evidence and coordinate the exemption processing and release through customs."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "What Kenya Tradex does",
+      "paragraphs": [
+        "Exemption processing can fail when a shipment is treated as automatically duty-free without matching the importer, goods, timing and approval evidence. Our role is to make the application file coherent before submission."
+      ],
+      "items": [
+        "Assess the likely exemption route and identify eligibility gaps.",
+        "Review passports, residence evidence, invoices, transport documents and approval letters.",
+        "Coordinate customs exemption processing for approval when the file qualifies.",
+        "Separate eligibility assessment from the final decision made by NCPWD, Foreign Affairs, the National Treasury or KRA Customs and Border Control.",
+        "Follow up on exemption approval, process customs entries and secure release, and execute bonds, extensions or discharge where applicable."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Important before shipping",
+      "level": 3,
+      "paragraphs": [
+        "Do not ship a vehicle or exempt goods on the assumption that approval will be automatic. Send the available documents for an initial review so the timing, route and evidence can be assessed before avoidable costs arise.",
+        "**Approval note:** Kenya Tradex supports preparation and coordination. We do not guarantee an exemption approval or promise that every tax, levy, charge or clearance cost will be zero."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Common starting documents",
+      "paragraphs": [
+        "The exact list depends on the exemption category. These are practical starting points for a file review."
+      ],
+      "table": {
+        "head": [
+          "Exemption route",
+          "Documents to prepare",
+          "Important checks"
+        ],
+        "rows": [
+          [
+            "Returning resident",
+            "Passport and travel evidence, residence/work permit, PIN, invoice, bill of lading or airway bill, packing list, one year vehicle ownership and use evidence.",
+            "Permanent change of residence, vehicle age(not more than 8 years), category(personal use), vehicle owned for atleast 1 year and arrives in Kenya within 90 days of arrival."
+          ],
+          [
+            "NCPWD vehicle",
+            "Application letter, medical certificate, disability recommendation, NCPWD ID, driving licence or nominated-driver documents, invoice, bill of lading, tax documents and proof of payment.",
+            "Personal-use vehicle, physical verification, vehicle modification or suitability, previous exemption and current KRA/NCPWD requirements."
+          ],
+          [
+            "Pro 1B / first arrival",
+            "Pro 1B or authority document where applicable, passport, contract or status evidence, invoice, bill of lading or airway bill and packing list.",
+            "Qualifying person or institution, contract period, approved goods and applicable Fifth Schedule paragraph."
+          ],
+          [
+            "Fifth Schedule goods or project file",
+            "Approval or authority letter, project award/master list, invoice, packing list, transport documents, consignee details and exemption trail.",
+            "Goods must match the approved basis; shipment-level clearance and any security bond may still be required."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "section",
+      "title": "How exemption processing works",
+      "cards": [
+        {
+          "title": "Send the available documents",
+          "body": "Share the importer profile, cargo details, invoice, transport document and any approval, medical, residence or authority documents already available."
+        },
+        {
+          "title": "Identify the correct route",
+          "body": "We distinguish returning resident, NCPWD, Pro 1B, first-arrival, project, privileged-person or other Fifth Schedule routes before advising on the next step."
+        },
+        {
+          "title": "Close document gaps",
+          "body": "We identify missing evidence, mismatched names or quantities, timing risks and the documents that need to be obtained before submission to customs."
+        },
+        {
+          "title": "Coordinate the customs exemption",
+          "body": "The clearing process aligns the exemption approval, customs entry, release documents and any bond or approval follow-up required for the shipment."
+        },
+        {
+          "title": "Track the next obligation",
+          "body": "Where the file has a perfection, re-export, extension, cancellation or discharge condition, we help keep the closing evidence organised."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Important exemption limitations",
+      "cards": [
+        {
+          "title": "Not every charge disappears",
+          "body": "An approved exemption may cover specified taxes or duties, but levies, port charges, storage, transport, inspection or other costs can still apply. The exact treatment must be confirmed for the file."
+        },
+        {
+          "title": "Approval is authority-led",
+          "body": "NCPWD, the Ministry of Foreign Affairs, the National Treasury or KRA Customs and Border Control may have the final approval role. We can prepare and coordinate the exemption processing, but cannot replace government decision."
+        },
+        {
+          "title": "Timing and pre-clearance matter",
+          "body": "Returning-resident and first-arrival files can have shipment and arrival windows. Project and bond files can have perfection deadlines, and an exemption should not be assumed after goods have already shipped or taxes have been assessed."
+        },
+        {
+          "title": "The exemption is file-specific",
+          "body": "Eligibility usually depends on the named importer, consignee, vehicle, goods and approval basis. An approval is not transferable to another person, shipment or unrelated consignment."
+        },
+        {
+          "title": "Goods must match the approval",
+          "body": "Description, classification, quantity, value and consignee details should align with the approved exemption basis. Substituted, additional or misdescribed goods may require fresh review and may lose the intended treatment."
+        },
+        {
+          "title": "Bonds and post-clearance duties continue",
+          "body": "Some project, conditional or temporary relief files require a CB1, CB1A, CB10 or another security arrangement, followed by perfection, extension, cancellation, re-export or discharge evidence."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Customs exemption questions",
+      "cards": [
+        {
+          "title": "Can a returning resident import a vehicle duty-free?",
+          "body": "A returning resident may qualify for one personal-use vehicle if the applicable conditions are met. KRA checks residence, return, ownership and use, vehicle limits, timing and previous exemptions."
+        },
+        {
+          "title": "Can I use returning-resident and NCPWD exemption routes together?",
+          "body": "Do not assume that two routes can be combined. KRA guidance says a person cannot have more than one duty-free vehicle exemption simultaneously; the correct route must be assessed for the individual file."
+        },
+        {
+          "title": "Is Pro 1B a general duty-free certificate?",
+          "body": "No. Pro 1B is relevant to applicable diplomatic or first-arrival documentation and must match the person’s status, contract, goods and authority route."
+        },
+        {
+          "title": "Does an approved project master list clear a shipment?",
+          "body": "No. Shipment-specific documents, customs entry treatment, exemption processing and any bond perfection or release conditions still need to be handled."
+        },
+        {
+          "title": "What should I send for a first review?",
+          "body": "Send your ID or passport, importer status, invoice, bill of lading or airway bill, packing list, vehicle or goods details and any approval, medical, residence or authority documents."
+        },
+        {
+          "title": "Can Kenya Tradex guarantee approval?",
+          "body": "No. We can help assess, prepare and coordinate the file, but approval depends on the relevant authority and the evidence supporting the exemption."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Related Kenya customs services",
+      "paragraphs": [
+        "Exemption files often connect to vehicle import, customs consultancy, customs bonds and final clearance."
+      ],
+      "items": [
+        "[Vehicle and car import to Kenya](/vehicle-import-to-kenya.html) for shipping, clearance and returning-resident vehicle guidance.",
+        "[Customs consultancy in Kenya](/customs-consultancy.html) for classification, duty planning and compliance.",
+        "[KRA customs bonds](/kra-customs-bonds-cb1-cb1a-cb10-kenya.html) for CB1, CB1A, CB10 and project-goods exemption coordination.",
+        "[Customs clearance Kenya](/customs-clearance-kenya.html) for import documentation and cargo release.",
+        "[Import duty calculator](/import-duty-calculator.html) for ordinary vehicle and cargo estimates where an exemption does not apply."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Official KRA reference points",
+      "level": 3,
+      "paragraphs": [
+        "Use the current KRA guidance as the starting point for eligibility and document requirements. Rules and administrative practice can change, so confirm the applicable route before shipping or lodging an entry."
+      ],
+      "links": [
+        {
+          "label": "KRA returning-resident guidelines",
+          "href": "https://www.kra.go.ke/individual/diaspora-affairs/learn-about-kenyans-living-abroad/guidelines-for-returning-residents",
+          "external": true
+        },
+        {
+          "label": "KRA customs exemption FAQ",
+          "href": "https://www.kra.go.ke/helping-tax-payers/faqs/exemption-customs",
+          "external": true
+        },
+        {
+          "label": "KRA first-arrival and diplomatic guidance",
+          "href": "https://www.kra.go.ke/individual/diaspora-affairs/learn-about-kenyans-living-abroad/diplomatic-first-arrival-privileges",
+          "external": true
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Need help assessing a Kenya customs exemption?",
+      "paragraphs": [
+        "Send the importer profile, cargo or vehicle details and the documents you already have. Kenya Tradex will help identify the likely route and the next practical step before shipment or clearance."
+      ],
+      "links": [
+        {
+          "label": "Chat with the exemptions desk",
+          "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20please%20assess%20my%20Kenya%20customs%20exemption%20file",
+          "external": true
+        }
+      ]
+    }
+  ],
+  "whatsapp": {
+    "label": "Quote via WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20customs%20exemption%20support"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Kenya Customs Exemptions | Returning Residents, NCPWD and Pro 1B",
+      "og:description": "Customs exemption processing in Kenya for returning residents, NCPWD vehicle imports, Pro 1B and qualifying goods under the EACCMA Fifth Schedule.",
+      "og:url": "https://kenyatradex.africa/customs-exemption-processing-kenya.html",
+      "og:image": "https://kenyatradex.africa/images/customs-exemptions-hero-1200.webp",
+      "og:image:width": "1200",
+      "og:image:height": "800",
+      "og:image:alt": "Customs exemption assessment and documentation support in Kenya"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Kenya Customs Exemptions | Returning Residents, NCPWD and Pro 1B",
+      "twitter:description": "Customs exemption processing in Kenya for returning residents, NCPWD vehicle imports, Pro 1B and qualifying goods under the EACCMA Fifth Schedule.",
+      "twitter:image": "https://kenyatradex.africa/images/customs-exemptions-hero-1200.webp"
+    },
+    "meta": {},
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/customs-exemption-processing-kenya.html#service",
+        "name": "Customs Exemption Processing in Kenya",
+        "url": "https://kenyatradex.africa/customs-exemption-processing-kenya.html",
+        "image": "https://kenyatradex.africa/images/customs-exemptions-hero-1200.webp",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://kenyatradex.africa/#organization",
+          "name": "Kenya Tradex",
+          "identifier": [
+            {
+              "@type": "PropertyValue",
+              "name": "KIFWA Member Number",
+              "value": "M2294"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Customs License",
+              "value": "CAL/001526/24"
+            }
+          ]
+        },
+        "areaServed": [
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan",
+          "Tanzania"
+        ],
+        "serviceType": [
+          "Customs exemption processing",
+          "Returning resident vehicle exemption",
+          "NCPWD vehicle exemption support",
+          "Pro 1B and first-arrival exemption support",
+          "EACCMA Fifth Schedule exemption guidance"
+        ],
+        "description": "Kenya Tradex helps importers assess exemption eligibility, organise supporting documents and coordinate the customs exemption process for returning residents, persons with disabilities, Pro 1B or first-arrival shipments and qualifying goods under the Fifth Schedule of EACCMA.",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://kenyatradex.africa/customs-exemption-processing-kenya.html",
+          "reviewedBy": {
+            "@type": "Person",
+            "@id": "https://kenyatradex.africa/about.html#founder-expertise",
+            "name": "B. A. Collins",
+            "url": "https://kenyatradex.africa/about.html#founder-expertise",
+            "jobTitle": "Founder, Kenya Tradex"
+          }
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can a returning resident import a vehicle duty-free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A returning resident may qualify for one personal-use vehicle if the applicable conditions are met. KRA checks residence, return, ownership and use, vehicle limits, timing and previous exemptions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use returning-resident and NCPWD exemption routes together?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Do not assume that two routes can be combined. KRA guidance says a person cannot have more than one duty-free vehicle exemption simultaneously; the correct route must be assessed for the individual file."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Pro 1B a general duty-free certificate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Pro 1B is relevant to applicable diplomatic or first-arrival documentation and must match the person’s status, contract, goods and authority route."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does an approved project master list clear a shipment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Shipment-specific documents, customs entry treatment, exemption processing and any bond perfection or release conditions still need to be handled."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I send for a first review?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Send your ID or passport, importer status, invoice, bill of lading or airway bill, packing list, vehicle or goods details and any approval, medical, residence or authority documents."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can Kenya Tradex guarantee approval?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. We can help assess, prepare and coordinate the file, but approval depends on the relevant authority and the evidence supporting the exemption."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Customs Exemption Processing Kenya",
+            "item": "https://kenyatradex.africa/customs-exemption-processing-kenya.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.9",
+    "order": 9,
+    "image": "/images/kra-customs-bonds-hero-1200.jpg",
+    "imageTitle": "Kenya customs exemption processing for returning residents NCPWD Pro 1B and EACCMA Fifth Schedule goods"
+  }
+}

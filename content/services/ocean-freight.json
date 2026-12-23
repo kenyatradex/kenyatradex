@@ -1,130 +1,230 @@
 {
   "path": "/ocean-freight.html",
   "slug": "ocean-freight",
-  "title": "Ocean Freight from Mombasa | FCL, LCL & Sea Freight | Kenya Tradex",
+  "title": "Ocean Freight Mombasa | FCL, LCL & Sea Freight",
   "description": "Ocean freight from Mombasa for FCL, LCL, breakbulk, project cargo and transit shipments to Uganda, Rwanda, DRC and South Sudan.",
   "canonical": "https://kenyatradex.africa/ocean-freight.html",
-  "image": "/images/ocean-freight-hero.jpg",
+  "image": "/images/ocean-freight-hero.webp",
   "hero": {
-    "heading": "Ocean Freight from Mombasa | FCL, LCL & Sea Freight | Kenya Tradex",
-    "lead": "As a licensed clearing and forwarding agency based in Mombasa, Kenya, Kenya Tradex offers comprehensive ocean freight solutions tailored to your cargo needs. We partner with major shipping lines including Maersk, PIL, MSC, CMA CGM, COSCO, and Hapag-Lloyd to ensure competitive rates and reliable schedules from the Port of Mombasa — East Africa's busiest seaport.",
-    "image": "/images/ocean-freight-hero.jpg",
-    "imageAlt": "Ocean Freight from Mombasa | FCL, LCL & Sea Freight | Kenya Tradex"
+    "eyebrow": "Mombasa Ocean Freight",
+    "heading": "Ocean freight from Mombasa with customs and inland delivery support.",
+    "lead": "Kenya Tradex supports FCL, LCL consolidation and sea freight shipments moving through Mombasa with customs coordination, transit bonds, cargo release and onward delivery into Kenya and neighboring regional markets.",
+    "paragraphs": [
+      "**Updated November 8, 2026** | Published by [Kenya Tradex Logistics Team](/about.html#editorial-team)"
+    ],
+    "actions": [
+      {
+        "label": "Request an ocean freight quote",
+        "href": "#quote-form"
+      },
+      {
+        "label": "Learn more",
+        "href": "#details"
+      }
+    ],
+    "image": "/images/ocean-freight-hero.webp",
+    "imageAlt": "Container vessel and stacked cargo containers representing ocean freight from Mombasa"
   },
   "blocks": [
     {
-      "type": "list",
+      "type": "continued",
+      "paragraphs": [
+        "Licensed clearing agents",
+        "KIFWA members",
+        "East Africa coverage",
+        "24/7 tracking support",
+        "Related services: [Customs Clearance](/clearing-forwarding.html) | [Air Freight](/air-freight.html) | [Shipping from China](/shipping-from-china.html) | [Vehicle Import](/vehicle-import-to-kenya.html)"
+      ]
+    },
+    {
+      "type": "section",
       "title": "Ocean freight solutions for commercial and project cargo",
-      "body": "As a licensed clearing and forwarding agency based in Mombasa, Kenya, Kenya Tradex offers comprehensive ocean freight solutions tailored to your cargo needs. We partner with major shipping lines including Maersk, PIL, MSC, CMA CGM, COSCO, and Hapag-Lloyd to ensure competitive rates and reliable schedules from the Port of Mombasa — East Africa's busiest seaport.",
-      "items": [
-        "FCL (Full Container Load) – 20ft, 40ft, 40HC containers for larger shipments",
-        "LCL (Less than Container Load) Consolidation – Combine smaller shipments to save costs",
-        "Breakbulk & Project Cargo – Oversized and heavy lift handling",
-        "Real-time Container Tracking – End-to-end visibility from port to delivery",
-        "Customs Clearance & Documentation – Seamless KRA compliance and bond management",
-        "Transit Bonds – For landlocked East African countries (Uganda, Rwanda, Burundi, Democratic Republic of the Congo, South Sudan)",
-        "Door-to-Door Delivery – Across Kenya, Uganda, Rwanda, Burundi, Democratic Republic of the Congo and South Sudan"
+      "id": "details",
+      "paragraphs": [
+        "Kenya Tradex coordinates sea freight through Mombasa with customs and inland delivery planning. Shipping options may include **Maersk, PIL, MSC, CMA CGM, COSCO and Hapag-Lloyd**, subject to the lane, sailing, equipment and cargo acceptance; these are carrier booking options, not a claim of formal partnership. For a comparable quote, share packed volume, gross weight, package dimensions, cargo type, origin, destination and Incoterms, with origin and destination charges itemised."
+      ],
+      "cards": [
+        {
+          "title": "FCL",
+          "body": "Full container load"
+        },
+        {
+          "title": "LCL",
+          "body": "Less than container load"
+        },
+        {
+          "title": "Transit",
+          "body": "Bond coordination"
+        },
+        {
+          "title": "Regional",
+          "body": "Inland delivery"
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "continued",
+      "items": [
+        "**FCL (Full Container Load)** – Exclusive use of a 20ft, 40ft or 40HC container, subject to payload, door dimensions, packing and equipment availability; the container need not be full.",
+        "**LCL (Less than Container Load)** – Shared space priced using volume and weight under the quoted weight-or-measure basis, with minimum freight and handling charges.",
+        "**Breakbulk & Project Cargo** – Oversized and heavy lift handling",
+        "**Container updates** – Carrier and terminal milestones, subject to source availability.",
+        "**Customs clearance and documentation** – Coordinate KRA entry and release separately from shipping-line delivery orders and terminal or CFS release.",
+        "**Transit Bonds** – For landlocked East African countries (Uganda, Rwanda, Burundi, Democratic Republic of the Congo, South Sudan)",
+        "**Door-to-Door Delivery** – Across Kenya, Uganda, Rwanda, Burundi, Democratic Republic of the Congo and South Sudan"
+      ]
+    },
+    {
+      "type": "continued",
+      "paragraphs": [
+        "Maersk",
+        "PIL",
+        "MSC",
+        "CMA CGM",
+        "COSCO",
+        "Hapag-Lloyd"
+      ]
+    },
+    {
+      "type": "section",
       "title": "LCL Consolidation: Cost-effective shipping for smaller cargo",
-      "body": "If your cargo volume is under 15 cubic meters, Less than Container Load (LCL) consolidation allows you to share container space with other shipments. You pay only for the space you use — ideal for samples, smaller orders, or testing new markets.",
-      "items": [
-        "Small Businesses & Startups: Test new markets without full container commitment.",
-        "Sample or trial orders: Useful for businesses testing products or new markets.",
-        "Multi-supplier cargo: Practical when goods from different suppliers need to move in one shared freight flow.",
-        "Cost-sensitive shipments: Helps avoid full-container costs for lighter or lower-volume cargo.",
-        "E-commerce fulfillment: Regular smaller shipments to international customers.",
-        "Step 1: Share your cargo details, dimensions, weight and destination.",
-        "Step 2: Shipments are grouped into shared container space based on route.",
-        "Step 3: Documentation and customs processing are coordinated.",
-        "Step 4: Cargo is loaded and moved through the sea freight route.",
-        "Step 5: Cargo is deconsolidated and prepared for onward delivery."
+      "id": "lcl-consolidation",
+      "paragraphs": [
+        "LCL combines smaller consignments in shared container space. Compare the total cost with FCL using both packed volume in cubic metres (CBM) and gross weight: LCL is commonly charged on the greater of CBM or metric tonnes under the quoted weight-or-measure basis, subject to minimums. There is no universal 15-CBM break-even point. Confirm origin handling, consolidation, ocean freight, destination deconsolidation/CFS handling, documentation, customs clearance, taxes and delivery; a low sea-freight rate is not the landed cost. See the [1-CBM China-to-Kenya cost guide](/shipping-cost-from-china-to-kenya-1-cbm.html) for the cost categories to compare."
+      ],
+      "cards": [
+        {
+          "title": "W/M",
+          "body": "Weight or measure"
+        },
+        {
+          "title": "Flexible",
+          "body": "Shipment Sizes"
+        },
+        {
+          "title": "By lane",
+          "body": "Consolidation schedule"
+        },
+        {
+          "title": "Global",
+          "body": "Destinations"
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
+      "title": "When LCL consolidation makes sense",
+      "level": 3,
+      "items": [
+        "**Small Businesses & Startups:** Test new markets without full container commitment.",
+        "**Sample or trial orders:** Useful for businesses testing products or new markets.",
+        "**Multi-supplier cargo:** Practical when goods from different suppliers need to move in one shared freight flow.",
+        "**Cost-sensitive shipments:** Compare all-in LCL and FCL totals, including minimums, destination charges and the handling needs of dense, fragile or non-stackable cargo.",
+        "**E-commerce fulfillment:** Regular smaller shipments to international customers."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "How LCL consolidation works",
+      "level": 3,
+      "items": [
+        "**Step 1:** Share your cargo details, dimensions, weight and destination.",
+        "**Step 2:** Shipments are grouped into shared container space based on route.",
+        "**Step 3:** Documentation and customs processing are coordinated.",
+        "**Step 4:** Cargo is loaded and moved through the sea freight route.",
+        "**Step 5:** Cargo is deconsolidated and prepared for onward delivery."
+      ]
+    },
+    {
+      "type": "section",
       "title": "Global & Regional Destinations",
-      "body": "From Mombasa port, we ship to major global hubs and provide seamless transit to landlocked East African nations:",
+      "paragraphs": [
+        "Routing through Mombasa can connect with the following markets, subject to available sailings and destination requirements. For outbound cargo, review [export documents and vessel cut-off planning](/export-cargo-from-kenya.html) before booking:"
+      ],
       "items": [
-        "Asia: China (Shanghai, Ningbo, Guangzhou), India (Mumbai, Chennai), United Arab Emirates (Dubai, Jebel Ali), Singapore",
-        "Europe: Rotterdam (Netherlands), Hamburg (Germany), Antwerp (Belgium), Felixstowe (United Kingdom)",
-        "Americas: New York, Houston, Long Beach (USA), Santos (Brazil)",
-        "East Africa (via transit bond): Uganda (Kampala), Rwanda (Kigali), Burundi (Bujumbura), Democratic Republic of the Congo (Goma, Bukavu, Lubumbashi), South Sudan (Juba)"
+        "**Asia:** China (Shanghai, Ningbo, Guangzhou), India (Mumbai, Chennai), United Arab Emirates (Dubai, Jebel Ali), Singapore",
+        "**Europe:** Rotterdam (Netherlands), Hamburg (Germany), Antwerp (Belgium), Felixstowe (United Kingdom)",
+        "**Americas:** New York, Houston, Long Beach (USA), Santos (Brazil)",
+        "**East Africa (via transit bond):** Uganda (Kampala), Rwanda (Kigali), Burundi (Bujumbura), Democratic Republic of the Congo (Goma, Bukavu, Lubumbashi), South Sudan (Juba)"
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "How the ocean freight process works",
       "items": [
-        "Step 1: Request a quote with cargo details and destination",
-        "Step 2: We book space with shipping line and provide sailing schedule",
-        "Step 3: Customs clearance and documentation at Mombasa port",
-        "Step 4: Cargo release and door-to-door delivery or transit bonding",
-        "Step 5: Real-time tracking until final delivery"
+        "**Step 1:** Request a quote with cargo details and destination",
+        "**Step 2:** We book space with shipping line and provide sailing schedule",
+        "**Step 3:** Customs clearance and documentation at Mombasa port",
+        "**Step 4:** Cargo release and door-to-door delivery or transit bonding",
+        "**Step 5:** Check carrier milestones and arrange delivery, unpacking and empty-container return within the shipping line's agreed free time."
       ]
     },
     {
-      "type": "list",
+      "type": "continued",
+      "paragraphs": [
+        "Separate shipping-line container time from port storage. For a combined demurrage-and-detention booking, count from discharge to empty-container return under the confirmed carrier terms. Kenya Tradex's indicative **standard dry-container planning examples** are 9 calendar days for Kenya, 28 for Uganda/Tanzania and 35 for Rwanda/Burundi/South Sudan/DRC; these are conservative planning examples, not published carrier entitlements. Carrier, equipment and booking terms control; reefers and special equipment vary. [Check current carrier terms](https://www.maersk.com/local-information/imea/kenya/import). Separately, KPA import-container storage allows 5 consecutive free days for domestic cargo and 15 for transit cargo, subject to the applicable tariff category and start date. CFS storage has its own terms. Compare taxes separately using our [cargo import duty and tax calculator](/import-duty-calculator.html)."
+      ],
+      "id": "container-free-time"
+    },
+    {
+      "type": "section",
       "title": "Ocean freight questions",
-      "items": [
-        "What ocean freight services does Kenya Tradex provide? \nKenya Tradex supports full container load (FCL), less than container load (LCL) consolidation, customs clearance, transit bonds, and inland delivery coordination for cargo moving through Mombasa port.",
-        "Do you handle cargo moving beyond Kenya to landlocked countries? \nYes. Kenya Tradex supports cargo moving from Mombasa into Uganda, Rwanda, Burundi, the Democratic Republic of the Congo and South Sudan using transit bonds for seamless customs clearance at borders.",
-        "Which shipping lines do you partner with? \nWe partner with major shipping lines including Maersk, PIL, MSC, CMA CGM, COSCO, and Hapag-Lloyd to offer competitive rates and reliable schedules from Mombasa port.",
-        "Do you offer real-time tracking for ocean freight shipments? \nYes. Kenya Tradex provides real-time container tracking with end-to-end visibility from port of origin to final delivery destination.",
-        "What is LCL consolidation and when should I use it? \nLCL (Less than Container Load) consolidation combines smaller shipments into shared container space. It's ideal when your cargo volume is under 15 cubic meters and doesn't justify a full container. You pay only for the space you use — cost-effective for samples, smaller orders, and testing new markets.",
-        "What's the difference between FCL and LCL? \nFCL (Full Container Load) gives you exclusive use of a 20ft or 40ft container — faster and safer for large shipments. LCL shares container space with other cargo — more economical for shipments under 15 CBM. Kenya Tradex offers both options from Mombasa port."
-      ]
-    },
-    {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "When LCL consolidation makes sense",
-        "What ocean freight services does Kenya Tradex provide? Kenya Tradex supports full container load (FCL), less than container load (LCL) consolidation, customs clearance, transit bonds, and inland delivery coordination for cargo moving through Mombasa port.",
-        "Do you handle cargo moving beyond Kenya to landlocked countries? Yes. Kenya Tradex supports cargo moving from Mombasa into Uganda, Rwanda, Burundi, the Democratic Republic of the Congo and South Sudan using transit bonds for seamless customs clearance at borders.",
-        "Which shipping lines do you partner with? We partner with major shipping lines including Maersk, PIL, MSC, CMA CGM, COSCO, and Hapag-Lloyd to offer competitive rates and reliable schedules from Mombasa port.",
-        "Do you offer real-time tracking for ocean freight shipments? Yes. Kenya Tradex provides real-time container tracking with end-to-end visibility from port of origin to final delivery destination.",
-        "What is LCL consolidation and when should I use it? LCL (Less than Container Load) consolidation combines smaller shipments into shared container space. It's ideal when your cargo volume is under 15 cubic meters and doesn't justify a full container. You pay only for the space you use — cost-effective for samples, smaller orders, and testing new markets.",
-        "What's the difference between FCL and LCL? FCL (Full Container Load) gives you exclusive use of a 20ft or 40ft container — faster and safer for large shipments. LCL shares container space with other cargo — more economical for shipments under 15 CBM. Kenya Tradex offers both options from Mombasa port.",
-        "Request an ocean freight quote",
-        "Share the shipment details and our team will review the most suitable support for your cargo.",
-        "BP Plaza, 3rd Floor, Umoja Rd, Mombasa"
+      "id": "faq",
+      "faq": [
+        {
+          "question": "What ocean freight services does Kenya Tradex provide?",
+          "answer": "Kenya Tradex supports full container load (FCL), less than container load (LCL) consolidation, customs clearance, transit bonds, and inland delivery coordination for cargo moving through Mombasa port."
+        },
+        {
+          "question": "Do you handle cargo moving beyond Kenya to landlocked countries?",
+          "answer": "Yes. Kenya Tradex coordinates Mombasa cargo movements to Uganda, Rwanda, Burundi, DRC and South Sudan, with transit bond, route and destination customs requirements checked for each shipment."
+        },
+        {
+          "question": "Which shipping line options can you check?",
+          "answer": "Options may include Maersk, PIL, MSC, CMA CGM, COSCO and Hapag-Lloyd, subject to route, sailing, equipment and cargo acceptance. This does not imply a formal carrier partnership."
+        },
+        {
+          "question": "How are ocean freight shipments tracked?",
+          "answer": "We use available carrier and terminal milestones for shipment updates. Update frequency varies; this is not a guarantee of continuous real-time visibility."
+        },
+        {
+          "question": "What is LCL consolidation and when should I use it?",
+          "answer": "LCL shares container space with other consignments. Compare packed CBM and gross weight under the quote's weight-or-measure rule, minimum freight, handling and destination costs before choosing it over FCL."
+        },
+        {
+          "question": "What's the difference between FCL and LCL?",
+          "answer": "FCL gives exclusive use of a container; LCL shares space and adds consolidation and deconsolidation steps. Compare all-in costs, cargo protection, payload and timing rather than using a fixed volume threshold."
+        }
       ]
     }
   ],
-  "faq": [
+  "sidebar": [
     {
-      "question": "What ocean freight services does Kenya Tradex provide?",
-      "answer": "Kenya Tradex supports full container load (FCL), less than container load (LCL) consolidation, customs clearance, transit bonds, and inland delivery coordination for cargo moving through Mombasa port."
+      "type": "section",
+      "title": "Request an ocean freight quote",
+      "level": 3,
+      "id": "quote-form",
+      "paragraphs": [
+        "Share the shipment details and our team will review the most suitable support for your cargo."
+      ]
     },
     {
-      "question": "Do you handle cargo moving beyond Kenya to landlocked countries?",
-      "answer": "Yes. Kenya Tradex supports cargo moving from Mombasa into Uganda, Rwanda, Burundi, the Democratic Republic of the Congo, South Sudan, and Tanzania using transit bonds for seamless customs clearance at borders."
-    },
-    {
-      "question": "Which shipping lines do you partner with?",
-      "answer": "Kenya Tradex partners with major shipping lines including Maersk, PIL, MSC, CMA CGM, COSCO, and Hapag-Lloyd to offer competitive rates and reliable schedules from Mombasa port."
-    },
-    {
-      "question": "Do you offer real-time tracking for ocean freight shipments?",
-      "answer": "Yes. Kenya Tradex provides real-time container tracking with end-to-end visibility from port of origin to final delivery destination."
-    },
-    {
-      "question": "What is LCL consolidation and when should I use it?",
-      "answer": "LCL (Less than Container Load) consolidation combines smaller shipments into shared container space. It's ideal when your cargo volume is under 15 cubic meters and doesn't justify a full container. You pay only for the space you use — cost-effective for samples, smaller orders, and testing new markets."
-    },
-    {
-      "question": "What's the difference between FCL and LCL?",
-      "answer": "FCL (Full Container Load) gives you exclusive use of a 20ft or 40ft container — faster and safer for large shipments. LCL shares container space with other cargo — more economical for shipments under 15 CBM. Kenya Tradex offers both options from Mombasa port."
+      "type": "section",
+      "title": "Contact Kenya Tradex",
+      "level": 3,
+      "paragraphs": [
+        "[+254 721 596 259](tel:+254721596259)",
+        "[+254 786 850 801 (WhatsApp)](https://wa.me/254786850801)",
+        "[info@kenyatradex.africa](mailto:info@kenyatradex.africa)",
+        "[BP Plaza, 3rd Floor, Umoja Rd, Mombasa](https://maps.app.goo.gl/FgwAR5uw3TTwHLpTA)"
+      ]
     }
   ],
   "form": {
-    "id": "ocean-freight-form",
-    "pageName": "Ocean Freight from Mombasa Inquiry",
-    "title": "Request Kenya Tradex support",
-    "intro": "Share the cargo file basics and Kenya Tradex will respond with the next practical step.",
+    "id": "ocean-form",
+    "pageName": "Ocean Freight Inquiry",
+    "title": "Request an ocean freight quote",
+    "intro": "Share the shipment details and our team will review the most suitable support for your cargo.",
     "submitLabel": "Send quote request",
     "successMessage": "Request received. Kenya Tradex will respond shortly.",
     "fields": [
@@ -149,12 +249,213 @@
         "placeholder": "(254) ___ ___ ___"
       },
       {
+        "name": "shipment_type",
+        "label": "Shipment type",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Shipment type *",
+          "FCL - Full Container Load",
+          "LCL - Less than Container Load (Consolidation)",
+          "Breakbulk / Project Cargo",
+          "Not sure yet"
+        ]
+      },
+      {
+        "name": "destination",
+        "label": "Destination market",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Destination market *",
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan",
+          "Tanzania",
+          "Other"
+        ]
+      },
+      {
         "name": "message",
         "label": "Cargo details",
         "type": "textarea",
-        "placeholder": "Cargo details: type, volume, origin, destination, timing and any document or border requirements. *",
+        "placeholder": "Cargo details: type, volume (CBM), weight (kg), origin, destination, preferred shipping timeline and any special handling needs. For LCL consolidation, please specify approximate volume. *",
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "Quote via WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20an%20ocean%20freight%20quote%20from%20Mombasa"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Ocean Freight Mombasa | FCL, LCL & Sea Freight",
+      "og:description": "Ocean freight from Mombasa for FCL, LCL, breakbulk, project cargo and transit shipments to Uganda, Rwanda, DRC and South Sudan.",
+      "og:url": "https://kenyatradex.africa/ocean-freight.html",
+      "og:image": "/images/ocean-freight-hero.webp",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:locale": "en_KE"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Ocean Freight Mombasa | FCL, LCL & Sea Freight",
+      "twitter:description": "Ocean freight from Mombasa for FCL, LCL, breakbulk, project cargo and transit shipments to Uganda, Rwanda, DRC and South Sudan."
+    },
+    "meta": {
+      "author": "Kenya Tradex",
+      "geo.region": "KE",
+      "geo.placename": "Mombasa, Kenya",
+      "geo.position": "-4.0435;39.6682",
+      "ICBM": "-4.0435, 39.6682"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://kenyatradex.africa/#organization",
+        "name": "Kenya Tradex",
+        "url": "https://kenyatradex.africa/",
+        "logo": "/images/kenya-tradex-logo.png",
+        "email": "info@kenyatradex.africa",
+        "telephone": "+254721596259",
+        "hasMap": "https://maps.app.goo.gl/FgwAR5uw3TTwHLpTA",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/ocean-freight.html#service",
+        "name": "Ocean Freight Services from Mombasa",
+        "provider": {
+          "@id": "https://kenyatradex.africa/#organization"
+        },
+        "serviceType": [
+          "Ocean freight",
+          "Sea freight",
+          "Full container load",
+          "Less than container load",
+          "LCL consolidation",
+          "Customs clearance",
+          "Inland delivery support",
+          "Transit bonds"
+        ],
+        "areaServed": [
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan",
+          "Tanzania"
+        ],
+        "description": "Kenya Tradex supports FCL, LCL consolidation and sea freight shipments moving through Mombasa with customs coordination, transit bonds, cargo release and onward delivery into Kenya and neighboring regional markets."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What ocean freight services does Kenya Tradex provide?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kenya Tradex supports full container load (FCL), less than container load (LCL) consolidation, customs clearance, transit bonds, and inland delivery coordination for cargo moving through Mombasa port."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you handle cargo moving beyond Kenya to landlocked countries?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Kenya Tradex coordinates Mombasa cargo movements to Uganda, Rwanda, Burundi, DRC and South Sudan, with transit bond, route and destination customs requirements checked for each shipment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which shipping line options can you check?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Options may include Maersk, PIL, MSC, CMA CGM, COSCO and Hapag-Lloyd, subject to route, sailing, equipment and cargo acceptance. This does not imply a formal carrier partnership."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are ocean freight shipments tracked?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We use available carrier and terminal milestones for shipment updates. Update frequency varies; this is not a guarantee of continuous real-time visibility."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is LCL consolidation and when should I use it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "LCL shares container space with other consignments. Compare packed CBM and gross weight under the quote's weight-or-measure rule, minimum freight, handling and destination costs before choosing it over FCL."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What's the difference between FCL and LCL?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FCL gives exclusive use of a container; LCL shares space and adds consolidation and deconsolidation steps. Compare all-in costs, cargo protection, payload and timing rather than using a fixed volume threshold."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Ocean Freight",
+            "item": "https://kenyatradex.africa/ocean-freight.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.9",
+    "order": 2
   }
 }

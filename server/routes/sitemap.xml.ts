@@ -1,5 +1,5 @@
-import { existsSync, readFileSync, readdirSync } from "node:fs";
-import { basename, join } from "node:path";
+import { queryCollection } from "@nuxt/content/server";
+import type { H3Event } from "h3";
 import { joinURL } from "ufo";
 
 const defaultLastmod = "2026-04-20";
@@ -9,6 +9,7 @@ type SitemapMeta = {
   lastmod?: string;
   changefreq?: string;
   priority?: string | number;
+  image?: string;
   imageTitle?: string;
   order?: number;
 };
@@ -38,76 +39,48 @@ function absoluteAsset(siteUrl: string, path?: string) {
   return joinURL(siteUrl, path);
 }
 
-function pathFromCanonical(canonical?: string) {
-  if (!canonical) return undefined;
+function pathOf(address?: string) {
+  if (!address) return undefined;
   try {
-    return new URL(canonical).pathname;
+    return new URL(address).pathname;
   } catch {
     return undefined;
   }
 }
 
-function contentPath(
-  collection: SitemapRecord["collection"],
-  slug: string,
-  record: { canonical?: string; route?: { path?: string } },
-) {
-  if (record.route?.path) return record.route.path;
-  const canonicalPath = pathFromCanonical(record.canonical);
-  if (canonicalPath) return canonicalPath;
-  if (collection === "blog") return `/blog/${slug}.html`;
-  if (collection === "downloads") return `/downloads/${slug}.html`;
-  return slug === "home" ? "/" : `/${slug}.html`;
-}
-
-function readJsonRecords(dir: string, collection: "pages" | "services" | "downloads"): SitemapRecord[] {
-  const root = join(process.cwd(), dir);
-  if (!existsSync(root)) return [];
-  return readdirSync(root)
-    .filter((file) => file.endsWith(".json"))
-    .map((file) => {
-      const slug = basename(file, ".json");
-      const record = JSON.parse(readFileSync(join(root, file), "utf8"));
-      return {
-        path: contentPath(collection, slug, record),
-        title: record.title,
-        image: record.hero?.image || record.image,
-        updated: record.updated || record.hero?.updated,
-        sitemap: record.sitemap,
-        collection,
-      };
-    });
-}
-
-function parseFrontMatter(body: string) {
-  const frontMatter = body.match(/^---\n([\s\S]*?)\n---/)?.[1] || "";
-  const field = (name: string) => frontMatter.match(new RegExp(`^${name}:\\s*["']?([^"'\\n]+)["']?`, "m"))?.[1];
-  return {
-    title: field("title"),
-    image: field("image"),
-    date: field("date"),
-    updated: field("updated"),
-    canonical: field("canonical"),
-  };
-}
-
-function readBlogRecords(): SitemapRecord[] {
-  const root = join(process.cwd(), "content/blog");
-  if (!existsSync(root)) return [];
-  return readdirSync(root)
-    .filter((file) => file.endsWith(".md"))
-    .map((file) => {
-      const slug = basename(file, ".md");
-      const record = parseFrontMatter(readFileSync(join(root, file), "utf8"));
-      return {
-        path: contentPath("blog", slug, record),
-        title: record.title,
-        image: record.image,
-        date: record.date,
-        updated: record.updated,
-        collection: "blog",
-      };
-    });
+/** From the built-in content database: the content folder itself isn't there in the published container. */
+async function readRecords(event: H3Event): Promise<SitemapRecord[]> {
+  const [pages, services, downloads, blog] = await Promise.all([
+    queryCollection(event, "pages").all(),
+    queryCollection(event, "services").all(),
+    queryCollection(event, "downloads").all(),
+    queryCollection(event, "blog").all(),
+  ]);
+  const editable = (records: typeof pages | typeof services | typeof downloads, collection: SitemapRecord["collection"]) =>
+    records.map((record) => ({
+      path:
+        record.route?.path ||
+        pathOf(record.canonical) ||
+        (collection === "downloads" ? `/downloads/${record.slug}.html` : record.slug === "home" ? "/" : `/${record.slug}.html`),
+      title: record.title,
+      image: record.hero?.image || record.image,
+      sitemap: record.sitemap,
+      collection,
+    }));
+  return [
+    ...editable(pages, "pages"),
+    ...editable(services, "services"),
+    ...editable(downloads, "downloads"),
+    ...blog.map((record) => ({
+      path: pathOf(record.canonical) || record.path,
+      title: record.title,
+      image: record.image,
+      date: record.date,
+      updated: record.updated,
+      sitemap: record.sitemap,
+      collection: "blog" as const,
+    })),
+  ];
 }
 
 function defaultPriority(record: SitemapRecord) {
@@ -131,7 +104,7 @@ function urlEntry(siteUrl: string, record: SitemapRecord) {
       ? "weekly"
       : "monthly");
   const lastmod = record.sitemap?.lastmod || record.updated || record.date || defaultLastmod;
-  const image = absoluteAsset(siteUrl, record.image);
+  const image = absoluteAsset(siteUrl, record.sitemap ? record.sitemap.image : record.image);
   const imageBlock = image
     ? `
     <image:image>
@@ -148,17 +121,12 @@ function urlEntry(siteUrl: string, record: SitemapRecord) {
   </url>`;
 }
 
-export default defineEventHandler((event) => {
+export default defineEventHandler(async (event) => {
   setHeader(event, "content-type", "application/xml; charset=utf-8");
   const siteUrl = getSiteUrl(event);
 
   const seen = new Set<string>();
-  const records = [
-    ...readJsonRecords("content/pages", "pages"),
-    ...readJsonRecords("content/services", "services"),
-    ...readJsonRecords("content/downloads", "downloads"),
-    ...readBlogRecords(),
-  ]
+  const records = (await readRecords(event))
     .filter(includeInSitemap)
     .filter((record) => {
       if (seen.has(record.path)) return false;

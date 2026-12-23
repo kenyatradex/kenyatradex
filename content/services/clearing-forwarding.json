@@ -1,165 +1,237 @@
 {
   "path": "/clearing-forwarding.html",
   "slug": "clearing-forwarding",
-  "title": "Clearing & Forwarding in Mombasa | Customs Clearance | Kenya Tradex",
+  "title": "Clearing & Forwarding Mombasa | Kenya Tradex",
   "description": "Clearing and forwarding in Mombasa and Nairobi for customs clearance, transit cargo, import documents and cargo release.",
   "canonical": "https://kenyatradex.africa/clearing-forwarding.html",
-  "image": "/images/clearing-forwarding-hero-1200.jpg",
+  "image": "/images/clearing-forwarding-hero-1200.webp",
   "hero": {
-    "heading": "Clearing & Forwarding in Mombasa | Customs Clearance | Kenya Tradex",
-    "lead": "Clearing and Forwarding (often referred to as freight forwarding and customs clearing) is the logistics process of managing goods as they move across international borders, from point of origin to final destination. It combines two essential pillars:",
-    "image": "/images/clearing-forwarding-hero-1200.jpg",
-    "imageAlt": "Clearing & Forwarding in Mombasa | Customs Clearance | Kenya Tradex"
+    "eyebrow": "Licensed Clearing & Forwarding Agents",
+    "heading": "Clearing and forwarding in Mombasa and Nairobi for import, export and transit cargo.",
+    "lead": "Kenya Tradex provides clearing and forwarding services for cargo moving through Mombasa and Nairobi, including customs clearance, KRA compliance, import and export documentation, transit bond coordination, cargo release and onward delivery across East and Central Africa.",
+    "paragraphs": [
+      "**Updated November 8, 2026** | Published by [Kenya Tradex Customs Team](/about.html#editorial-team)"
+    ],
+    "actions": [
+      {
+        "label": "Request a clearing quote",
+        "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20clearing%20and%20forwarding%20support",
+        "external": true
+      },
+      {
+        "label": "Learn more",
+        "href": "#details"
+      }
+    ],
+    "image": "/images/clearing-forwarding-hero-1200.webp",
+    "imageAlt": "Licensed clearing and forwarding services at Mombasa port and Nairobi, Kenya"
   },
   "blocks": [
     {
-      "type": "list",
-      "title": "What is clearing and forwarding?",
-      "body": "Clearing and Forwarding (often referred to as freight forwarding and customs clearing) is the logistics process of managing goods as they move across international borders, from point of origin to final destination. It combines two essential pillars:",
+      "type": "continued",
       "paragraphs": [
-        "Arranging transport (sea, air, road, rail), booking cargo space, warehousing, consolidating shipments, tracking, and managing key documents like Bill of Lading or Airway Bill.",
-        "Preparing customs declarations, calculating duties & taxes, securing permits, ensuring compliance with import/export regulations, inspecting goods, and obtaining release from customs hold.",
-        "Together, clearing and forwarding ensure international shipments move legally, safely, and efficiently — from the foreign supplier to your warehouse or job site."
+        "Licensed clearing agents",
+        "KIFWA members",
+        "KRA compliant",
+        "23+ years expertise",
+        "Related services: [Ocean Freight](/ocean-freight.html) | [Air Freight](/air-freight.html) | [Customs Consultancy](/customs-consultancy.html) | [Shipping from China](/shipping-from-china.html) | [Mombasa Customs Clearance](/mombasa-customs-clearance.html) | [Nairobi ICD Clearance](/nairobi-icd-customs-clearance.html) | [JKIA Air Cargo Clearance](/jkia-air-cargo-clearance.html) | [Customs Bonded Warehouse](/customs-bonded-warehouse-kenya.html) | [Mombasa Customs Guide](/blog/how-to-clear-customs-at-mombasa-port.html)"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "What is clearing and forwarding?",
+      "id": "details",
+      "paragraphs": [
+        "**Clearing and Forwarding** (often referred to as freight forwarding and customs clearing) is the logistics process of managing goods as they move across international borders, from point of origin to final destination. It combines two essential pillars:"
+      ],
+      "cards": [
+        {
+          "title": "Forwarding (Movement)",
+          "body": "Arranging transport (sea, air, road, rail), booking cargo space, warehousing, consolidating shipments, tracking, and managing key documents like Bill of Lading or Airway Bill.\nFocus: physical coordination & carrier management"
+        },
+        {
+          "title": "Clearing (Customs)",
+          "body": "Preparing customs declarations, reviewing duties and taxes, checking permit requirements and coordinating inspections by customs or other agencies before customs release.\nFocus: legal compliance & border release"
+        }
+      ]
+    },
+    {
+      "type": "continued",
+      "paragraphs": [
+        "Together, clearing and forwarding connect customs requirements with transport planning from the supplier to your warehouse or job site. For a customs-only file, see [customs clearance in Kenya](/customs-clearance-kenya.html); this page covers the combined clearance and forwarding service."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Licensed clearing and forwarding support for cargo moving through Kenya",
+      "paragraphs": [
+        "Kenya Tradex combines customs documentation and cargo movement planning through Mombasa and Nairobi. We review entries, permits, duty requirements and release instructions against the applicable **KRA** and **East African Community customs procedures**. Clearance remains subject to authority review, inspection and payment; no agent can guarantee every compliance outcome or release time."
+      ],
+      "cards": [
+        {
+          "title": "23+",
+          "body": "Years Expertise"
+        },
+        {
+          "title": "Planned",
+          "body": "Clearance milestones"
+        },
+        {
+          "title": "6",
+          "body": "Countries Served"
+        },
+        {
+          "title": "KRA",
+          "body": "Compliance support"
+        }
+      ]
+    },
+    {
+      "type": "continued",
+      "items": [
+        "**Customs clearance:** Entry, document and agency coordination for import, export and transit shipments, subject to KRA assessment and release.",
+        "**Import and export documentation:** Support for Import Declaration Form (IDF), Certificate of Origin, Form C, and related paperwork required to process cargo through customs.",
+        "**KRA customs bond support:** Confirm the bond purpose, security, validity and discharge evidence against the approved customs procedure.",
+        "**Transit bond support:** Plan Mombasa-origin cargo primarily on the Northern Corridor; any Tanzania/Central Corridor routing needs a separate gateway and border review.",
+        "**Duty and tax processing support:** Review classification, valuation and entry requirements. Written import planning uses IDF at 2.5% of CIF and RDL at 2% of CIF where applicable, subject to exemptions and assessment.",
+        "**Post-clearance audit support:** Assistance with KRA audits and compliance reviews.",
+        "**Cargo release coordination:** Support for the steps required before cargo can move to final delivery or onward transport."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Documents and customs requirements often involved",
+      "paragraphs": [
+        "The exact documentation depends on the cargo type, route and regulatory requirements, but clearing and forwarding commonly involves careful handling of shipment records, customs entries and supporting trade documents:"
       ],
       "items": [
-        "Forwarding (Movement): Arranging transport (sea, air, road, rail), booking cargo space, warehousing, consolidating shipments, tracking, and managing key documents like Bill of Lading or Airway Bill.",
-        "Clearing (Customs): Preparing customs declarations, calculating duties & taxes, securing permits, ensuring compliance with import/export regulations, inspecting goods, and obtaining release from customs hold."
+        "**Import Declaration Form (IDF):** Check applicability and complete the required import declaration before entry processing; exempt procedures may differ.",
+        "**Bill of Lading / Airway Bill:** Transport documents depending on the cargo mode (sea or air freight).",
+        "**Commercial Invoice and Packing List:** Basic shipment documents used during customs processing and cargo verification.",
+        "**Certificate of Origin:** Required for EAC preferential duty rates under rules of origin.",
+        "**Customs entry:** The electronic declaration must use the correct procedure, HS code, value and supporting documents for the shipment.",
+        "**Transit documentation:** Bond-related paperwork for cargo moving onward to regional destinations outside Kenya."
       ]
     },
     {
-      "type": "list",
-      "title": "Licensed clearing and forwarding support for cargo moving through Kenya",
-      "body": "With 23+ years of customs and logistics expertise as a licensed clearing and forwarding agency, Kenya Tradex supports cargo moving through Mombasa and Nairobi. We help businesses prepare the documentation, customs processing and cargo release steps needed for import, export and transit shipments, with full KRA (Kenya Revenue Authority) compliance and adherence to East African Community (EAC) customs procedures .",
-      "items": [
-        "Customs clearance: Coordination for import, export and transit shipments moving through Mombasa port, Nairobi and related cargo points with full KRA compliance.",
-        "Import and export documentation: Support for Import Declaration Form (IDF), Certificate of Origin, Form C, and related paperwork required to process cargo through customs.",
-        "KRA customs bond registration and management: Full compliance with Kenya Revenue Authority bond requirements.",
-        "Transit bond support: Cargo planning for goods moving beyond Kenya into Uganda, Rwanda, Burundi, the Democratic Republic of the Congo and South Sudan via the Northern and Central Corridors.",
-        "Duty and tax processing support: Coordination linked to customs entries, valuation requirements and cargo release procedures.",
-        "Post-clearance audit support: Assistance with KRA audits and compliance reviews.",
-        "Cargo release coordination: Support for the steps required before cargo can move to final delivery or onward transport."
+      "type": "continued",
+      "paragraphs": [
+        "Before clearance begins, importers can [estimate import duty before clearance](/import-duty-calculator.html) using the cargo or vehicle estimate that matches the shipment."
       ]
     },
     {
-      "type": "list",
-      "title": "Documents and customs requirements often involved",
-      "body": "The exact documentation depends on the cargo type, route and regulatory requirements, but clearing and forwarding commonly involves careful handling of shipment records, customs entries and supporting trade documents:",
-      "items": [
-        "Import Declaration Form (IDF): Required for all imports into Kenya for customs processing and duty assessment.",
-        "Bill of Lading / Airway Bill: Transport documents depending on the cargo mode (sea or air freight).",
-        "Commercial Invoice and Packing List: Basic shipment documents used during customs processing and cargo verification.",
-        "Certificate of Origin: Required for EAC preferential duty rates under rules of origin.",
-        "Form C (Customs Entry): The primary customs declaration document for imports into Kenya.",
-        "Transit documentation: Bond-related paperwork for cargo moving onward to regional destinations outside Kenya."
-      ]
-    },
-    {
-      "type": "list",
+      "type": "section",
       "title": "Regional destinations supported through transit coordination",
-      "body": "Kenya Tradex supports clearing and forwarding for cargo that continues beyond Kenya into key East and Central African markets, depending on shipment type, customs requirements and route planning via the Northern and Central Corridors.",
+      "paragraphs": [
+        "Mombasa is the maritime gateway for the Northern Corridor through Kenya and Uganda. The Central Corridor is anchored at Dar es Salaam in Tanzania; it is not another name for a Mombasa–Uganda route. Compare gateway, destination, bond and border requirements through our [regional transit cargo service](/transit-cargo-uganda-rwanda-drc-south-sudan.html) before choosing a route."
+      ],
       "items": [
-        "Uganda (Kampala, Jinja): Transit support for cargo moving inland from Mombasa through the Northern Corridor via Malaba or Busia border.",
-        "Rwanda (Kigali): Documentation and onward cargo planning for regional imports via the Central Corridor through Rusumo or Gatuna border.",
-        "Burundi (Bujumbura): Transit bond support for cargo continuing through Rusumo border.",
-        "Democratic Republic of the Congo (Goma, Bukavu, Lubumbashi): Cargo planning for selected regional destinations linked to cross-border delivery routes.",
-        "South Sudan (Juba): Support for cargo moving through Kenya into Juba and related inland destinations via Nimule border."
+        "**Uganda (Kampala, Jinja):** Transit support for cargo moving inland from Mombasa through the Northern Corridor via Malaba or Busia border.",
+        "**Rwanda (Kigali):** Mombasa-origin planning through Kenya and Uganda, with the Uganda–Rwanda border confirmed for the route. Rusumo is a Tanzania–Rwanda crossing, not the Uganda–Rwanda crossing.",
+        "**Burundi (Bujumbura):** Confirm every transit country and border for the chosen route; do not treat Rusumo as Burundi's entry border.",
+        "**Democratic Republic of the Congo (Goma, Bukavu, Lubumbashi):** Cargo planning for selected regional destinations linked to cross-border delivery routes.",
+        "**South Sudan (Juba):** Support for cargo moving through Kenya into Juba and related inland destinations via Nimule border."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "How the clearing and forwarding process works",
       "items": [
-        "Step 1: Share the shipment details, transport documents (Bill of Lading/Airway Bill), invoice information and final destination.",
-        "Step 2: Customs documentation (IDF, Form C, Certificate of Origin) and shipment requirements are reviewed based on the cargo type and route.",
-        "Step 3: Processing is coordinated around customs entries, duty and tax requirements, KRA compliance steps, and inspection handling where applicable.",
-        "Step 4: Cargo release, inspection handling and onward movement planning are managed according to shipment needs.",
-        "Step 5: Cargo is prepared for local delivery, storage, or transit movement to the next destination via transit bond."
+        "**Step 1:** Share the shipment details, transport documents (Bill of Lading/Airway Bill), invoice information and final destination.",
+        "**Step 2:** Customs documentation (IDF, Form C, Certificate of Origin) and shipment requirements are reviewed based on the cargo type and route.",
+        "**Step 3:** Processing is coordinated around customs entries, duty and tax requirements, KRA compliance steps, and inspection handling where applicable.",
+        "**Step 4:** Cargo release, inspection handling and onward movement planning are managed according to shipment needs.",
+        "**Step 5:** Cargo is prepared for local delivery, storage, or transit movement to the next destination via transit bond."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Clearance scenarios Kenya Tradex plans for",
-      "body": "Searchers often ask for a customs agent only after cargo is already close to arrival. The strongest results come when the clearance file is reviewed earlier, especially for these scenarios:",
+      "paragraphs": [
+        "Searchers often ask for a customs agent only after cargo is already close to arrival. The strongest results come when the clearance file is reviewed earlier, especially for these scenarios:"
+      ],
       "items": [
-        "Mombasa port imports: Containers, LCL cargo and breakbulk shipments that need release planning after vessel arrival.",
-        "Nairobi ICD cargo: Inland-routed containers where importer location, depot handling and final delivery timing matter.",
-        "JKIA air cargo: Urgent shipments where documents, permits and inspection steps must move quickly.",
-        "Regional transit shipments: Cargo moving to Uganda, Rwanda, Burundi, DRC or South Sudan where bond and border planning affect delivery."
+        "**Mombasa port imports:** Containers, LCL cargo and breakbulk shipments that need release planning after vessel arrival.",
+        "**Nairobi ICD cargo:** Inland-routed containers where importer location, depot handling and final delivery timing matter.",
+        "**JKIA air cargo:** Urgent shipments where documents, permits and inspection steps must move quickly.",
+        "**Regional transit shipments:** Cargo moving to Uganda, Rwanda, Burundi, DRC or South Sudan where bond and border planning affect delivery."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Clearing agents in Mombasa for port cargo",
-      "body": "Importers looking for clearing agents in Mombasa need a team that can review the customs file before cargo reaches the release stage at Mombasa port, Nairobi ICD or an airport cargo point. Kenya Tradex supports that process from document review through delivery planning.",
+      "paragraphs": [
+        "Importers looking for **clearing agents in Mombasa** need a team that can review the customs file before cargo reaches the release stage at Mombasa port, Nairobi ICD or an airport cargo point. Kenya Tradex supports that process from document review through delivery planning."
+      ],
       "items": [
-        "Before arrival: Review Bill of Lading or Airway Bill, invoice, packing list, permits, HS code assumptions and consignee details.",
-        "During clearance: Coordinate customs entry, inspection handling, duty and tax processing, cargo release and terminal handover steps.",
-        "After release: Plan local delivery, Nairobi ICD movement, bonded storage, warehousing or regional transit cargo depending on final destination."
+        "**Before arrival:** Review Bill of Lading or Airway Bill, invoice, packing list, permits, HS code assumptions and consignee details.",
+        "**During clearance:** Coordinate customs entry, inspection handling, duty and tax processing, cargo release and terminal handover steps.",
+        "**After release:** Plan local delivery, Nairobi ICD movement, bonded storage, warehousing or regional transit cargo depending on final destination."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Clearing and forwarding questions — expert answers",
-      "items": [
-        "What exactly is clearing and forwarding? \nClearing and forwarding refers to the logistics process of managing goods as they move across international borders, from origin to final destination. Forwarding handles transport coordination (sea, air, road) while clearing manages customs compliance, duties, and documentation. Kenya Tradex provides both under one roof.",
-        "Who is a clearing and forwarding agent? \nA clearing and forwarding agent (or freight forwarder) is a licensed company or individual that handles both tasks on behalf of importers and exporters. They act as an intermediary between the shipper, carriers, and customs authorities to ensure legal and efficient movement of goods.",
-        "Is clearing and forwarding the same as logistics? \nNot exactly. Logistics is broader and includes supply chain management, warehousing, distribution, and inventory planning. Clearing and forwarding focuses specifically on cross-border transport and customs compliance, making it a specialized subset of the wider logistics field.",
-        "How long does customs clearance take at Mombasa port? \nCustoms clearance at Mombasa port typically takes 24-72 hours depending on cargo type, documentation completeness, and inspection requirements. Kenya Tradex works to expedite this process through proper documentation and KRA compliance.",
-        "What is a transit bond and why do I need it? \nA transit bond is a customs guarantee that allows cargo to move from Mombasa port to landlocked East African countries without paying import duties until final destination. Kenya Tradex manages transit bonds for Uganda, Rwanda, Burundi, the Democratic Republic of the Congo, and South Sudan.",
-        "What documents are required for customs clearance in Kenya? \nKey documents include Import Declaration Form (IDF), Bill of Lading or Airway Bill, Commercial Invoice, Packing List, Certificate of Origin (for EAC preferential rates), and Form C. Kenya Tradex handles all documentation for seamless clearance.",
-        "Do you support cargo moving beyond Kenya to landlocked countries? \nYes. Kenya Tradex supports transit bond coordination and onward cargo movement into Uganda, Rwanda, Burundi, the Democratic Republic of the Congo and South Sudan through the Northern and Central Corridors."
-      ]
-    },
-    {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "What exactly is clearing and forwarding? Clearing and forwarding refers to the logistics process of managing goods as they move across international borders, from origin to final destination. Forwarding handles transport coordination (sea, air, road) while clearing manages customs compliance, duties, and documentation. Kenya Tradex provides both under one roof.",
-        "Who is a clearing and forwarding agent? A clearing and forwarding agent (or freight forwarder) is a licensed company or individual that handles both tasks on behalf of importers and exporters. They act as an intermediary between the shipper, carriers, and customs authorities to ensure legal and efficient movement of goods.",
-        "Is clearing and forwarding the same as logistics? Not exactly. Logistics is broader and includes supply chain management, warehousing, distribution, and inventory planning. Clearing and forwarding focuses specifically on cross-border transport and customs compliance, making it a specialized subset of the wider logistics field.",
-        "How long does customs clearance take at Mombasa port? Customs clearance at Mombasa port typically takes 24-72 hours depending on cargo type, documentation completeness, and inspection requirements. Kenya Tradex works to expedite this process through proper documentation and KRA compliance.",
-        "What is a transit bond and why do I need it? A transit bond is a customs guarantee that allows cargo to move from Mombasa port to landlocked East African countries without paying import duties until final destination. Kenya Tradex manages transit bonds for Uganda, Rwanda, Burundi, the Democratic Republic of the Congo, and South Sudan.",
-        "What documents are required for customs clearance in Kenya? Key documents include Import Declaration Form (IDF), Bill of Lading or Airway Bill, Commercial Invoice, Packing List, Certificate of Origin (for EAC preferential rates), and Form C. Kenya Tradex handles all documentation for seamless clearance.",
-        "Do you support cargo moving beyond Kenya to landlocked countries? Yes. Kenya Tradex supports transit bond coordination and onward cargo movement into Uganda, Rwanda, Burundi, the Democratic Republic of the Congo and South Sudan through the Northern and Central Corridors.",
-        "Share the shipment details and our team will review the most suitable customs and forwarding support for your cargo."
+      "id": "faq",
+      "faq": [
+        {
+          "question": "What exactly is clearing and forwarding?",
+          "answer": "Clearing and forwarding refers to the logistics process of managing goods as they move across international borders, from origin to final destination. Forwarding handles transport coordination (sea, air, road) while clearing manages customs compliance, duties, and documentation. Kenya Tradex provides both under one roof."
+        },
+        {
+          "question": "Who is a clearing and forwarding agent?",
+          "answer": "A clearing and forwarding agent (or freight forwarder) is a licensed company or individual that handles both tasks on behalf of importers and exporters. They act as an intermediary between the shipper, carriers, and customs authorities to ensure legal and efficient movement of goods."
+        },
+        {
+          "question": "Is clearing and forwarding the same as logistics?",
+          "answer": "Not exactly. Logistics is broader and includes supply chain management, warehousing, distribution, and inventory planning. Clearing and forwarding focuses specifically on cross-border transport and customs compliance, making it a specialized subset of the wider logistics field."
+        },
+        {
+          "question": "How long does customs clearance take at Mombasa port?",
+          "answer": "Plan around document readiness, cargo availability, duty payment and any agency or inspection queries. Straightforward files may take one to several working days; queried shipments can take longer. KRA release, line delivery order and terminal collection are separate milestones."
+        },
+        {
+          "question": "What is a transit bond and why do I need it?",
+          "answer": "A transit bond is a customs guarantee that allows cargo to move from Mombasa port to landlocked East African countries without paying import duties until final destination. Kenya Tradex manages transit bonds for Uganda, Rwanda, Burundi, the Democratic Republic of the Congo, and South Sudan."
+        },
+        {
+          "question": "What documents are required for customs clearance in Kenya?",
+          "answer": "Prepare the Bill of Lading or Airway Bill, invoice, packing list, importer authority, applicable IDF, origin evidence and product permits. The entry and supporting documents depend on the customs procedure, cargo and origin requirements."
+        },
+        {
+          "question": "Do you support cargo moving beyond Kenya to landlocked countries?",
+          "answer": "Yes. Kenya Tradex coordinates transit bond and onward movement planning to Uganda, Rwanda, Burundi, DRC and South Sudan. Mombasa-origin movements use Northern Corridor planning; Tanzania/Central Corridor alternatives require a separate route and gateway review."
+        }
       ]
     }
   ],
-  "faq": [
+  "sidebar": [
     {
-      "question": "What exactly is clearing and forwarding?",
-      "answer": "Clearing and forwarding refers to the logistics process of managing goods as they move across international borders, from origin to final destination. Forwarding handles transport coordination (sea, air, road) while clearing manages customs compliance, duties, and documentation. Kenya Tradex provides both under one roof."
+      "type": "section",
+      "title": "Request a clearing quote",
+      "level": 3,
+      "id": "quote-form",
+      "paragraphs": [
+        "Share the shipment details and our team will review the most suitable customs and forwarding support for your cargo."
+      ]
     },
     {
-      "question": "Who is a clearing and forwarding agent?",
-      "answer": "A clearing and forwarding agent (or freight forwarder) is a licensed company or individual that handles both tasks on behalf of importers and exporters. They act as an intermediary between the shipper, carriers, and customs authorities to ensure legal and efficient movement of goods."
-    },
-    {
-      "question": "Is clearing and forwarding the same as logistics?",
-      "answer": "Not exactly. Logistics is broader and includes supply chain management, warehousing, distribution, and inventory planning. Clearing and forwarding focuses specifically on cross-border transport and customs compliance, making it a specialized subset of the wider logistics field."
-    },
-    {
-      "question": "How long does customs clearance take at Mombasa port?",
-      "answer": "Customs clearance at Mombasa port typically takes 24-72 hours depending on cargo type, documentation completeness, and inspection requirements. Kenya Tradex works to expedite this process through proper documentation and KRA compliance."
-    },
-    {
-      "question": "What is a transit bond and why do I need it?",
-      "answer": "A transit bond is a customs guarantee that allows cargo to move from Mombasa port to landlocked East African countries without paying import duties until final destination. Kenya Tradex manages transit bonds for Uganda, Rwanda, Burundi, the Democratic Republic of the Congo, and South Sudan, and Tanzania."
-    },
-    {
-      "question": "What documents are required for customs clearance in Kenya?",
-      "answer": "Key documents include Import Declaration Form (IDF), Bill of Lading or Airway Bill, Commercial Invoice, Packing List, Certificate of Origin (for EAC preferential rates), and Form C. Kenya Tradex handles all documentation for seamless clearance."
-    },
-    {
-      "question": "Do you support cargo moving beyond Kenya to landlocked countries?",
-      "answer": "Yes. Kenya Tradex supports transit bond coordination and onward cargo movement into Uganda, Rwanda, Burundi, the Democratic Republic of the Congo and South Sudan through the Northern and Central Corridors."
+      "type": "section",
+      "title": "Contact Kenya Tradex",
+      "level": 3,
+      "paragraphs": [
+        "[+254 721 596 259](tel:+254721596259)",
+        "[+254 786 850 801 (WhatsApp)](https://wa.me/254786850801)",
+        "[info@kenyatradex.africa](mailto:info@kenyatradex.africa)",
+        "Mombasa and Nairobi, Kenya"
+      ]
     }
   ],
   "form": {
-    "id": "clearing-forwarding-form",
-    "pageName": "Clearing & Forwarding in Mombasa Inquiry",
-    "title": "Request Kenya Tradex support",
-    "intro": "Share the cargo file basics and Kenya Tradex will respond with the next practical step.",
+    "id": "clear-form",
+    "pageName": "Clearing and Forwarding Inquiry",
+    "title": "Request a clearing quote",
+    "intro": "Share the shipment details and our team will review the most suitable customs and forwarding support for your cargo.",
     "submitLabel": "Send quote request",
     "successMessage": "Request received. Kenya Tradex will respond shortly.",
     "fields": [
@@ -184,12 +256,221 @@
         "placeholder": "(254) ___ ___ ___"
       },
       {
+        "name": "shipment_type",
+        "label": "Shipment type",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Shipment type *",
+          "Import cargo",
+          "Export cargo",
+          "Transit cargo",
+          "Project cargo",
+          "Not sure yet"
+        ]
+      },
+      {
+        "name": "destination",
+        "label": "Final destination",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Final destination *",
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan",
+          "Tanzania",
+          "Other"
+        ]
+      },
+      {
         "name": "message",
         "label": "Cargo details",
         "type": "textarea",
-        "placeholder": "Cargo details: type, volume, origin, destination, timing and any document or border requirements. *",
+        "placeholder": "Cargo details: description, shipment mode (sea/air), origin, destination, approximate value, timing and any customs or transit requirements. *",
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "Quote via WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20clearing%20and%20forwarding%20support"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Clearing & Forwarding Mombasa | Kenya Tradex",
+      "og:description": "Clearing and forwarding in Mombasa and Nairobi for customs clearance, transit cargo, import documents and cargo release.",
+      "og:url": "https://kenyatradex.africa/clearing-forwarding.html",
+      "og:image": "https://kenyatradex.africa/images/clearing-forwarding-hero-1200.webp",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:locale": "en_KE"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Clearing & Forwarding Mombasa | Kenya Tradex",
+      "twitter:description": "Clearing and forwarding in Mombasa and Nairobi for customs clearance, transit cargo, import documents and cargo release."
+    },
+    "meta": {
+      "author": "Kenya Tradex",
+      "geo.region": "KE",
+      "geo.placename": "Mombasa, Kenya",
+      "geo.position": "-4.0435;39.6682",
+      "ICBM": "-4.0435, 39.6682"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://kenyatradex.africa/#organization",
+        "name": "Kenya Tradex",
+        "url": "https://kenyatradex.africa/",
+        "logo": "/images/kenya-tradex-logo.png",
+        "email": "info@kenyatradex.africa",
+        "telephone": "+254721596259",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/clearing-forwarding.html#service",
+        "name": "Clearing and Forwarding Services in Mombasa and Nairobi",
+        "provider": {
+          "@id": "https://kenyatradex.africa/#organization"
+        },
+        "serviceType": [
+          "Clearing and forwarding",
+          "Customs clearance",
+          "KRA compliance",
+          "Import documentation",
+          "Export documentation",
+          "Transit bond support",
+          "Cargo release coordination",
+          "Post-clearance audit support"
+        ],
+        "areaServed": [
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan",
+          "Tanzania"
+        ],
+        "description": "Kenya Tradex provides clearing and forwarding services for cargo moving through Mombasa and Nairobi, including customs clearance, KRA compliance, import and export documentation, transit bond coordination, cargo release and onward delivery across East and Central Africa."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What exactly is clearing and forwarding?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Clearing and forwarding refers to the logistics process of managing goods as they move across international borders, from origin to final destination. Forwarding handles transport coordination (sea, air, road) while clearing manages customs compliance, duties, and documentation. Kenya Tradex provides both under one roof."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who is a clearing and forwarding agent?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A clearing and forwarding agent (or freight forwarder) is a licensed company or individual that handles both tasks on behalf of importers and exporters. They act as an intermediary between the shipper, carriers, and customs authorities to ensure legal and efficient movement of goods."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is clearing and forwarding the same as logistics?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not exactly. Logistics is broader and includes supply chain management, warehousing, distribution, and inventory planning. Clearing and forwarding focuses specifically on cross-border transport and customs compliance, making it a specialized subset of the wider logistics field."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does customs clearance take at Mombasa port?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Plan around document readiness, cargo availability, duty payment and any agency or inspection queries. Straightforward files may take one to several working days; queried shipments can take longer. KRA release, line delivery order and terminal collection are separate milestones."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a transit bond and why do I need it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A transit bond is a customs guarantee that allows cargo to move from Mombasa port to landlocked East African countries without paying import duties until final destination. Kenya Tradex manages transit bonds for Uganda, Rwanda, Burundi, the Democratic Republic of the Congo, and South Sudan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What documents are required for customs clearance in Kenya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prepare the Bill of Lading or Airway Bill, invoice, packing list, importer authority, applicable IDF, origin evidence and product permits. The entry and supporting documents depend on the customs procedure, cargo and origin requirements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you support cargo moving beyond Kenya to landlocked countries?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Kenya Tradex coordinates transit bond and onward movement planning to Uganda, Rwanda, Burundi, DRC and South Sudan. Mombasa-origin movements use Northern Corridor planning; Tanzania/Central Corridor alternatives require a separate route and gateway review."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Clearing & Forwarding",
+            "item": "https://kenyatradex.africa/clearing-forwarding.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.9",
+    "order": 4
   }
 }

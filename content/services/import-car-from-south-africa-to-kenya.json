@@ -4,141 +4,225 @@
   "title": "Import Car from South Africa to Kenya | Duty & Shipping Guide",
   "description": "Import a car from South Africa to Kenya with RoRo or container shipping, Mombasa customs clearance and delivery planning.",
   "canonical": "https://kenyatradex.africa/import-car-from-south-africa-to-kenya.html",
-  "image": "/images/vehicle-import-hero-1200.jpg",
+  "image": "/images/vehicle-import-hero-1200.webp",
   "hero": {
-    "eyebrow": "",
-    "heading": "Import a car from South Africa to Kenya with faster routing and end-to-end clearance support.",
+    "eyebrow": "South Africa to Kenya Vehicle Import",
+    "heading": "Import a car from South Africa to Kenya with shipping and customs clearance support.",
     "lead": "Kenya Tradex helps clients import cars, SUVs, pickups and commercial vehicles from South Africa to Kenya with shipping coordination, transit time guidance, customs clearance at Mombasa, and delivery planning to Nairobi and other destinations.",
-    "image": "/images/vehicle-import-hero-1200.jpg",
-    "imageAlt": "Import a car from South Africa to Kenya with faster routing and end-to-end clearance support."
+    "paragraphs": [
+      "**Updated November 8, 2026** | Published by [Kenya Tradex Customs Team](/about.html#editorial-team) | Technical review: [B. A. Collins](/about.html#founder-expertise)"
+    ],
+    "actions": [
+      {
+        "label": "Get South Africa quote",
+        "href": "#quote-form"
+      },
+      {
+        "label": "Learn more",
+        "href": "#details"
+      }
+    ],
+    "image": "/images/vehicle-import-hero-1200.webp",
+    "imageAlt": "Vehicle import to Kenya - shipping container and car at Mombasa port"
   },
   "blocks": [
     {
-      "type": "text",
-      "title": "Import a car from South Africa to Kenya with faster routing and end-to-end clearance support.",
-      "body": "Kenya Tradex helps clients import cars, SUVs, pickups and commercial vehicles from South Africa to Kenya with shipping coordination, transit time guidance, customs clearance at Mombasa, and delivery planning to Nairobi and other destinations.",
+      "type": "continued",
+      "id": "details",
       "paragraphs": [
-        "Updated April 23, 2026 | Reviewed by Kenya Tradex vehicle import team"
+        "Related services: [Clearing & Forwarding](/clearing-forwarding.html) | [Import Duty Calculator](/import-duty-calculator.html) | [Ocean Freight](/ocean-freight.html) | [Shipping from Dubai](/shipping-from-dubai-to-kenya.html) | [Vehicle Import Guide](/blog/import-vehicles-to-kenya-2026.html) | [Shipping from Dubai](/shipping-from-dubai-to-kenya.html)"
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "South Africa to Kenya car import guide",
-      "body": "South Africa is one of the most practical vehicle sourcing markets for Kenyan buyers who want shorter sea transit times and access to right-hand-drive stock. Kenya Tradex helps importers move vehicles from South African sellers to Mombasa, clear customs, and arrange onward delivery with fewer handoff gaps.",
       "paragraphs": [
-        "Comparing other import routes? See our main vehicle import page , the import duty calculator , or shipping from Dubai ."
+        "South Africa is one of the most practical vehicle sourcing markets for Kenyan buyers who want shorter sea transit times and access to right-hand-drive stock. Kenya Tradex helps importers move vehicles from South African sellers to Mombasa, clear customs, and arrange onward delivery with fewer handoff gaps.",
+        "Comparing other import routes? See our [main vehicle import page](/vehicle-import-to-kenya.html), the [import duty calculator](/import-duty-calculator.html), or [shipping from Dubai](/shipping-from-dubai-to-kenya.html)."
       ],
-      "items": [
-        "South Africa Vehicle Shipping: RoRo or container planning depending on vehicle type, protection needs, and budget.",
-        "Transit Time Guidance: Route planning for South Africa to Mombasa so you can estimate arrival and clearance windows more accurately.",
-        "Customs Clearance at Mombasa: Kenya Tradex handles the release process after arrival and prepares the file before cargo lands.",
-        "Last-Mile Delivery Planning: Support for Nairobi and other inland destinations once the vehicle is released.",
-        "Vehicle Import Advice: Practical help on route choice, paperwork, and what usually slows down release."
+      "cards": [
+        {
+          "title": "7-14",
+          "body": "Typical Sea Transit Days"
+        },
+        {
+          "title": "RHD",
+          "body": "South Africa stock aligns well with Kenya road setup"
+        },
+        {
+          "title": "SUVs",
+          "body": "Strong supply of 4x4s, pickups and commercial units"
+        },
+        {
+          "title": "Door",
+          "body": "Clearance and delivery support after Mombasa arrival"
+        }
       ]
     },
     {
-      "type": "list",
-      "title": "Why importers choose South Africa for vehicles",
-      "body": "Compared with many Asian origins, South Africa shipments can reach Mombasa faster, which is useful when timing matters for business use, resale planning, or project delivery dates.",
+      "type": "continued",
+      "items": [
+        "**South Africa Vehicle Shipping:** RoRo or container planning depending on vehicle type, protection needs, and budget.",
+        "**Transit Time Guidance:** Route planning for South Africa to Mombasa so you can estimate arrival and clearance windows more accurately.",
+        "**Customs Clearance at Mombasa:** Kenya Tradex handles the release process after arrival and prepares the file before cargo lands.",
+        "**Last-Mile Delivery Planning:** Support for Nairobi and other inland destinations once the vehicle is released.",
+        "**Vehicle Import Advice:** Practical help on route choice, paperwork, and what usually slows down release."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Why importers choose South Africa for vehicles"
+    },
+    {
+      "type": "section",
+      "title": "Shorter shipping route",
+      "level": 4,
       "paragraphs": [
-        "South African market stock is generally well aligned with Kenya driving requirements, which makes it attractive for buyers who want to reduce compliance friction on steering configuration.",
-        "South Africa is a practical sourcing market for 4x4s, pickups, utility vehicles, and commercial fleets that operate well in Kenyan conditions.",
+        "Compared with many Asian origins, South Africa shipments can reach Mombasa faster, which is useful when timing matters for business use, resale planning, or project delivery dates."
+      ],
+      "links": [
+        {
+          "label": "Plan your South Africa shipment",
+          "href": "#quote-form"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Right-hand-drive supply",
+      "level": 4,
+      "paragraphs": [
+        "South African market stock is generally well aligned with Kenya driving requirements, which makes it attractive for buyers who want to reduce compliance friction on steering configuration."
+      ],
+      "links": [
+        {
+          "label": "Check route options",
+          "href": "#quote-form"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Good fit for SUVs, pickups and vans",
+      "level": 4,
+      "paragraphs": [
+        "South Africa is a practical sourcing market for 4x4s, pickups, utility vehicles, and commercial fleets that operate well in Kenyan conditions."
+      ],
+      "links": [
+        {
+          "label": "Request a vehicle quote",
+          "href": "#quote-form"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Cleaner coordination and communication",
+      "level": 4,
+      "paragraphs": [
         "Many buyers prefer the South Africa route because communication, documentation follow-up, and pre-shipment coordination are often simpler to manage."
       ],
-      "items": [
-        "Shorter shipping route: Compared with many Asian origins, South Africa shipments can reach Mombasa faster, which is useful when timing matters for business use, resale planning, or project delivery dates.",
-        "Right-hand-drive supply: South African market stock is generally well aligned with Kenya driving requirements, which makes it attractive for buyers who want to reduce compliance friction on steering configuration.",
-        "Good fit for SUVs, pickups and vans: South Africa is a practical sourcing market for 4x4s, pickups, utility vehicles, and commercial fleets that operate well in Kenyan conditions.",
-        "Cleaner coordination and communication: Many buyers prefer the South Africa route because communication, documentation follow-up, and pre-shipment coordination are often simpler to manage."
+      "links": [
+        {
+          "label": "Start your import plan",
+          "href": "#quote-form"
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "What to check before shipping from South Africa",
       "items": [
-        "Vehicle suitability: Confirm the unit is appropriate for Kenya use and that the file can support clearance once it lands.",
-        "Documentation readiness: Ensure seller documents, shipping paperwork, and importer details are available before departure.",
-        "Inspection planning: Review inspection and compliance requirements early to avoid delays after arrival.",
-        "Arrival timing: Short sea transit does not remove the need for pre-arrival planning, especially for customs and delivery coordination.",
-        "Delivery destination: Decide early whether the car should remain in Mombasa, move to Nairobi, or continue to another destination after clearance.",
-        "Model condition checks: Buyers should still review service history, accident history, and mechanical condition before committing."
+        "**Vehicle suitability:** Send the chassis/VIN, manufacture year, fuel/engine details and registration record for a [Kenya vehicle-eligibility review](/vehicle-import-to-kenya.html) before paying the seller.",
+        "**Seller and export documents:** Match ownership/registration evidence, invoice and payment trail to the chassis; confirm deregistration/export paperwork and who supplies each document.",
+        "**Inspection planning:** Confirm the current KEBS-appointed arrangement for South Africa before booking. Seller inspection and Kenya import conformity evidence serve different purposes.",
+        "**Origin routing:** Request the departure port, RoRo/container availability and direct/transshipment service. The indicative 7-14-day sea window excludes collection, export processing, release and inland delivery.",
+        "**Delivery destination:** Decide early whether the car should remain in Mombasa, move to Nairobi, or continue to another destination after clearance.",
+        "**Model condition checks:** Buyers should still review service history, accident history, and mechanical condition before committing."
       ]
     },
     {
-      "type": "text",
+      "type": "section",
       "title": "Estimate duties and landed cost before the car arrives",
-      "body": "For this route, the smartest move is to estimate your landed cost before you book shipment. Kenya Tradex can help you align freight, customs clearance, and inland delivery expectations so you avoid surprises after vessel arrival.",
       "paragraphs": [
-        "Use the import duty calculator to model your vehicle cost, then contact us if you want help tying the estimate to shipping and clearance timing from South Africa."
+        "For this route, the smartest move is to estimate your landed cost before you book shipment. Kenya Tradex can help you align freight, customs clearance, and inland delivery expectations so you avoid surprises after vessel arrival.",
+        "Use the [import duty calculator](/import-duty-calculator.html) to model your vehicle cost, then contact us if you want help tying the estimate to shipping and clearance timing from South Africa."
+      ],
+      "links": [
+        {
+          "label": "Open duty calculator",
+          "href": "/import-duty-calculator.html"
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "How the South Africa to Kenya import process works",
       "items": [
-        "Step 1: Share the vehicle details, seller location, and intended delivery point in Kenya.",
-        "Step 2: Kenya Tradex reviews route options and identifies whether RoRo or container shipping makes the most sense.",
-        "Step 3: The vehicle is booked for shipment from South Africa to Mombasa.",
-        "Step 4: The import file is prepared before arrival so customs processing can start without avoidable delays.",
-        "Step 5: Kenya Tradex handles customs clearance and release planning at Mombasa.",
-        "Step 6: After release, the vehicle is moved to Nairobi or the agreed final destination."
+        "**Step 1:** Share the vehicle details, seller location, and intended delivery point in Kenya.",
+        "**Step 2:** Kenya Tradex reviews route options and identifies whether RoRo or container shipping makes the most sense.",
+        "**Step 3:** The vehicle is booked for shipment from South Africa to Mombasa.",
+        "**Step 4:** The import file is prepared before arrival so customs processing can start without avoidable delays.",
+        "**Step 5:** Kenya Tradex handles customs clearance and release planning at Mombasa.",
+        "**Step 6:** After release, the vehicle is moved to Nairobi or the agreed final destination."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "South Africa car import questions",
-      "items": [
-        "Can I import a car from South Africa to Kenya? \nYes. South Africa is a practical sourcing market for Kenya because of route speed, right-hand-drive vehicle availability, and strong supply of SUVs, pickups, and commercial vehicles.",
-        "How long does South Africa to Kenya shipping take? \nMany shipments on this route are planned around roughly 7 to 14 sea transit days, then customs clearance and onward delivery after vessel arrival at Mombasa.",
-        "What type of vehicles are commonly imported from South Africa? \nImporters often look at SUVs, pickups, vans, and commercial units, especially when they want vehicles suited to regional roads and business use.",
-        "Should I calculate import cost before booking shipment? \nYes. It is best to estimate total landed cost before shipment so you can compare the vehicle price, freight, clearance, and delivery cost together.",
-        "Can Kenya Tradex clear the vehicle after arrival? \nYes. Kenya Tradex supports customs clearance at Mombasa and coordinates the move to Nairobi or another agreed destination after release."
+      "id": "faq",
+      "faq": [
+        {
+          "question": "Can I import a car from South Africa to Kenya?",
+          "answer": "Yes, where the vehicle meets applicable Kenya eligibility, inspection, ownership and customs requirements. South African registration or right-hand drive alone does not confirm admissibility; review the individual unit before purchase."
+        },
+        {
+          "question": "How long does South Africa to Kenya shipping take?",
+          "answer": "Many shipments on this route are planned around roughly 7 to 14 sea transit days, then customs clearance and onward delivery after vessel arrival at Mombasa."
+        },
+        {
+          "question": "What type of vehicles are commonly imported from South Africa?",
+          "answer": "Importers often look at SUVs, pickups, vans, and commercial units, especially when they want vehicles suited to regional roads and business use."
+        },
+        {
+          "question": "Should I calculate import cost before booking shipment?",
+          "answer": "Yes. It is best to estimate total landed cost before shipment so you can compare the vehicle price, freight, clearance, and delivery cost together."
+        },
+        {
+          "question": "Can Kenya Tradex clear the vehicle after arrival?",
+          "answer": "Yes. Kenya Tradex supports customs clearance at Mombasa and coordinates the move to Nairobi or another agreed destination after release."
+        }
+      ]
+    }
+  ],
+  "sidebar": [
+    {
+      "type": "section",
+      "title": "Get a South Africa import quote",
+      "level": 3,
+      "id": "quote-form",
+      "paragraphs": [
+        "Share the vehicle and seller details and we’ll help you estimate shipping, clearance, and delivery from South Africa to Kenya."
       ]
     },
     {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "Related services: Clearing & Forwarding | Import Duty Calculator | Ocean Freight | Shipping from Dubai | Vehicle Import Guide | Shipping from Dubai",
-        "Can I import a car from South Africa to Kenya? Yes. South Africa is a practical sourcing market for Kenya because of route speed, right-hand-drive vehicle availability, and strong supply of SUVs, pickups, and commercial vehicles.",
-        "How long does South Africa to Kenya shipping take? Many shipments on this route are planned around roughly 7 to 14 sea transit days, then customs clearance and onward delivery after vessel arrival at Mombasa.",
-        "What type of vehicles are commonly imported from South Africa? Importers often look at SUVs, pickups, vans, and commercial units, especially when they want vehicles suited to regional roads and business use.",
-        "Should I calculate import cost before booking shipment? Yes. It is best to estimate total landed cost before shipment so you can compare the vehicle price, freight, clearance, and delivery cost together.",
-        "Can Kenya Tradex clear the vehicle after arrival? Yes. Kenya Tradex supports customs clearance at Mombasa and coordinates the move to Nairobi or another agreed destination after release.",
-        "Get a South Africa import quote",
-        "Share the vehicle and seller details and we’ll help you estimate shipping, clearance, and delivery from South Africa to Kenya.",
+      "type": "section",
+      "title": "Contact Kenya Tradex",
+      "level": 3,
+      "paragraphs": [
+        "[+254 721 596 259](tel:+254721596259)",
+        "[+254 786 850 801 (WhatsApp)](https://wa.me/254786850801)",
+        "[info@kenyatradex.africa](mailto:info@kenyatradex.africa)",
         "Mombasa, Kenya | Deliveries to Nairobi, Kampala, Kigali"
       ]
     }
   ],
-  "faq": [
-    {
-      "question": "Can I import a car from South Africa to Kenya?",
-      "answer": "Yes. South African vehicles are typically right-hand drive, which aligns well with Kenya import requirements. Used vehicles still need to comply with Kenya rules such as age limits, documentation readiness, and inspection requirements before clearance."
-    },
-    {
-      "question": "How long does it take to ship a car from South Africa to Kenya?",
-      "answer": "South Africa to Mombasa vehicle shipping often falls within a shorter window than Asian routes, with many shipments planning around 7 to 14 days on water plus customs clearance and onward delivery time after vessel arrival."
-    },
-    {
-      "question": "Why do importers choose South Africa for vehicles?",
-      "answer": "Importers often choose South Africa because of shorter transit times, right-hand-drive vehicle availability, easier communication, and access to SUVs, pickups, and commercial vehicles that fit East African operating conditions."
-    },
-    {
-      "question": "What documents do I need to import a vehicle from South Africa to Kenya?",
-      "answer": "Typical documents include the vehicle invoice, original transport document, seller paperwork, Kenya import documentation, and inspection-related paperwork where applicable. Kenya Tradex reviews the file before cargo arrival to reduce clearance delays."
-    },
-    {
-      "question": "Can Kenya Tradex help with customs clearance after the car arrives?",
-      "answer": "Yes. Kenya Tradex supports customs clearance at Mombasa, coordinates required documentation, and plans onward delivery to Nairobi and other destinations after release."
-    }
-  ],
   "form": {
-    "id": "import-car-from-south-africa-to-kenya-form",
-    "pageName": "Import Car from South Africa to Kenya Inquiry",
-    "title": "Request Kenya Tradex support",
-    "intro": "Share the cargo file basics and Kenya Tradex will respond with the next practical step.",
-    "submitLabel": "Send quote request",
+    "id": "vehicle-form",
+    "pageName": "South Africa Vehicle Import Inquiry",
+    "title": "Get a South Africa import quote",
+    "intro": "Share the vehicle and seller details and we’ll help you estimate shipping, clearance, and delivery from South Africa to Kenya.",
+    "submitLabel": "Get import quote",
     "successMessage": "Request received. Kenya Tradex will respond shortly.",
     "fields": [
       {
@@ -162,12 +246,238 @@
         "placeholder": "(254) ___ ___ ___"
       },
       {
+        "name": "origin_country",
+        "label": "Country of origin",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Vehicle origin country *",
+          "South Africa",
+          "Other"
+        ]
+      },
+      {
+        "name": "vehicle_type",
+        "label": "Vehicle type",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Vehicle type *",
+          "Saloon/Sedan",
+          "SUV/4x4",
+          "Pickup/Bakkie",
+          "Van/Minibus",
+          "Truck/Commercial",
+          "Motorcycle",
+          "Other"
+        ]
+      },
+      {
         "name": "message",
-        "label": "Cargo details",
+        "label": "Vehicle details",
         "type": "textarea",
-        "placeholder": "Cargo details: type, volume, origin, destination, timing and any document or border requirements. *",
+        "placeholder": "Vehicle details: make, model, year, seller location in South Africa, shipping preference, and your delivery location in Kenya. *",
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "Quote via WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20want%20to%20import%20a%20vehicle%20to%20Kenya"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Import Car from South Africa to Kenya | Duty & Shipping Guide",
+      "og:description": "Import a car from South Africa to Kenya with RoRo or container shipping, Mombasa customs clearance and delivery planning.",
+      "og:url": "https://kenyatradex.africa/import-car-from-south-africa-to-kenya.html",
+      "og:image": "https://kenyatradex.africa/images/vehicle-import-hero-1200.webp",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:locale": "en_KE"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Import Car from South Africa to Kenya | Duty & Shipping Guide",
+      "twitter:description": "Import a car from South Africa to Kenya with RoRo or container shipping, Mombasa customs clearance and delivery planning."
+    },
+    "meta": {
+      "author": "Kenya Tradex",
+      "geo.region": "KE",
+      "geo.placename": "Mombasa, Kenya",
+      "geo.position": "-4.0435;39.6682",
+      "ICBM": "-4.0435, 39.6682"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://kenyatradex.africa/#organization",
+        "name": "Kenya Tradex",
+        "alternateName": "Kenya Tradex Logistics",
+        "logo": "/images/kenya-tradex-logo.png",
+        "email": "info@kenyatradex.africa",
+        "telephone": "+254721596259",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Kenya"
+          },
+          {
+            "@type": "Country",
+            "name": "Japan"
+          },
+          {
+            "@type": "Country",
+            "name": "United Arab Emirates"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom"
+          },
+          {
+            "@type": "Country",
+            "name": "South Africa"
+          },
+          {
+            "@type": "Country",
+            "name": "Uganda"
+          },
+          {
+            "@type": "Country",
+            "name": "Rwanda"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/import-car-from-south-africa-to-kenya.html#service",
+        "name": "Import Car from South Africa to Kenya",
+        "provider": {
+          "@id": "https://kenyatradex.africa/#organization"
+        },
+        "serviceType": [
+          "South Africa vehicle shipping",
+          "Car import to Kenya",
+          "Vehicle customs clearance",
+          "RoRo vehicle shipping",
+          "Container shipping for cars"
+        ],
+        "areaServed": [
+          "Kenya",
+          "South Africa",
+          "Mombasa",
+          "Nairobi"
+        ],
+        "description": "Kenya Tradex helps clients import cars, SUVs, pickups and commercial vehicles from South Africa to Kenya with shipping coordination, transit time guidance, customs clearance at Mombasa, and delivery planning to Nairobi and other destinations.",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://kenyatradex.africa/import-car-from-south-africa-to-kenya.html",
+          "reviewedBy": {
+            "@type": "Person",
+            "@id": "https://kenyatradex.africa/about.html#founder-expertise",
+            "name": "B. A. Collins",
+            "url": "https://kenyatradex.africa/about.html#founder-expertise",
+            "jobTitle": "Founder, Kenya Tradex"
+          }
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I import a car from South Africa to Kenya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, where the vehicle meets applicable Kenya eligibility, inspection, ownership and customs requirements. South African registration or right-hand drive alone does not confirm admissibility; review the individual unit before purchase."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does South Africa to Kenya shipping take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Many shipments on this route are planned around roughly 7 to 14 sea transit days, then customs clearance and onward delivery after vessel arrival at Mombasa."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What type of vehicles are commonly imported from South Africa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Importers often look at SUVs, pickups, vans, and commercial units, especially when they want vehicles suited to regional roads and business use."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I calculate import cost before booking shipment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. It is best to estimate total landed cost before shipment so you can compare the vehicle price, freight, clearance, and delivery cost together."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can Kenya Tradex clear the vehicle after arrival?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Kenya Tradex supports customs clearance at Mombasa and coordinates the move to Nairobi or another agreed destination after release."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Import Car from South Africa to Kenya",
+            "item": "https://kenyatradex.africa/import-car-from-south-africa-to-kenya.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.8",
+    "order": 18,
+    "image": "/images/vehicle-import-hero-1200.jpg",
+    "imageTitle": "Import car from South Africa to Kenya with Kenya Tradex"
   }
 }

@@ -1,106 +1,169 @@
 {
   "path": "/special-economic-zone-free-trade-zone-industrial-park.html",
   "slug": "special-economic-zone-free-trade-zone-industrial-park",
-  "title": "Special Economic Zone, Free Trade Zone & Industrial Park Kenya | Kenya Tradex",
-  "description": "SEZ, free trade zone and industrial park logistics in Kenya for customs compliance, bonded warehousing, import clearance, export processing and regional distribution.",
+  "title": "SEZ, FTZ & Industrial Park Logistics Kenya",
+  "description": "SEZ and industrial park logistics in Kenya for customs compliance, bonded warehousing, import clearance, export processing and regional distribution.",
   "canonical": "https://kenyatradex.africa/special-economic-zone-free-trade-zone-industrial-park.html",
-  "image": "/images/sez-ftz-industrial-park-hero-1200.jpg",
+  "image": "/images/sez-ftz-industrial-park-hero-1200.webp",
   "hero": {
-    "heading": "Special Economic Zone, Free Trade Zone & Industrial Park Kenya | Kenya Tradex",
-    "lead": "Special economic zones, free trade zones and industrial parks depend on disciplined cargo control. Kenya Tradex helps importers, manufacturers, exporters and park tenants coordinate the movement of machinery, raw materials, packaging, spares and finished goods through Kenya's port, airport, inland container depot and regional corridor network.",
-    "image": "/images/sez-ftz-industrial-park-hero-1200.jpg",
-    "imageAlt": "Special Economic Zone, Free Trade Zone & Industrial Park Kenya | Kenya Tradex"
+    "eyebrow": "SEZ, FTZ, EPZ & Industrial Park Logistics",
+    "heading": "Special Economic Zone, Free Trade Zone and Industrial Park logistics in Kenya.",
+    "lead": "Kenya Tradex supports companies operating in special economic zones, free trade zones, export processing zones and industrial parks with customs compliance, bonded warehousing, import clearance, export documentation, cargo handling and regional distribution.",
+    "paragraphs": [
+      "**Updated November 8, 2026** | Published by [Kenya Tradex Customs Team](/about.html#editorial-team)"
+    ],
+    "actions": [
+      {
+        "label": "Request SEZ logistics support",
+        "href": "#quote-form"
+      },
+      {
+        "label": "Learn more",
+        "href": "#details"
+      }
+    ],
+    "image": "/images/sez-ftz-industrial-park-hero-1200.webp",
+    "imageAlt": "Special economic zone, free trade zone and industrial park logistics hub in Kenya with warehouses, trucks and containers"
   },
   "blocks": [
     {
-      "type": "list",
-      "title": "SEZ, FTZ and industrial park logistics support",
-      "body": "Special economic zones, free trade zones and industrial parks depend on disciplined cargo control. Kenya Tradex helps importers, manufacturers, exporters and park tenants coordinate the movement of machinery, raw materials, packaging, spares and finished goods through Kenya's port, airport, inland container depot and regional corridor network.",
+      "type": "continued",
       "paragraphs": [
+        "Customs compliance",
+        "Bonded handling",
+        "Mombasa & Nairobi links",
+        "Regional distribution",
+        "Related services: [Clearing & Forwarding](/clearing-forwarding.html) | [Bonded Warehousing](/customs-bonded-warehouse-kenya.html) | [Ocean Freight](/ocean-freight.html) | [Project Logistics](/project-logistics.html) | [Overland Transport](/overland-transport.html)"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "SEZ, FTZ and industrial park logistics support",
+      "id": "details",
+      "paragraphs": [
+        "Special economic zones, free trade zones and industrial parks depend on disciplined cargo control. Kenya Tradex helps importers, manufacturers, exporters and park tenants coordinate the movement of machinery, raw materials, packaging, spares and finished goods through Kenya's port, airport, inland container depot and regional corridor network.",
         "Our role is to keep the logistics side organized: customs documentation, bonded movements, warehouse coordination, transport planning, export processing support and traceable distribution from the zone to local, regional or overseas markets."
       ],
-      "items": [
-        "Import clearance for zone cargo - machinery, production inputs, spares, packaging and commercial cargo moving into an SEZ, EPZ, FTZ or industrial park.",
-        "Bonded and duty-managed handling - coordination for cargo that needs customs-controlled storage, transit or release procedures.",
-        "Export processing support - document preparation, cargo consolidation, carrier coordination and release planning for finished goods.",
-        "Industrial park supply chains - inbound raw materials, project cargo, production equipment and outbound finished-product distribution.",
-        "Regional cargo movement - transport coordination for Kenya, Uganda, Rwanda, Burundi, DRC, South Sudan and Tanzania.",
-        "Compliance record support - shipment files, inventory references and customs documentation aligned to each cargo movement."
+      "cards": [
+        {
+          "title": "SEZ",
+          "body": "Zone logistics"
+        },
+        {
+          "title": "FTZ",
+          "body": "Trade-zone cargo"
+        },
+        {
+          "title": "EPZ",
+          "body": "Export support"
+        },
+        {
+          "title": "EAC",
+          "body": "Regional reach"
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "continued",
+      "items": [
+        "**Import clearance for zone cargo** - machinery, production inputs, spares, packaging and commercial cargo moving into an SEZ, EPZ, FTZ or industrial park.",
+        "**Bonded and duty-managed handling** - coordination for cargo that needs customs-controlled storage, transit or release procedures.",
+        "**Export processing support** - document preparation, cargo consolidation, carrier coordination and release planning for finished goods.",
+        "**Industrial park supply chains** - inbound raw materials, project cargo, production equipment and outbound finished-product distribution.",
+        "**Regional cargo movement** - transport coordination for Kenya, Uganda, Rwanda, Burundi, DRC, South Sudan and Tanzania.",
+        "**Compliance record support** - shipment files, inventory references and customs documentation aligned to each cargo movement."
+      ]
+    },
+    {
+      "type": "section",
       "title": "Where this service fits",
-      "body": "This page is for companies that need a practical logistics partner around a zone or industrial park, not only a transporter. Kenya Tradex supports planning before cargo arrives, coordination during clearance, and follow-through after release or export dispatch.",
+      "paragraphs": [
+        "Confirm the zone/enterprise's approved status and transaction: inbound inputs, machinery, inter-zone transfer, export or domestic-market release. An industrial-park address alone does not establish SEZ/EPZ privileges. Match the shipment to its approval, stock obligations and customs entry; our [export cargo team](/export-cargo-from-kenya.html) can coordinate outward movements."
+      ],
       "items": [
-        "Mombasa port corridor: Import clearance, bonded transfer, container release, cargo inspection coordination and onward movement to a zone, warehouse or industrial facility.",
-        "Nairobi and inland hubs: Inland distribution, industrial park supply, Nairobi ICD coordination, inventory handling and regional dispatch.",
-        "Airport and express cargo: JKIA air cargo clearance for urgent spares, samples, medical supplies and high-value production inputs.",
-        "Manufacturers and assemblers - raw material imports, equipment relocation, production spares and export dispatch.",
-        "Exporters and trading companies - consolidation, documentation and cargo release for overseas or regional markets.",
-        "Industrial park developers and tenants - move-in logistics, fit-out cargo, warehousing and supply chain coordination.",
-        "Project cargo clients - plant machinery, oversized equipment, heavy cargo and staged delivery to site.",
-        "Regulated cargo owners - careful document handling for items that may require permits, inspections or special storage."
+        "**Mombasa port corridor:** Import clearance, bonded transfer, container release, cargo inspection coordination and onward movement to a zone, warehouse or industrial facility.",
+        "**Nairobi and inland hubs:** Inland distribution, industrial park supply, Nairobi ICD coordination, inventory handling and regional dispatch.",
+        "**Airport and express cargo:** JKIA air cargo clearance for urgent spares, samples, medical supplies and high-value production inputs."
       ]
     },
     {
-      "type": "list",
+      "type": "continued",
+      "items": [
+        "**Manufacturers and assemblers** - raw material imports, equipment relocation, production spares and export dispatch.",
+        "**Exporters and trading companies** - consolidation, documentation and cargo release for overseas or regional markets.",
+        "**Industrial park developers and tenants** - move-in logistics, fit-out cargo, warehousing and supply chain coordination.",
+        "**Project cargo clients** - plant machinery, oversized equipment, heavy cargo and staged delivery to site.",
+        "**Regulated cargo owners** - careful document handling for items that may require permits, inspections or special storage."
+      ]
+    },
+    {
+      "type": "section",
       "title": "How SEZ and industrial park logistics works",
       "items": [
-        "Step 1: Share the cargo profile, zone or park location, HS code information if available, delivery timeline and consignee details.",
-        "Step 2: We review the required import, export, bonded, transit or warehouse documentation and flag missing information early.",
-        "Step 3: Kenya Tradex coordinates port, airport or ICD clearance, inspections, release status and cargo handover.",
-        "Step 4: Cargo moves into bonded storage, a zone facility, an industrial park warehouse or a staging area based on the approved plan.",
-        "Step 5: We coordinate local delivery, export dispatch, regional transit or recurring distribution with shipment records kept aligned."
+        "**Step 1:** Share the cargo profile, zone or park location, HS code information if available, delivery timeline and consignee details.",
+        "**Step 2:** We review the required import, export, bonded, transit or warehouse documentation and flag missing information early.",
+        "**Step 3:** Kenya Tradex coordinates port, airport or ICD clearance, inspections, release status and cargo handover.",
+        "**Step 4:** Cargo moves into bonded storage, a zone facility, an industrial park warehouse or a staging area based on the approved plan.",
+        "**Step 5:** We coordinate local delivery, export dispatch, regional transit or recurring distribution with shipment records kept aligned."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "SEZ, FTZ and industrial park questions",
-      "body": "Need adjacent support? Kenya Tradex also handles customs clearance in Kenya , customs bonded warehouse support and transit cargo to regional markets .",
-      "items": [
-        "What support does Kenya Tradex provide for special economic zones and free trade zones? \nKenya Tradex supports SEZ, FTZ, EPZ and industrial park operators with customs clearance, bonded warehousing, import and export documentation, transport coordination, inventory handling and regional distribution planning.",
-        "Can Kenya Tradex help companies setting up in an industrial park? \nYes. We help industrial park tenants plan import clearance, machinery and raw material movement, warehousing, permits coordination, transport scheduling and onward distribution from Mombasa, Nairobi and other logistics nodes.",
-        "Do SEZ or free trade zone goods still need customs documentation? \nYes. Even where tax incentives or duty suspension apply, goods moving through special economic zones, free trade zones and export processing zones require accurate import, export, transit and inventory records for compliance.",
-        "Which sectors use this service? \nTypical users include manufacturers, assemblers, exporters, agro-processors, pharmaceutical and medical suppliers, automotive parts distributors, project cargo clients and regional trading companies."
+      "id": "faq",
+      "faq": [
+        {
+          "question": "What support does Kenya Tradex provide for special economic zones and free trade zones?",
+          "answer": "Kenya Tradex supports SEZ, FTZ, EPZ and industrial park operators with customs clearance, bonded warehousing, import and export documentation, transport coordination, inventory handling and regional distribution planning."
+        },
+        {
+          "question": "Can Kenya Tradex help companies setting up in an industrial park?",
+          "answer": "Yes. We help industrial park tenants plan import clearance, machinery and raw material movement, warehousing, permits coordination, transport scheduling and onward distribution from Mombasa, Nairobi and other logistics nodes."
+        },
+        {
+          "question": "Do SEZ or free trade zone goods still need customs documentation?",
+          "answer": "Yes. Even where tax incentives or duty suspension apply, goods moving through special economic zones, free trade zones and export processing zones require accurate import, export, transit and inventory records for compliance."
+        },
+        {
+          "question": "Which sectors use this service?",
+          "answer": "Typical users include manufacturers, assemblers, exporters, agro-processors, pharmaceutical and medical suppliers, automotive parts distributors, project cargo clients and regional trading companies."
+        }
       ]
     },
     {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "What support does Kenya Tradex provide for special economic zones and free trade zones? Kenya Tradex supports SEZ, FTZ, EPZ and industrial park operators with customs clearance, bonded warehousing, import and export documentation, transport coordination, inventory handling and regional distribution planning.",
-        "Can Kenya Tradex help companies setting up in an industrial park? Yes. We help industrial park tenants plan import clearance, machinery and raw material movement, warehousing, permits coordination, transport scheduling and onward distribution from Mombasa, Nairobi and other logistics nodes.",
-        "Do SEZ or free trade zone goods still need customs documentation? Yes. Even where tax incentives or duty suspension apply, goods moving through special economic zones, free trade zones and export processing zones require accurate import, export, transit and inventory records for compliance.",
-        "Which sectors use this service? Typical users include manufacturers, assemblers, exporters, agro-processors, pharmaceutical and medical suppliers, automotive parts distributors, project cargo clients and regional trading companies.",
-        "Request SEZ logistics support",
-        "Share the zone, cargo and timeline details. Our team will review the clearance, warehousing and transport support needed for your operation."
+      "type": "continued",
+      "paragraphs": [
+        "**Need adjacent support?** Kenya Tradex also handles [customs clearance in Kenya](/customs-clearance-kenya.html), [customs bonded warehouse support](/customs-bonded-warehouse-kenya.html), [customs exemption processing](/customs-exemption-processing-kenya.html) and [transit cargo to regional markets](/transit-cargo-uganda-rwanda-drc-south-sudan.html)."
       ]
     }
   ],
-  "faq": [
+  "sidebar": [
     {
-      "question": "What support does Kenya Tradex provide for special economic zones and free trade zones?",
-      "answer": "Kenya Tradex supports SEZ, FTZ, EPZ and industrial park operators with customs clearance, bonded warehousing, import and export documentation, transport coordination, inventory handling and regional distribution planning."
+      "type": "section",
+      "title": "Request SEZ logistics support",
+      "level": 3,
+      "id": "quote-form",
+      "paragraphs": [
+        "Share the zone, cargo and timeline details. Our team will review the clearance, warehousing and transport support needed for your operation."
+      ]
     },
     {
-      "question": "Can Kenya Tradex help companies setting up in an industrial park?",
-      "answer": "Yes. Kenya Tradex helps industrial park tenants plan import clearance, machinery and raw material movement, warehousing, permits coordination, transport scheduling and onward distribution from Mombasa, Nairobi and other logistics nodes."
-    },
-    {
-      "question": "Do SEZ or free trade zone goods still need customs documentation?",
-      "answer": "Yes. Even where tax incentives or duty suspension apply, goods moving through special economic zones, free trade zones and export processing zones require accurate import, export, transit and inventory records for compliance."
-    },
-    {
-      "question": "Which sectors use SEZ, FTZ and industrial park logistics support?",
-      "answer": "Typical users include manufacturers, assemblers, exporters, agro-processors, pharmaceutical and medical suppliers, automotive parts distributors, project cargo clients and regional trading companies."
+      "type": "section",
+      "title": "Contact Kenya Tradex",
+      "level": 3,
+      "paragraphs": [
+        "[+254 721 596 259](tel:+254721596259)",
+        "[+254 786 850 801 (WhatsApp)](https://wa.me/254786850801)",
+        "[info@kenyatradex.africa](mailto:info@kenyatradex.africa)",
+        "Mombasa and Nairobi, Kenya"
+      ]
     }
   ],
   "form": {
-    "id": "special-economic-zone-free-trade-zone-industrial-park-form",
-    "pageName": "Special Economic Zone, Free Trade Zone & Industrial Park Kenya Inquiry",
-    "title": "Request Kenya Tradex support",
-    "intro": "Share the cargo file basics and Kenya Tradex will respond with the next practical step.",
+    "id": "sez-form",
+    "pageName": "SEZ FTZ Industrial Park Inquiry",
+    "title": "Request SEZ logistics support",
+    "intro": "Share the zone, cargo and timeline details. Our team will review the clearance, warehousing and transport support needed for your operation.",
     "submitLabel": "Send quote request",
     "successMessage": "Request received. Kenya Tradex will respond shortly.",
     "fields": [
@@ -125,12 +188,238 @@
         "placeholder": "(254) ___ ___ ___"
       },
       {
+        "name": "location",
+        "label": "Zone or industrial location",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Zone or industrial location *",
+          "Mombasa port corridor",
+          "Nairobi / Athi River / inland industrial area",
+          "Naivasha / Rift Valley corridor",
+          "Other Kenya industrial park or zone",
+          "Still evaluating locations"
+        ]
+      },
+      {
+        "name": "support_type",
+        "label": "Support needed",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Support needed *",
+          "Import clearance into SEZ / FTZ / EPZ",
+          "Industrial park setup cargo",
+          "Bonded warehousing and inventory handling",
+          "Export processing and dispatch",
+          "Regional distribution",
+          "Not sure yet"
+        ]
+      },
+      {
+        "name": "project_stage",
+        "label": "Project stage",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Project stage *",
+          "Planning / feasibility",
+          "Cargo already shipped",
+          "Clearing cargo now",
+          "Ongoing operations",
+          "Urgent issue"
+        ]
+      },
+      {
         "name": "message",
-        "label": "Cargo details",
+        "label": "Cargo and project details",
         "type": "textarea",
-        "placeholder": "Cargo details: type, volume, origin, destination, timing and any document or border requirements. *",
+        "placeholder": "Cargo and project details: zone or park name, cargo type, origin, destination, volume, timeline, and customs or warehouse support needed. *",
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "Quote via WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20SEZ%2C%20free%20trade%20zone%20or%20industrial%20park%20logistics%20support%20in%20Kenya"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "SEZ, FTZ & Industrial Park Logistics Kenya",
+      "og:description": "SEZ and industrial park logistics in Kenya for customs compliance, bonded warehousing, import clearance, export processing and regional distribution.",
+      "og:url": "https://kenyatradex.africa/special-economic-zone-free-trade-zone-industrial-park.html",
+      "og:image": "https://kenyatradex.africa/images/sez-ftz-industrial-park-hero-1200.webp",
+      "og:image:width": "2560",
+      "og:image:height": "1705"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "SEZ, FTZ & Industrial Park Logistics Kenya",
+      "twitter:description": "SEZ and industrial park logistics in Kenya for customs compliance, bonded warehousing, import clearance, export processing and regional distribution.",
+      "twitter:image": "https://kenyatradex.africa/images/sez-ftz-industrial-park-hero-1200.webp"
+    },
+    "meta": {
+      "author": "Kenya Tradex",
+      "geo.region": "KE",
+      "geo.placename": "Mombasa, Kenya",
+      "geo.position": "-4.0435;39.6682",
+      "ICBM": "-4.0435, 39.6682"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://kenyatradex.africa/#organization",
+        "name": "Kenya Tradex",
+        "alternateName": "Kenya Tradex Logistics",
+        "url": "https://kenyatradex.africa/",
+        "logo": "/images/kenya-tradex-logo.png",
+        "email": "info@kenyatradex.africa",
+        "telephone": "+254721596259",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Kenya"
+          },
+          {
+            "@type": "Country",
+            "name": "Uganda"
+          },
+          {
+            "@type": "Country",
+            "name": "Rwanda"
+          },
+          {
+            "@type": "Country",
+            "name": "Burundi"
+          },
+          {
+            "@type": "Country",
+            "name": "Democratic Republic of the Congo"
+          },
+          {
+            "@type": "Country",
+            "name": "South Sudan"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/special-economic-zone-free-trade-zone-industrial-park.html#service",
+        "name": "Special Economic Zone, Free Trade Zone and Industrial Park Logistics in Kenya",
+        "provider": {
+          "@id": "https://kenyatradex.africa/#organization"
+        },
+        "serviceType": [
+          "Special Economic Zone logistics",
+          "Free Trade Zone logistics",
+          "Industrial park logistics",
+          "EPZ customs support",
+          "Bonded warehousing",
+          "Import and export documentation",
+          "Cargo clearance",
+          "Regional distribution"
+        ],
+        "areaServed": [
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan",
+          "Tanzania"
+        ],
+        "description": "Kenya Tradex supports companies operating in special economic zones, free trade zones, export processing zones and industrial parks with customs compliance, bonded warehousing, import clearance, export documentation, cargo handling and regional distribution."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What support does Kenya Tradex provide for special economic zones and free trade zones?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kenya Tradex supports SEZ, FTZ, EPZ and industrial park operators with customs clearance, bonded warehousing, import and export documentation, transport coordination, inventory handling and regional distribution planning."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can Kenya Tradex help companies setting up in an industrial park?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We help industrial park tenants plan import clearance, machinery and raw material movement, warehousing, permits coordination, transport scheduling and onward distribution from Mombasa, Nairobi and other logistics nodes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do SEZ or free trade zone goods still need customs documentation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Even where tax incentives or duty suspension apply, goods moving through special economic zones, free trade zones and export processing zones require accurate import, export, transit and inventory records for compliance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which sectors use this service?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Typical users include manufacturers, assemblers, exporters, agro-processors, pharmaceutical and medical suppliers, automotive parts distributors, project cargo clients and regional trading companies."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Special Economic Zone, Free Trade Zone & Industrial Park",
+            "item": "https://kenyatradex.africa/special-economic-zone-free-trade-zone-industrial-park.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.85",
+    "order": 12,
+    "image": "/images/sez-ftz-industrial-park-hero-1200.jpg",
+    "imageTitle": "Special Economic Zone Free Trade Zone and Industrial Park logistics support by Kenya Tradex"
   }
 }

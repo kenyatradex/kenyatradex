@@ -1,135 +1,435 @@
 {
   "path": "/blog.html",
   "slug": "blog",
-  "title": "Kenya Logistics Blog | Freight, Customs & Trade Insights | Kenya Tradex",
+  "title": "Kenya Logistics Blog | Freight, Customs & Trade",
   "description": "Kenya logistics guides on customs clearance, import duty, transit bonds, freight forwarding and East African cargo movement.",
   "canonical": "https://kenyatradex.africa/blog.html",
-  "image": "/images/blog-hero-1200.jpg",
+  "image": "/images/blog-hero-1200.webp",
   "hero": {
-    "eyebrow": "",
+    "eyebrow": "Kenya Tradex Insights",
     "heading": "Logistics & Trade Intelligence for East African Business",
     "lead": "Expert guidance on freight forwarding, customs clearance procedures, import duty calculations, and regional trade logistics. Practical knowledge from Kenya's leading clearing agents.",
-    "image": "/images/blog-hero-1200.jpg",
+    "paragraphs": [
+      "**Updated November 8, 2026** | Published by [Kenya Tradex Customs Team](/about.html#editorial-team)"
+    ],
+    "image": "/images/blog-hero-1200.webp",
     "imageAlt": "Logistics & Trade Intelligence for East African Business"
   },
   "blocks": [
     {
-      "type": "text",
-      "title": "Logistics & Trade Intelligence for East African Business",
-      "body": "Expert guidance on freight forwarding, customs clearance procedures, import duty calculations, and regional trade logistics. Practical knowledge from Kenya's leading clearing agents.",
-      "paragraphs": [
-        "Updated April 20, 2026 | Reviewed by Kenya Tradex Customs Team"
-      ]
-    },
-    {
-      "type": "list",
+      "type": "section",
       "title": "Latest Insights",
-      "body": "Related services: \nClearing & Forwarding | \nCustoms Consultancy | \nImport Duty Calculator",
       "paragraphs": [
-        "A comprehensive walkthrough of the customs clearance process at the Port of Mombasa, from arrival notification to releasing your cargo. Learn about required documents, timelines, and common pitfalls to avoid delays.",
-        "Stay updated on current import duty rates for common goods categories including electronics, machinery, vehicles, and consumer goods under the EAC common external tariff.",
-        "Understanding the differences in transit bond requirements when moving cargo from Mombasa to Uganda versus Rwanda through the Northern Corridor.",
-        "Complete guide to importing vehicles to Kenya. Learn about import duties, requirements for Japan & UAE cars, QISJ inspection, Mombasa customs clearance, and NTSA registration.",
-        "Compare Full Container Load and Less than Container Load shipping options to Kenya. Learn when each makes sense based on cargo volume, cost, and transit time."
+        "Related services: [Clearing & Forwarding](/clearing-forwarding.html) | [Customs Consultancy](/customs-consultancy.html) | [Import Duty Calculator](/import-duty-calculator.html)"
       ],
-      "items": [
-        "How to Clear Goods at Mombasa Port: A Complete Step-by-Step Guide: A comprehensive walkthrough of the customs clearance process at the Port of Mombasa, from arrival notification to releasing your cargo. Learn about required documents, timelines, and common pitfalls to avoid delays.",
-        "Kenya Import Duty Rates 2026: What You Need to Know: Stay updated on current import duty rates for common goods categories including electronics, machinery, vehicles, and consumer goods under the EAC common external tariff.",
-        "Transit Bond Requirements for Uganda and Rwanda: A Comparison: Understanding the differences in transit bond requirements when moving cargo from Mombasa to Uganda versus Rwanda through the Northern Corridor.",
-        "Import Vehicles to Kenya 2026: Complete Guide: Complete guide to importing vehicles to Kenya. Learn about import duties, requirements for Japan & UAE cars, QISJ inspection, Mombasa customs clearance, and NTSA registration.",
-        "FCL vs LCL Shipping to Kenya: Complete Guide: Compare Full Container Load and Less than Container Load shipping options to Kenya. Learn when each makes sense based on cargo volume, cost, and transit time."
+      "cards": [
+        {
+          "title": "[How to Clear Goods at Mombasa Port: A Complete Step-by-Step Guide](/blog/how-to-clear-customs-at-mombasa-port.html)",
+          "image": "/images/blog/mombasa-customs-guide-1000.webp",
+          "imageAlt": "Mombasa Port customs clearance",
+          "links": [
+            {
+              "label": "Read guide",
+              "href": "/blog/how-to-clear-customs-at-mombasa-port.html"
+            }
+          ],
+          "body": "Customs Guide\nApril 8, 2026\n8 min read\nA comprehensive walkthrough of the customs clearance process at the Port of Mombasa, from arrival notification to releasing your cargo. Learn about required documents, timelines, and common pitfalls to avoid delays."
+        },
+        {
+          "title": "[Kenya Import Duty Rates 2026: What You Need to Know](/blog/kenya-import-duty-rates-2026.html)",
+          "image": "/images/blog/import-duty-kenya-1000.webp",
+          "imageAlt": "Kenya import duty calculation",
+          "links": [
+            {
+              "label": "Read article",
+              "href": "/blog/kenya-import-duty-rates-2026.html"
+            }
+          ],
+          "body": "Import Duties\nApril 5, 2026\n6 min read\nStay updated on current import duty rates for common goods categories including electronics, machinery, vehicles, and consumer goods under the EAC common external tariff."
+        },
+        {
+          "title": "[Transit Bond Requirements for Uganda and Rwanda: A Comparison](/blog/transit-bond-uganda-rwanda.html)",
+          "image": "/images/blog/transit-bond-1000.webp",
+          "imageAlt": "East Africa transit bond",
+          "links": [
+            {
+              "label": "Read article",
+              "href": "/blog/transit-bond-uganda-rwanda.html"
+            }
+          ],
+          "body": "Cross-Border\nMarch 28, 2026\n5 min read\nUnderstanding the differences in transit bond requirements when moving cargo from Mombasa to Uganda versus Rwanda through the Northern Corridor."
+        },
+        {
+          "title": "[Import Vehicles to Kenya 2026: Complete Guide](/blog/import-vehicles-to-kenya-2026.html)",
+          "image": "/images/blog/car-blog-image.webp",
+          "imageAlt": "Vehicle import Kenya regulations",
+          "links": [
+            {
+              "label": "Read article",
+              "href": "/blog/import-vehicles-to-kenya-2026.html"
+            }
+          ],
+          "body": "Import Duties\nJanuary 15, 2026\n12 min read\nGuide to importing vehicles to Kenya: category-specific taxes, Japan & UAE requirements, KEBS-appointed inspection agents, Mombasa clearance and NTSA registration."
+        },
+        {
+          "title": "[FCL vs LCL Shipping to Kenya: Complete Guide](/blog/fcl-vs-lcl-shipping-kenya.html)",
+          "image": "/images/blog/fcl-vs-lcl-shipping-kenya.webp",
+          "imageAlt": "FCL vs LCL Shipping to Kenya",
+          "links": [
+            {
+              "label": "Read article",
+              "href": "/blog/fcl-vs-lcl-shipping-kenya.html"
+            }
+          ],
+          "body": "Freight Guide\nMarch 20, 2026\n9 min read\nCompare Full Container Load and Less than Container Load shipping options to Kenya. Learn when each makes sense based on cargo volume, cost, and transit time."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Free Resources",
-      "body": "Estimate import taxes and duties for your cargo using KRA's official rates. Get instant calculations in KES.",
-      "paragraphs": [
-        "Learn about our customs clearance services including documentation, inspections, and duty payments at Mombasa and Nairobi.",
-        "Port clearance support for import, export and transit cargo arriving through Mombasa.",
-        "Inland container depot customs support for Nairobi-based importers and container cargo.",
-        "Customs support for urgent air cargo, courier freight, spare parts and regulated goods.",
-        "FCL and LCL shipping solutions from major ports worldwide. Container tracking and consolidation available.",
-        "Overland delivery to Uganda, Rwanda, Burundi, DRC, South Sudan, and Tanzania via established transit corridors.",
-        "Transit cargo support from Mombasa to Uganda, Rwanda, DRC, South Sudan and Burundi.",
-        "See how many sea freight days shipments usually take from Jebel Ali to Mombasa and what adds extra time after vessel arrival.",
-        "Compare small-shipment LCL pricing, timing and cost drivers for moving 1 CBM from China to Kenya.",
-        "Learn how to import cars, SUVs and bakkies from South Africa to Kenya with short transit times and RHD compatibility.",
-        "Understand duty-deferred storage, customs bonded warehouse use cases and cargo handling support in Mombasa and Nairobi."
-      ],
-      "items": [
-        "Import Duty Calculator: Estimate import taxes and duties for your cargo using KRA's official rates. Get instant calculations in KES.",
-        "Clearing & Forwarding: Learn about our customs clearance services including documentation, inspections, and duty payments at Mombasa and Nairobi.",
-        "Mombasa Customs Clearance: Port clearance support for import, export and transit cargo arriving through Mombasa.",
-        "Nairobi ICD Clearance: Inland container depot customs support for Nairobi-based importers and container cargo.",
-        "JKIA Air Cargo Clearance: Customs support for urgent air cargo, courier freight, spare parts and regulated goods.",
-        "Ocean Freight Services: FCL and LCL shipping solutions from major ports worldwide. Container tracking and consolidation available.",
-        "Regional Transport: Overland delivery to Uganda, Rwanda, Burundi, DRC, South Sudan, and Tanzania via established transit corridors.",
-        "Transit Cargo: Transit cargo support from Mombasa to Uganda, Rwanda, DRC, South Sudan and Burundi.",
-        "Jebel Ali Transit Time: See how many sea freight days shipments usually take from Jebel Ali to Mombasa and what adds extra time after vessel arrival.",
-        "1 CBM Shipping Cost: Compare small-shipment LCL pricing, timing and cost drivers for moving 1 CBM from China to Kenya.",
-        "South Africa Vehicle Import: Learn how to import cars, SUVs and bakkies from South Africa to Kenya with short transit times and RHD compatibility.",
-        "Bonded Warehouse Kenya: Understand duty-deferred storage, customs bonded warehouse use cases and cargo handling support in Mombasa and Nairobi."
+      "cards": [
+        {
+          "title": "Finance Act 2026 Advisory",
+          "links": [
+            {
+              "label": "Open Advisory",
+              "href": "/downloads/advisories/finance-act-2026-client-advisory.pdf",
+              "external": true
+            }
+          ],
+          "body": "Client advisory summarising key Finance Act 2026 changes relevant to importers, exporters and trade compliance teams."
+        },
+        {
+          "title": "EAC Gazette Advisory",
+          "links": [
+            {
+              "label": "Open Advisory",
+              "href": "/downloads/advisories/eac-gazette-client-advisory-june-2026.pdf",
+              "external": true
+            }
+          ],
+          "body": "June 2026 client advisory on EAC Gazette updates and practical customs implications for regional trade planning."
+        },
+        {
+          "title": "Import Duty Calculator",
+          "links": [
+            {
+              "label": "Calculate Now",
+              "href": "/import-duty-calculator.html"
+            }
+          ],
+          "body": "Estimate cargo taxes in KES, then confirm the assessment. See the printable [import duty guide](/downloads/kenya-import-duty-guide.pdf)."
+        },
+        {
+          "title": "Clearing & Forwarding",
+          "links": [
+            {
+              "label": "Learn More",
+              "href": "/clearing-forwarding.html"
+            }
+          ],
+          "body": "Learn about our customs clearance services including documentation, inspections, and duty payments at Mombasa and Nairobi."
+        },
+        {
+          "title": "Mombasa Customs Clearance",
+          "links": [
+            {
+              "label": "View Service",
+              "href": "/mombasa-customs-clearance.html"
+            }
+          ],
+          "body": "Port clearance support for import, export and transit cargo. Download the [Mombasa clearance checklist](/downloads/mombasa-clearance-checklist.pdf)."
+        },
+        {
+          "title": "Nairobi ICD Clearance",
+          "links": [
+            {
+              "label": "View Service",
+              "href": "/nairobi-icd-customs-clearance.html"
+            }
+          ],
+          "body": "Inland container depot customs support for Nairobi-based importers and container cargo."
+        },
+        {
+          "title": "JKIA Air Cargo Clearance",
+          "links": [
+            {
+              "label": "View Service",
+              "href": "/jkia-air-cargo-clearance.html"
+            }
+          ],
+          "body": "Customs support for urgent air cargo, courier freight, spare parts and regulated goods."
+        },
+        {
+          "title": "Ocean Freight Services",
+          "links": [
+            {
+              "label": "Explore Services",
+              "href": "/ocean-freight.html"
+            }
+          ],
+          "body": "Compare container options and quote inclusions with our printable [FCL/LCL shipping guide](/downloads/fcl-lcl-shipping-guide.pdf)."
+        },
+        {
+          "title": "Regional Transport",
+          "links": [
+            {
+              "label": "View Routes",
+              "href": "/overland-transport.html"
+            }
+          ],
+          "body": "Overland delivery to Uganda, Rwanda, Burundi, DRC, South Sudan, and Tanzania via established transit corridors."
+        },
+        {
+          "title": "Transit Cargo",
+          "links": [
+            {
+              "label": "View Routes",
+              "href": "/transit-cargo-uganda-rwanda-drc-south-sudan.html"
+            }
+          ],
+          "body": "Transit cargo support from Mombasa to Uganda, Rwanda, DRC, South Sudan and Burundi."
+        },
+        {
+          "title": "Jebel Ali Transit Time",
+          "links": [
+            {
+              "label": "View Guide",
+              "href": "/jebel-ali-to-mombasa-transit-time.html"
+            }
+          ],
+          "body": "See how many sea freight days shipments usually take from Jebel Ali to Mombasa and what adds extra time after vessel arrival."
+        },
+        {
+          "title": "1 CBM Shipping Cost",
+          "links": [
+            {
+              "label": "View Cost Guide",
+              "href": "/shipping-cost-from-china-to-kenya-1-cbm.html"
+            }
+          ],
+          "body": "Compare small-shipment LCL pricing, timing and cost drivers for moving 1 CBM from China to Kenya."
+        },
+        {
+          "title": "South Africa Vehicle Import",
+          "links": [
+            {
+              "label": "View Guide",
+              "href": "/import-car-from-south-africa-to-kenya.html"
+            }
+          ],
+          "body": "Plan eligible South African vehicle imports. Prepare your documents with the [vehicle import checklist](/downloads/vehicle-import-checklist.pdf)."
+        },
+        {
+          "title": "Bonded Warehouse Kenya",
+          "links": [
+            {
+              "label": "View Guide",
+              "href": "/customs-bonded-warehouse-kenya.html"
+            }
+          ],
+          "body": "Understand duty-deferred storage, customs bonded warehouse use cases and cargo handling support in Mombasa and Nairobi."
+        }
       ]
     },
     {
-      "type": "text",
+      "type": "section",
       "title": "Frequently Asked Questions",
-      "body": "Customs clearance at Mombasa port typically takes 24-72 hours depending on cargo type, documentation completeness, and inspection requirements. Kenya Tradex works to expedite this process through proper documentation and KRA compliance.",
-      "paragraphs": [
-        "Key documents include Import Declaration Form (IDF), Bill of Lading or Airway Bill, Commercial Invoice, Packing List, Certificate of Origin (for EAC preferential rates), and Form C. Kenya Tradex handles all documentation for seamless clearance.",
-        "A transit bond is a customs guarantee that allows cargo to move from Mombasa port to landlocked East African countries without paying import duties until final destination. Kenya Tradex manages transit bonds for Uganda, Rwanda, Burundi, DRC, and South Sudan."
+      "faq": [
+        {
+          "question": "How long does customs clearance take at Mombasa port?",
+          "answer": "Customs clearance at Mombasa port typically takes 24-72 hours depending on cargo type, documentation completeness, and inspection requirements. Kenya Tradex works to expedite this process through proper documentation and KRA compliance."
+        },
+        {
+          "question": "What documents are required for importing goods to Kenya?",
+          "answer": "Typical documents include the IDF where applicable, Bill of Lading or Airway Bill, Commercial Invoice, Packing List and customs entry. A Certificate of Origin is generally required for imports into Kenya, subject to KRA exceptions including used goods and used vehicles. Preferential duty claims need separate scheme-compliant proof of origin."
+        },
+        {
+          "question": "What is a transit bond and how does it work?",
+          "answer": "A transit bond secures duties and taxes while bonded cargo moves under customs control to its declared destination. SCT cargo with destination taxes already paid is distinct and does not require that guarantee. Destination declarations, release and border controls still apply."
+        }
       ]
     },
     {
-      "type": "newsletter",
+      "type": "section",
       "title": "Stay Informed on Trade Regulations",
-      "body": "Get monthly updates on customs policy changes, new import regulations, and practical logistics tips delivered to your inbox. No spam, unsubscribe anytime."
-    },
-    {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "Related services: Clearing & Forwarding | Customs Consultancy | Import Duty Calculator"
+      "paragraphs": [
+        "Get monthly updates on customs policy changes, new import regulations, and practical logistics tips delivered to your inbox. No spam, unsubscribe anytime."
       ]
     }
   ],
-  "faq": [],
   "form": {
     "id": "blog-form",
-    "pageName": "Kenya Logistics Blog Inquiry",
+    "pageName": "Blog Newsletter Signup",
     "title": "Request Kenya Tradex support",
     "intro": "Share the cargo file basics and Kenya Tradex will respond with the next practical step.",
-    "submitLabel": "Send quote request",
+    "submitLabel": "Subscribe to Updates",
     "successMessage": "Request received. Kenya Tradex will respond shortly.",
     "fields": [
       {
-        "name": "name",
-        "label": "Full Name",
-        "type": "text",
-        "placeholder": "Full Name *",
-        "required": true
+        "name": "service",
+        "label": "service",
+        "type": "hidden",
+        "value": "Newsletter Updates"
       },
       {
-        "name": "email",
-        "label": "Email Address",
-        "type": "email",
-        "placeholder": "Email Address *",
-        "required": true
-      },
-      {
-        "name": "phone",
-        "label": "Phone Number",
-        "type": "tel",
-        "placeholder": "(254) ___ ___ ___"
+        "name": "destination",
+        "label": "destination",
+        "type": "hidden",
+        "value": "Kenya"
       },
       {
         "name": "message",
-        "label": "Cargo details",
-        "type": "textarea",
-        "placeholder": "Cargo details: type, volume, origin, destination, timing and any document or border requirements. *",
+        "label": "message",
+        "type": "hidden",
+        "value": "Please subscribe me to Kenya Tradex trade regulation and logistics updates."
+      },
+      {
+        "name": "name",
+        "label": "Your name",
+        "type": "text",
+        "placeholder": "Your name"
+      },
+      {
+        "name": "email",
+        "label": "Email address",
+        "type": "email",
+        "placeholder": "Your email address",
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20have%20a%20logistics%20question"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Kenya Logistics Blog | Freight, Customs & Trade",
+      "og:description": "Kenya logistics guides on customs clearance, import duty, transit bonds, freight forwarding and East African cargo movement.",
+      "og:url": "https://kenyatradex.africa/blog.html",
+      "og:image": "https://kenyatradex.africa/images/blog-hero-1200.webp",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:locale": "en_KE"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Kenya Logistics Blog | Freight, Customs & Trade",
+      "twitter:description": "Kenya logistics guides on customs clearance, import duty, transit bonds, freight forwarding and East African cargo movement."
+    },
+    "meta": {
+      "author": "Kenya Tradex Customs Team",
+      "geo.region": "KE",
+      "geo.placename": "Mombasa, Kenya"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://kenyatradex.africa/#organization",
+        "name": "Kenya Tradex",
+        "alternateName": "Kenya Tradex Logistics",
+        "url": "https://kenyatradex.africa/",
+        "logo": "https://kenyatradex.africa/images/kenya-tradex-logo.png",
+        "email": "info@kenyatradex.africa",
+        "telephone": "+254721596259",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ],
+        "sameAs": [
+          "https://wa.me/254721596259",
+          "https://www.facebook.com/kenyatradex",
+          "https://www.instagram.com/kenyatradex/",
+          "https://www.linkedin.com/company/kenya-tradex"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Blog",
+        "name": "Kenya Tradex Logistics Blog",
+        "description": "Expert guides on freight forwarding, customs clearance, import duties, and trade logistics in Kenya and East Africa.",
+        "url": "https://kenyatradex.africa/blog.html",
+        "publisher": {
+          "@id": "https://kenyatradex.africa/#organization"
+        },
+        "inLanguage": "en-KE",
+        "dateModified": "2026-11-08"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://kenyatradex.africa/blog.html"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "How to Clear Goods at Mombasa Port: A Complete Step-by-Step Guide",
+        "description": "A comprehensive walkthrough of the customs clearance process at the Port of Mombasa, from arrival notification to releasing your cargo.",
+        "datePublished": "2026-04-08",
+        "dateModified": "2026-11-08",
+        "timeRequired": "PT8M",
+        "author": {
+          "@type": "Organization",
+          "name": "Kenya Tradex",
+          "url": "https://kenyatradex.africa/about.html#editorial-team",
+          "@id": "https://kenyatradex.africa/#organization"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Kenya Tradex",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://kenyatradex.africa/images/kenya-tradex-logo.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "id": "https://kenyatradex.africa/blog/how-to-clear-customs-at-mombasa-port.html"
+        },
+        "image": "https://kenyatradex.africa/images/blog/mombasa-customs-guide-1000.webp"
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "weekly",
+    "priority": "0.8",
+    "order": 26
   }
 }

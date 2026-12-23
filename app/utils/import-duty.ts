@@ -1,6 +1,6 @@
-export type FuelType = "petrol" | "diesel" | "hybrid" | "electric";
+export type FuelType = "petrol" | "diesel" | "hybrid-petrol" | "hybrid-diesel" | "electric";
 export type VehicleAge = "new" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8";
-export type CargoType = "raw" | "capital" | "finished" | "specialized" | "selected";
+export type CargoType = "raw" | "capital" | "finished" | "specialized" | "selected" | "vat_only";
 
 export const depreciationRates: Record<VehicleAge, number> = {
   new: 0,
@@ -20,6 +20,7 @@ export const cargoDutyRates: Record<CargoType, number> = {
   finished: 0.25,
   specialized: 0.35,
   selected: 0.45,
+  vat_only: 0,
 };
 
 export const fallbackExchangeRates: Record<string, number> = {
@@ -46,7 +47,9 @@ export function getVehicleDivisor(fuel: FuelType, engineCc: number) {
 
 export function getVehicleExciseRate(fuel: FuelType, engineCc: number) {
   if (fuel === "electric") return 0.1;
-  if (fuel === "hybrid") return 0.2;
+  // His instruction of 3 December 2026: hybrids by combustion fuel, whatever the engine size.
+  if (fuel === "hybrid-petrol") return 0.25;
+  if (fuel === "hybrid-diesel") return 0.35;
   if (engineCc <= 1500) return 0.2;
   if ((fuel === "petrol" && engineCc > 3000) || (fuel === "diesel" && engineCc > 2500)) return 0.35;
   return 0.25;

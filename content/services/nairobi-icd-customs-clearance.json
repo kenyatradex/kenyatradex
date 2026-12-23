@@ -2,39 +2,46 @@
   "path": "/nairobi-icd-customs-clearance.html",
   "slug": "nairobi-icd-customs-clearance",
   "title": "Nairobi ICD Customs Clearance | Inland Container Depot Support",
-  "description": "Nairobi ICD customs clearance support for container cargo, document review, inspection coordination, cargo release and delivery planning.",
+  "description": "Nairobi ICD customs clearance: confirm container availability, customs and line release, depot collection, local delivery and empty-container return.",
   "canonical": "https://kenyatradex.africa/nairobi-icd-customs-clearance.html",
-  "image": "/images/clearing-forwarding-hero-1200.jpg",
+  "image": "/images/nairobi-icd.webp",
   "hero": {
     "eyebrow": "Nairobi inland clearance",
     "heading": "Nairobi ICD customs clearance for container cargo moving inland.",
-    "lead": "Kenya Tradex supports importers whose containers are routed from Mombasa to Nairobi ICD, with customs file review, inspection coordination, release planning and final delivery support.",
-    "image": "/images/clearing-forwarding-hero-1200.jpg",
+    "lead": "Kenya Tradex coordinates customs review, depot availability, collection and final delivery for containers routed from Mombasa to Nairobi ICD. Content updated November 8, 2026.",
+    "actions": [
+      {
+        "label": "Request an ICD clearance quote",
+        "href": "/#quote-form"
+      }
+    ],
+    "image": "/images/nairobi-icd.webp",
     "imageAlt": "Nairobi ICD customs clearance for container cargo moving inland."
   },
   "blocks": [
     {
-      "type": "text",
-      "title": "Nairobi ICD customs clearance for container cargo moving inland.",
-      "body": "Kenya Tradex supports importers whose containers are routed from Mombasa to Nairobi ICD, with customs file review, inspection coordination, release planning and final delivery support."
-    },
-    {
-      "type": "list",
+      "type": "section",
       "title": "What Nairobi ICD clearance needs to get right",
-      "body": "Nairobi ICD clearance is different from a normal port-only file because the cargo has already moved inland and the next pressure point is usually local release, unpacking, storage or delivery to a Nairobi-area facility. Kenya Tradex helps keep the customs file, inspection plan and final delivery plan connected.",
       "paragraphs": [
-        "Invoice, packing list, Bill of Lading, IDF, permits and importer details should be checked before cargo reaches the inland depot.",
-        "Selected cargo may need physical inspection, verification or additional documentation before final release can proceed.",
-        "After release, delivery should be planned around warehouse receiving windows, transport capacity and any storage exposure."
+        "Vessel arrival at Mombasa does not mean a container is available at Nairobi ICD. Confirm inland routing, rail or road transfer status, arrival at the named depot and physical availability before dispatching a collection truck. Customs release, shipping-line delivery order and depot pickup authority must all be in place."
       ],
-      "items": [
-        "Document readiness: Invoice, packing list, Bill of Lading, IDF, permits and importer details should be checked before cargo reaches the inland depot.",
-        "Inspection planning: Selected cargo may need physical inspection, verification or additional documentation before final release can proceed.",
-        "Delivery timing: After release, delivery should be planned around warehouse receiving windows, transport capacity and any storage exposure."
+      "cards": [
+        {
+          "title": "Document readiness",
+          "body": "Check invoice, packing list, Bill of Lading, IDF, permits, importer authority, inland movement references and shipping-line release requirements before depot arrival."
+        },
+        {
+          "title": "Inspection planning",
+          "body": "Confirm customs entry and any agency hold or inspection selection; arrange the depot handling needed for examination before expecting final release."
+        },
+        {
+          "title": "Delivery timing",
+          "body": "Book the truck against confirmed availability, depot pickup instructions and the receiver's unloading window, not vessel ETA alone."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Useful for Nairobi-based importers",
       "items": [
         "Retail, manufacturing and trading cargo routed inland after Mombasa arrival.",
@@ -44,56 +51,60 @@
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Before and after ICD release",
-      "body": "Confirm customs documents, agency permits, importer details, inspection status and expected duty/tax handling before the file reaches a last-minute hold.",
-      "paragraphs": [
-        "Coordinate inspection, release status, depot handling and cargo handover so container movement is not delayed by missing instructions.",
-        "Plan local delivery, unpacking, storage or cross-docking around receiving windows and the cargo handling equipment needed at destination."
-      ],
-      "items": [
-        "Before release: Confirm customs documents, agency permits, importer details, inspection status and expected duty/tax handling before the file reaches a last-minute hold.",
-        "At the depot: Coordinate inspection, release status, depot handling and cargo handover so container movement is not delayed by missing instructions.",
-        "After release: Plan local delivery, unpacking, storage or cross-docking around receiving windows and the cargo handling equipment needed at destination."
+      "cards": [
+        {
+          "title": "Before release",
+          "body": "Confirm customs and agency release, the line's delivery order, depot location and container availability. Review depot storage separately from [carrier demurrage/detention free time](/ocean-freight.html#container-free-time)."
+        },
+        {
+          "title": "At the depot",
+          "body": "Settle applicable handling charges and confirm pickup authority, truck/driver details and collection instructions. Retain the gate-out equipment interchange record (EIR) and note container condition."
+        },
+        {
+          "title": "After release",
+          "body": "Agree delivery, unloading equipment and receiving hours. Return the empty to the shipping line's nominated depot by the confirmed deadline and retain its empty-return EIR; the return depot may differ from the pickup depot."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Nairobi ICD questions",
-      "body": "Importers whose containers are routed inland from Mombasa and whose warehouse, factory or customer is closer to Nairobi than the port.",
-      "paragraphs": [
-        "Bill of Lading, invoice, packing list, IDF, permits where applicable, consignee details and any inland movement or inspection references.",
-        "Plan truck timing, warehouse receiving, unpacking, storage exposure and local delivery from the inland depot to the final site."
-      ],
-      "items": [
-        "Who should use ICD clearance?: Importers whose containers are routed inland from Mombasa and whose warehouse, factory or customer is closer to Nairobi than the port.",
-        "What documents are needed?: Bill of Lading, invoice, packing list, IDF, permits where applicable, consignee details and any inland movement or inspection references.",
-        "What happens after release?: Plan truck timing, warehouse receiving, unpacking, storage exposure and local delivery from the inland depot to the final site."
+      "cards": [
+        {
+          "title": "Who should use ICD clearance?",
+          "body": "Importers whose containers are routed inland from Mombasa and whose warehouse, factory or customer is closer to Nairobi than the port."
+        },
+        {
+          "title": "What documents are needed?",
+          "body": "Bill of Lading, invoice, packing list, IDF, applicable permits, consignee authority, inland movement references, line delivery order and depot collection instructions."
+        },
+        {
+          "title": "What happens after release?",
+          "body": "Confirm depot availability and pickup authority, arrange a truck and unloading window, then return the empty to the nominated depot within the carrier's agreed time. Keep gate-out and empty-return EIRs."
+        }
       ]
     },
     {
-      "type": "text",
+      "type": "section",
       "title": "Related services",
-      "body": "Compare this page with Mombasa customs clearance , clearing and forwarding , warehousing in Nairobi and Mombasa , and Kenya import duty calculator ."
+      "paragraphs": [
+        "Compare this page with [Mombasa customs clearance](/mombasa-customs-clearance.html), [clearing and forwarding](/clearing-forwarding.html), [warehousing in Nairobi and Mombasa](/warehousing.html), and [Kenya import duty calculator](/import-duty-calculator.html)."
+      ]
     },
     {
-      "type": "text",
+      "type": "section",
       "title": "Plan the ICD clearance file early.",
-      "body": "Share your shipment route, cargo type and expected ICD handling needs so Kenya Tradex can advise the next step."
-    }
-  ],
-  "faq": [
-    {
-      "question": "Who should use Nairobi ICD customs clearance?",
-      "answer": "Nairobi ICD clearance is useful for importers whose container cargo is routed inland from Mombasa to Nairobi, especially manufacturers, traders, retailers and distributors whose warehouses or factories are closer to Nairobi than the port."
-    },
-    {
-      "question": "What documents are needed for Nairobi ICD clearance?",
-      "answer": "Typical documents include Bill of Lading, commercial invoice, packing list, IDF, permits where applicable, consignee details and any release or inspection references connected to the inland container movement."
-    },
-    {
-      "question": "What should be planned after cargo is released from Nairobi ICD?",
-      "answer": "After release, importers should plan truck availability, warehouse receiving windows, unpacking needs, storage exposure, local delivery routing and any follow-on distribution from Nairobi."
+      "paragraphs": [
+        "Share your shipment route, cargo type and expected ICD handling needs so Kenya Tradex can advise the next step."
+      ],
+      "links": [
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20Nairobi%20ICD%20customs%20clearance%20support"
+        }
+      ]
     }
   ],
   "form": {
@@ -132,5 +143,98 @@
         "required": true
       }
     ]
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Nairobi ICD Customs Clearance | Inland Container Depot Support",
+      "og:description": "Nairobi ICD customs clearance: confirm container availability, customs and line release, depot collection, local delivery and empty-container return.",
+      "og:url": "https://kenyatradex.africa/nairobi-icd-customs-clearance.html",
+      "og:image": "https://kenyatradex.africa/images/clearing-forwarding-hero-1200.webp"
+    },
+    "twitter": {},
+    "meta": {},
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/nairobi-icd-customs-clearance.html#service",
+        "name": "Nairobi ICD Customs Clearance Services",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://kenyatradex.africa/#organization",
+          "name": "Kenya Tradex"
+        },
+        "areaServed": [
+          "Nairobi",
+          "Kenya"
+        ],
+        "serviceType": [
+          "Nairobi ICD customs clearance",
+          "Inland container depot clearance",
+          "Cargo release coordination"
+        ],
+        "description": "Kenya Tradex coordinates customs review, depot availability, collection and final delivery for containers routed from Mombasa to Nairobi ICD. Content updated November 8, 2026."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who should use ICD clearance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Importers whose containers are routed inland from Mombasa and whose warehouse, factory or customer is closer to Nairobi than the port."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What documents are needed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bill of Lading, invoice, packing list, IDF, applicable permits, consignee authority, inland movement references, line delivery order and depot collection instructions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens after release?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Confirm depot availability and pickup authority, arrange a truck and unloading window, then return the empty to the nominated depot within the carrier's agreed time. Keep gate-out and empty-return EIRs."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Nairobi ICD Customs Clearance",
+            "item": "https://kenyatradex.africa/nairobi-icd-customs-clearance.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.85",
+    "order": 23,
+    "image": "/images/overland-transport-hero-1200.jpg",
+    "imageTitle": "Nairobi ICD customs clearance support by Kenya Tradex"
   }
 }

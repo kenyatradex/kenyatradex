@@ -4,110 +4,166 @@
   "title": "Warehousing in Mombasa & Nairobi | Cargo Storage | Kenya Tradex",
   "description": "Warehousing in Mombasa and Nairobi for cargo storage, inventory handling, cross-docking, pick and pack and onward distribution.",
   "canonical": "https://kenyatradex.africa/warehousing.html",
-  "image": "/images/warehousing-hero.jpg",
+  "image": "/images/warehousing-hero-1200.webp",
   "hero": {
-    "eyebrow": "",
-    "heading": "Warehousing in Mombasa and Nairobi for bonded storage, cargo handling and distribution support.",
-    "lead": "Kenya Tradex supports warehousing in Mombasa and Nairobi for businesses that need bonded storage, private warehousing, 24/7 security, inventory management, pick & pack services, cross-docking and onward distribution planning across Kenya and regional markets.",
-    "image": "/images/warehousing-hero.jpg",
-    "imageAlt": "Warehousing in Mombasa and Nairobi for bonded storage, cargo handling and distribution support."
+    "eyebrow": "Cargo Storage & Distribution Planning",
+    "heading": "Warehousing in Mombasa and Nairobi for cargo storage, handling and distribution.",
+    "lead": "Kenya Tradex coordinates suitable storage, cargo receipt, stock records, picking and dispatch around your shipment needs. Facility availability, operator responsibilities, handling equipment, security arrangements and charges are confirmed in the storage proposal.",
+    "paragraphs": [
+      "**Updated November 8, 2026** | Published by [Kenya Tradex Logistics Team](/about.html#editorial-team)"
+    ],
+    "actions": [
+      {
+        "label": "Request a warehousing quote",
+        "href": "#quote-form"
+      },
+      {
+        "label": "Learn more",
+        "href": "#details"
+      }
+    ],
+    "image": "/images/warehousing-hero-1200.webp",
+    "imageAlt": "Cargo warehousing and storage support in Mombasa and Nairobi with 24/7 security"
   },
   "blocks": [
     {
-      "type": "text",
-      "title": "Warehousing in Mombasa and Nairobi for bonded storage, cargo handling and distribution support.",
-      "body": "Kenya Tradex supports warehousing in Mombasa and Nairobi for businesses that need bonded storage, private warehousing, 24/7 security, inventory management, pick & pack services, cross-docking and onward distribution planning across Kenya and regional markets.",
+      "type": "continued",
       "paragraphs": [
-        "Updated April 20, 2026 | Reviewed by Kenya Tradex warehousing team"
+        "Bonded warehouses",
+        "Site security checks",
+        "Mombasa & Nairobi",
+        "Distribution support",
+        "Related services: [Clearing & Forwarding](/clearing-forwarding.html) | [Ocean Freight](/ocean-freight.html) | [Overland Transport](/overland-transport.html) | [Air Freight](/air-freight.html)"
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Warehousing support for cargo moving through Kenya",
-      "body": "Kenya Tradex provides secure, scalable warehousing solutions strategically located in Mombasa (near the port) and Nairobi (regional distribution hub) . We offer both bonded warehousing for duty-deferred storage and private warehousing for general cargo. Our facilities feature 24/7 security and CCTV monitoring to ensure your cargo is protected at all times.",
-      "items": [
-        "Bonded Warehousing – Duty-deferred storage for imported goods (customs bond)",
-        "Private Warehousing – General cargo storage with full duty paid",
-        "24/7 Security & CCTV Monitoring – Fully secured facilities with round-the-clock protection",
-        "Inventory Management & Stock Reporting – Real-time visibility of your cargo",
-        "Cross-Docking & Order Fulfillment – Rapid redistribution for time-sensitive cargo",
-        "Short-term (Daily/Weekly) & Long-term Contracts – Flexible terms to match your needs",
-        "Pick & Pack Services – Ready for distribution and last-mile delivery",
-        "Cargo Insurance Available – Comprehensive coverage options for peace of mind"
+      "id": "details",
+      "paragraphs": [
+        "Kenya Tradex coordinates storage options in **Mombasa** and **Nairobi**, including third-party or partner-operated facilities where appropriate. This does not imply that Kenya Tradex owns the facilities. Before receipt, the proposal should name the storage operator, location, agreed services and each party's responsibility. General storage normally holds duty-paid or otherwise customs-released cargo; goods remaining under customs control need a [suitable bonded storage arrangement](/customs-bonded-warehouse-kenya.html)."
+      ],
+      "cards": [
+        {
+          "title": "2",
+          "body": "City service areas"
+        },
+        {
+          "title": "By site",
+          "body": "Security arrangements"
+        },
+        {
+          "title": "Flexible",
+          "body": "Terms Available"
+        },
+        {
+          "title": "6",
+          "body": "Countries Served"
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "continued",
+      "items": [
+        "**Bonded Warehousing** – Duty-deferred storage for imported goods (customs bond)",
+        "**Private Warehousing** – General cargo storage with full duty paid",
+        "**Site security** – Confirm guarding, CCTV coverage, access controls and operating hours with the named operator; security is not a zero-loss guarantee.",
+        "**Stock records** – Agree SKU/batch references, receipt quantities, discrepancy reporting and stock-report frequency; real-time systems are not assumed.",
+        "**Cross-Docking & Order Fulfillment** – Rapid redistribution for time-sensitive cargo",
+        "**Storage terms** – Confirm the charging unit (pallet, CBM or floor area), minimum period, inbound/outbound handling, forklift or labour charges and release notice.",
+        "**Pick & Pack Services** – Ready for distribution and last-mile delivery",
+        "**Insurance and liability** – Confirm who arranges cargo cover, the insured value, exclusions and operator liability limits; storage charges do not imply all-risk insurance."
+      ]
+    },
+    {
+      "type": "section",
       "title": "Warehousing locations and use cases",
-      "body": "Storage needs can vary depending on whether the cargo is linked to port activity, inland distribution, project logistics or multi-country delivery planning. Kenya Tradex supports warehousing needs linked to both Mombasa and Nairobi operations.",
+      "paragraphs": [
+        "Storage needs can vary depending on whether the cargo is linked to port activity, inland distribution, project logistics or multi-country delivery planning. Kenya Tradex supports warehousing needs linked to both Mombasa and Nairobi operations."
+      ],
       "items": [
-        "Mombasa Warehouse: Minutes from Mombasa port — ideal for rapid cargo transfer, customs clearance, and transit bonding to Uganda, Rwanda, DRC, and South Sudan.",
-        "Nairobi Warehouse: Strategic distribution hub for Kenya and regional exports — perfect for inventory serving local and East African markets.",
-        "Importers & Exporters – Temporary storage before customs clearance",
-        "Manufacturers – Raw material and finished goods storage",
-        "Distributors & Wholesalers – Regional inventory hubs",
-        "E-commerce Businesses – Fulfillment and last-mile distribution",
-        "Project Cargo Clients – Temporary storage for equipment and machinery"
+        "**Mombasa storage planning:** Confirm the proposed site's distance from port/CFS, truck access, customs status and handling capability before agreeing transfer costs.",
+        "**Nairobi storage planning:** Confirm the site, receiving hours, unloading equipment and dispatch requirements for local inventory or regional distribution."
       ]
     },
     {
-      "type": "list",
+      "type": "continued",
+      "items": [
+        "**Importers & Exporters** – Temporary holding after release or before export handover; uncleared goods require an authorised customs-controlled location.",
+        "**Manufacturers** – Raw material and finished goods storage",
+        "**Distributors & Wholesalers** – Regional inventory hubs",
+        "**E-commerce Businesses** – Fulfillment and last-mile distribution",
+        "**Project Cargo Clients** – Temporary storage for equipment and machinery"
+      ]
+    },
+    {
+      "type": "section",
       "title": "How the warehousing process works",
       "items": [
-        "Step 1: Request a quote with your storage requirements (cargo type, volume, duration, location)",
-        "Step 2: We assign space and provide access terms based on your needs",
-        "Step 3: Cargo receipt and inventory registration with real-time tracking",
-        "Step 4: Real-time inventory tracking and reporting throughout storage period",
-        "Step 5: Release and distribution as needed, including pick & pack services"
+        "**Step 1:** Request a quote with your storage requirements (cargo type, volume, duration, location)",
+        "**Step 2:** Confirm the operator, space, receiving window, handling scope, charges, liability and release terms before delivery.",
+        "**Step 3:** Record package count, visible condition, marks and discrepancies on the goods receipt; record seal details where relevant. Receipt is not proof of unseen contents or insurance cover.",
+        "**Step 4:** Maintain agreed stock records and reporting, with picking, packing and any special handling authorised separately.",
+        "**Step 5:** Release against authorised instructions, required customs status, settled charges and a signed dispatch/handover record."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Warehousing questions",
-      "body": "Need a dedicated page? We also published a focused guide for customs bonded warehouse Kenya covering when bonded storage makes sense, who uses it, and how duty-deferred handling fits into the clearance process. Read the bonded warehouse guide .",
-      "items": [
-        "What warehousing services does Kenya Tradex provide? \nKenya Tradex supports bonded storage, private warehousing, 24/7 security, inventory management, pick & pack services, cross-docking and onward distribution planning in Mombasa and Nairobi.",
-        "What is bonded warehousing? \nBonded warehousing allows imported cargo to be stored under customs control before duty is settled for local release, subject to applicable customs rules and storage conditions.",
-        "Do you support short-term and longer-term storage? \nYes. Kenya Tradex supports storage planning for short-term (daily/weekly) and long-term (monthly/yearly) warehousing needs depending on cargo type and handling requirements.",
-        "Is your warehouse secure with 24/7 monitoring? \nYes. Kenya Tradex facilities feature 24/7 security and CCTV monitoring to ensure your cargo is protected at all times."
+      "id": "faq",
+      "faq": [
+        {
+          "question": "What warehousing services does Kenya Tradex provide?",
+          "answer": "Kenya Tradex coordinates general storage, stock records, handling, picking, cross-docking and distribution in Mombasa and Nairobi, subject to the named operator's agreed scope and availability. Bonded cargo needs a separately confirmed customs-controlled arrangement."
+        },
+        {
+          "question": "What is bonded warehousing?",
+          "answer": "Bonded warehousing allows imported cargo to be stored under customs control before duty is settled for local release, subject to applicable customs rules and storage conditions."
+        },
+        {
+          "question": "Do you support short-term and longer-term storage?",
+          "answer": "Yes. Kenya Tradex supports storage planning for short-term (daily/weekly) and long-term (monthly/yearly) warehousing needs depending on cargo type and handling requirements."
+        },
+        {
+          "question": "How are warehouse security and responsibility confirmed?",
+          "answer": "Confirm the facility operator, guarding, CCTV coverage, access hours, liability and insurance in the storage proposal. Arrangements vary by site; Kenya Tradex does not imply facility ownership or guarantee zero cargo loss."
+        }
       ]
     },
     {
-      "type": "list",
-      "title": "Additional legacy details",
-      "items": [
-        "Related services: Clearing & Forwarding | Ocean Freight | Overland Transport | Air Freight",
-        "What warehousing services does Kenya Tradex provide? Kenya Tradex supports bonded storage, private warehousing, 24/7 security, inventory management, pick & pack services, cross-docking and onward distribution planning in Mombasa and Nairobi.",
-        "What is bonded warehousing? Bonded warehousing allows imported cargo to be stored under customs control before duty is settled for local release, subject to applicable customs rules and storage conditions.",
-        "Do you support short-term and longer-term storage? Yes. Kenya Tradex supports storage planning for short-term (daily/weekly) and long-term (monthly/yearly) warehousing needs depending on cargo type and handling requirements.",
-        "Is your warehouse secure with 24/7 monitoring? Yes. Kenya Tradex facilities feature 24/7 security and CCTV monitoring to ensure your cargo is protected at all times.",
-        "Share the cargo details and our team will review the most suitable storage and handling arrangement for your shipment."
+      "type": "continued",
+      "paragraphs": [
+        "**Need a dedicated page?** We also published a focused guide for **customs bonded warehouse Kenya** covering when bonded storage makes sense, who uses it, and how duty-deferred handling fits into the clearance process. [Read the bonded warehouse guide](/customs-bonded-warehouse-kenya.html)."
       ]
     }
   ],
-  "faq": [
+  "sidebar": [
     {
-      "question": "What warehousing services does Kenya Tradex provide?",
-      "answer": "Kenya Tradex supports bonded storage, private warehousing, 24/7 security, inventory management, pick & pack services, cross-docking and onward distribution planning in Mombasa and Nairobi."
+      "type": "section",
+      "title": "Request a warehousing quote",
+      "level": 3,
+      "id": "quote-form",
+      "paragraphs": [
+        "Share the cargo details and our team will review the most suitable storage and handling arrangement for your shipment."
+      ]
     },
     {
-      "question": "What is bonded warehousing?",
-      "answer": "Bonded warehousing allows imported cargo to be stored under customs control before duty is settled for local release, subject to applicable customs rules and storage conditions."
-    },
-    {
-      "question": "Do you support short-term and longer-term storage?",
-      "answer": "Yes. Kenya Tradex supports storage planning for short-term (daily/weekly) and long-term (monthly/yearly) warehousing needs depending on cargo type and handling requirements."
-    },
-    {
-      "question": "Is your warehouse secure with 24/7 monitoring?",
-      "answer": "Yes. Kenya Tradex facilities feature 24/7 security and CCTV monitoring to ensure your cargo is protected at all times."
+      "type": "section",
+      "title": "Contact Kenya Tradex",
+      "level": 3,
+      "paragraphs": [
+        "[+254 721 596 259](tel:+254721596259)",
+        "[+254 786 850 801 (WhatsApp)](https://wa.me/254786850801)",
+        "[info@kenyatradex.africa](mailto:info@kenyatradex.africa)",
+        "Mombasa and Nairobi, Kenya"
+      ]
     }
   ],
   "form": {
-    "id": "warehousing-form",
-    "pageName": "Warehousing in Mombasa & Nairobi Inquiry",
-    "title": "Request Kenya Tradex support",
-    "intro": "Share the cargo file basics and Kenya Tradex will respond with the next practical step.",
+    "id": "warehouse-form",
+    "pageName": "Warehousing Inquiry",
+    "title": "Request a warehousing quote",
+    "intro": "Share the cargo details and our team will review the most suitable storage and handling arrangement for your shipment.",
     "submitLabel": "Send quote request",
     "successMessage": "Request received. Kenya Tradex will respond shortly.",
     "fields": [
@@ -132,12 +188,228 @@
         "placeholder": "(254) ___ ___ ___"
       },
       {
+        "name": "location",
+        "label": "Preferred location",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Preferred location *",
+          "Mombasa (near port)",
+          "Nairobi (distribution hub)",
+          "Either location"
+        ]
+      },
+      {
+        "name": "storage_type",
+        "label": "Storage type",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Storage type *",
+          "Bonded storage (duty-deferred)",
+          "Private warehousing (duty paid)",
+          "Cross-docking support",
+          "Not sure yet"
+        ]
+      },
+      {
+        "name": "duration",
+        "label": "Storage duration",
+        "type": "select",
+        "required": true,
+        "options": [
+          "Storage duration *",
+          "Short-term (days/weeks)",
+          "Medium-term (months)",
+          "Long-term (year+)"
+        ]
+      },
+      {
         "name": "message",
         "label": "Cargo details",
         "type": "textarea",
-        "placeholder": "Cargo details: type, volume, origin, destination, timing and any document or border requirements. *",
+        "placeholder": "Cargo details: type, volume (pallet count or square meters), handling needs, and any special requirements (pick & pack, insurance, etc.). *",
         "required": true
       }
     ]
+  },
+  "whatsapp": {
+    "label": "Quote via WhatsApp",
+    "href": "https://wa.me/254721596259?text=Hello%20Kenya%20Tradex%2C%20I%20need%20warehousing%20support%20in%20Mombasa%20or%20Nairobi"
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Warehousing in Mombasa & Nairobi | Cargo Storage | Kenya Tradex",
+      "og:description": "Warehousing in Mombasa and Nairobi for cargo storage, inventory handling, cross-docking, pick and pack and onward distribution.",
+      "og:url": "https://kenyatradex.africa/warehousing.html",
+      "og:image": "/images/warehousing-hero.webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Warehousing in Mombasa & Nairobi | Cargo Storage | Kenya Tradex",
+      "twitter:description": "Warehousing in Mombasa and Nairobi for cargo storage, inventory handling, cross-docking, pick and pack and onward distribution.",
+      "twitter:image": "/images/warehousing-hero.webp"
+    },
+    "meta": {
+      "author": "Kenya Tradex",
+      "geo.region": "KE",
+      "geo.placename": "Mombasa, Kenya",
+      "geo.position": "-4.0435;39.6682",
+      "ICBM": "-4.0435, 39.6682"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://kenyatradex.africa/#organization",
+        "name": "Kenya Tradex",
+        "alternateName": "Kenya Tradex Logistics",
+        "url": "https://kenyatradex.africa/",
+        "logo": "/images/kenya-tradex-logo.png",
+        "email": "info@kenyatradex.africa",
+        "telephone": "+254721596259",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Kenya"
+          },
+          {
+            "@type": "Country",
+            "name": "Uganda"
+          },
+          {
+            "@type": "Country",
+            "name": "Rwanda"
+          },
+          {
+            "@type": "Country",
+            "name": "Burundi"
+          },
+          {
+            "@type": "Country",
+            "name": "Democratic Republic of the Congo"
+          },
+          {
+            "@type": "Country",
+            "name": "South Sudan"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/warehousing.html#service",
+        "name": "Warehousing Services in Mombasa and Nairobi",
+        "provider": {
+          "@id": "https://kenyatradex.africa/#organization"
+        },
+        "serviceType": [
+          "Warehousing",
+          "Bonded storage",
+          "Private warehousing",
+          "24/7 security",
+          "Inventory management",
+          "Pick & pack services",
+          "Cross-docking",
+          "Distribution planning"
+        ],
+        "areaServed": [
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Democratic Republic of the Congo",
+          "South Sudan",
+          "Tanzania"
+        ],
+        "description": "Kenya Tradex coordinates suitable storage, cargo receipt, stock records, picking and dispatch around your shipment needs. Facility availability, operator responsibilities, handling equipment, security arrangements and charges are confirmed in the storage proposal."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What warehousing services does Kenya Tradex provide?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kenya Tradex coordinates general storage, stock records, handling, picking, cross-docking and distribution in Mombasa and Nairobi, subject to the named operator's agreed scope and availability. Bonded cargo needs a separately confirmed customs-controlled arrangement."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is bonded warehousing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bonded warehousing allows imported cargo to be stored under customs control before duty is settled for local release, subject to applicable customs rules and storage conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you support short-term and longer-term storage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Kenya Tradex supports storage planning for short-term (daily/weekly) and long-term (monthly/yearly) warehousing needs depending on cargo type and handling requirements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are warehouse security and responsibility confirmed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Confirm the facility operator, guarding, CCTV coverage, access hours, liability and insurance in the storage proposal. Arrangements vary by site; Kenya Tradex does not imply facility ownership or guarantee zero cargo loss."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Warehousing",
+            "item": "https://kenyatradex.africa/warehousing.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.8",
+    "order": 5
   }
 }

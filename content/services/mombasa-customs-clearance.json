@@ -1,109 +1,120 @@
 {
   "path": "/mombasa-customs-clearance.html",
   "slug": "mombasa-customs-clearance",
-  "title": "Mombasa Customs Clearance Agent | Port Clearance Services | Kenya Tradex",
-  "description": "Mombasa customs clearance support for import, export and transit cargo at the Port of Mombasa with document review and cargo release planning.",
+  "title": "Mombasa Customs Clearance | Kenya Tradex",
+  "description": "Mombasa customs clearance: document review, KRA release, shipping-line delivery orders, terminal or CFS collection and storage-cost planning.",
   "canonical": "https://kenyatradex.africa/mombasa-customs-clearance.html",
-  "image": "/images/clearing-forwarding-hero-1200.jpg",
+  "image": "/images/clearing-forwarding-hero-1200.webp",
   "hero": {
     "eyebrow": "Port of Mombasa customs support",
     "heading": "Mombasa customs clearance for import, export and transit cargo.",
-    "lead": "Kenya Tradex helps importers prepare clearance documents, manage duty and tax requirements, coordinate inspections, and plan cargo release from the Port of Mombasa to Kenya and regional destinations.",
-    "image": "/images/clearing-forwarding-hero-1200.jpg",
+    "lead": "Kenya Tradex coordinates the customs file, shipping-line release and terminal or CFS collection plan for cargo moving through Mombasa to Kenya and regional destinations. Content updated November 8, 2026.",
+    "actions": [
+      {
+        "label": "Request a Mombasa clearance quote",
+        "href": "/#quote-form"
+      }
+    ],
+    "image": "/images/clearing-forwarding-hero-1200.webp",
     "imageAlt": "Mombasa customs clearance for import, export and transit cargo."
   },
   "blocks": [
     {
-      "type": "text",
-      "title": "Mombasa customs clearance for import, export and transit cargo.",
-      "body": "Kenya Tradex helps importers prepare clearance documents, manage duty and tax requirements, coordinate inspections, and plan cargo release from the Port of Mombasa to Kenya and regional destinations."
-    },
-    {
-      "type": "list",
+      "type": "section",
       "title": "When this service is the right fit",
-      "body": "FCL and LCL cargo arriving by sea through Mombasa that needs document review, customs entry support, release coordination and delivery planning.",
-      "paragraphs": [
-        "Shipments moving beyond Kenya to Uganda, Rwanda, Burundi, DRC or South Sudan that need transit bond and corridor planning.",
-        "Cargo that needs permits, inspection coordination, tariff review, valuation checks or importer guidance before port arrival."
-      ],
-      "items": [
-        "Container imports: FCL and LCL cargo arriving by sea through Mombasa that needs document review, customs entry support, release coordination and delivery planning.",
-        "Transit cargo: Shipments moving beyond Kenya to Uganda, Rwanda, Burundi, DRC or South Sudan that need transit bond and corridor planning.",
-        "Regulated goods: Cargo that needs permits, inspection coordination, tariff review, valuation checks or importer guidance before port arrival."
+      "cards": [
+        {
+          "title": "Container imports",
+          "body": "FCL and LCL cargo arriving by sea through Mombasa that needs document review, customs entry support, release coordination and delivery planning."
+        },
+        {
+          "title": "Transit cargo",
+          "body": "Shipments moving beyond Kenya to Uganda, Rwanda, Burundi, DRC or South Sudan that need transit bond and corridor planning."
+        },
+        {
+          "title": "Regulated goods",
+          "body": "Cargo that needs permits, inspection coordination, tariff review, valuation checks or importer guidance before port arrival."
+        }
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Mombasa port clearance process",
-      "body": "Mombasa clearance works best when the customs file is prepared before the shipment reaches a pressure point. Kenya Tradex checks the cargo description, consignee details, value basis, permits and final destination so the clearance path matches the shipment instead of forcing every file through the same workflow.",
-      "items": [
-        "Review Bill of Lading, commercial invoice, packing list, IDF and permits before vessel arrival.",
-        "Check HS code, customs value, duty exposure and inspection risk early to reduce avoidable delays.",
-        "Coordinate customs entry, inspection handling, port release, storage decisions and onward delivery.",
-        "Plan regional transit movement where cargo is not destined for Kenya."
-      ]
-    },
-    {
-      "type": "list",
-      "title": "Documents and decisions to prepare early",
-      "body": "The invoice, packing list and Bill of Lading should describe the same cargo, consignee and shipment terms. Small mismatches can trigger avoidable clarification before release.",
       "paragraphs": [
-        "HS code, customs value, IDF status and permits should be reviewed before arrival, especially for regulated cargo, machinery, food items, electronics and mixed consignments.",
-        "Local delivery, bonded storage, Nairobi movement or regional transit should be selected early so transport, storage and customs requirements do not collide after release."
+        "KRA customs release, the shipping line's delivery order and KPA terminal or CFS release are separate checks. Confirm the Bill of Lading release method, line charges, terminal allocation, inspection status and collection authority before booking a truck. A customs-released container may still be unavailable for collection."
       ],
       "items": [
-        "Document match: The invoice, packing list and Bill of Lading should describe the same cargo, consignee and shipment terms. Small mismatches can trigger avoidable clarification before release.",
-        "Duty and agency checks: HS code, customs value, IDF status and permits should be reviewed before arrival, especially for regulated cargo, machinery, food items, electronics and mixed consignments.",
-        "Release plan: Local delivery, bonded storage, Nairobi movement or regional transit should be selected early so transport, storage and customs requirements do not collide after release."
+        "Review Bill of Lading, commercial invoice, packing list, IDF, permits and consignee authority before vessel arrival.",
+        "Check HS code, customs value, applicable taxes and agency inspection requirements before customs entry.",
+        "Obtain KRA release, resolve shipping-line delivery order requirements, and confirm terminal/CFS charges and pickup instructions.",
+        "Book transport only against confirmed cargo availability; agree delivery, unpacking and the nominated empty-return depot or regional transit plan."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
+      "title": "Documents and decisions to prepare early",
+      "cards": [
+        {
+          "title": "Document match",
+          "body": "The invoice, packing list and Bill of Lading should describe the same cargo, consignee and shipment terms. Small mismatches can trigger avoidable clarification before release."
+        },
+        {
+          "title": "Duty and agency checks",
+          "body": "HS code, customs value, IDF status and permits should be reviewed before arrival, especially for regulated cargo, machinery, food items, electronics and mixed consignments."
+        },
+        {
+          "title": "Release plan",
+          "body": "Local delivery, bonded storage, Nairobi movement or regional transit should be selected early so transport, storage and customs requirements do not collide after release."
+        }
+      ]
+    },
+    {
+      "type": "section",
       "title": "Common Mombasa clearance risks",
       "items": [
-        "Vessel arrives before the importer has shared complete cargo documents.",
-        "Product descriptions are too general for confident tariff classification or permit review.",
-        "Cargo is selected for inspection but the importer, transporter or warehouse plan is not ready.",
-        "Transit cargo is cleared as a port file before the bond, route and final destination requirements are aligned."
+        "Vessel arrival precedes a complete document file or shipping-line release instructions.",
+        "KPA import-container storage planning allows 5 consecutive free days for domestic cargo and 15 for transit cargo; confirm the tariff category and start date for the shipment. Special cargo provisions may differ.",
+        "CFS storage follows the relevant CFS terms, not an assumed KPA allowance. Shipping-line demurrage/detention is also separate; see [carrier free-time planning](/ocean-freight.html#container-free-time).",
+        "Inspection, transit bond, route, truck collection or empty-return instructions remain unresolved after customs release."
       ]
     },
     {
-      "type": "list",
+      "type": "section",
       "title": "Mombasa clearance questions",
-      "body": "Start before arrival where possible. Early review gives time to correct document gaps, duty questions and permit issues before storage or demurrage exposure grows.",
-      "paragraphs": [
-        "Yes. We coordinate Mombasa release planning with transit bond, road manifest, corridor and border requirements for Uganda, Rwanda, DRC, South Sudan and other regional destinations.",
-        "Incomplete documents, valuation queries, HS code questions, permit gaps, inspection selection and late delivery planning are common causes of Mombasa clearance delays."
-      ],
-      "items": [
-        "When should clearance start?: Start before arrival where possible. Early review gives time to correct document gaps, duty questions and permit issues before storage or demurrage exposure grows.",
-        "Can you support transit cargo?: Yes. We coordinate Mombasa release planning with transit bond, road manifest, corridor and border requirements for Uganda, Rwanda, DRC, South Sudan and other regional destinations.",
-        "What causes delays?: Incomplete documents, valuation queries, HS code questions, permit gaps, inspection selection and late delivery planning are common causes of Mombasa clearance delays."
+      "cards": [
+        {
+          "title": "When should clearance start?",
+          "body": "Start before vessel arrival where possible. Check the Bill of Lading release method, invoice, packing list, IDF, permits and consignee authority before KPA/CFS storage or carrier demurrage/detention exposure grows."
+        },
+        {
+          "title": "Can you support transit cargo?",
+          "body": "Yes. We coordinate Mombasa release planning with transit bond, road manifest, corridor and border requirements for Uganda, Rwanda, DRC, South Sudan and other regional destinations."
+        },
+        {
+          "title": "What causes delays?",
+          "body": "Document mismatches, permits, valuation or inspection queries can hold customs release. An outstanding line delivery order, terminal/CFS charges or unavailable pickup instructions can separately hold collection."
+        }
       ]
     },
     {
-      "type": "text",
+      "type": "section",
       "title": "Related customs resources",
-      "body": "For a deeper step-by-step guide, read how to clear goods at Mombasa Port . For broader support, see clearing and forwarding in Kenya , customs consultancy , and Kenya import duty calculator ."
+      "paragraphs": [
+        "For a deeper step-by-step guide, read [how to clear goods at Mombasa Port](/blog/how-to-clear-customs-at-mombasa-port.html). For broader support, see [clearing and forwarding in Kenya](/clearing-forwarding.html), [customs consultancy](/customs-consultancy.html), and [Kenya import duty calculator](/import-duty-calculator.html)."
+      ]
     },
     {
-      "type": "text",
+      "type": "section",
       "title": "Prepare the customs file before cargo reaches Mombasa.",
-      "body": "Share the cargo type, origin, shipment documents, estimated value and final destination. Kenya Tradex will review the right clearance path and next steps."
-    }
-  ],
-  "faq": [
-    {
-      "question": "When should I start customs clearance for cargo arriving at Mombasa Port?",
-      "answer": "Start before vessel arrival where possible. Kenya Tradex reviews the Bill of Lading, commercial invoice, packing list, IDF, permits and consignee details early so duty exposure, inspection risk and document gaps are visible before storage or demurrage costs build up."
-    },
-    {
-      "question": "Can Mombasa clearance support transit cargo to Uganda, Rwanda, DRC or South Sudan?",
-      "answer": "Yes. Cargo moving beyond Kenya needs customs clearance planning at Mombasa plus transit bond, road manifest, corridor and border coordination for the destination country."
-    },
-    {
-      "question": "What commonly delays cargo release at Mombasa?",
-      "answer": "Common delays include incomplete invoices, mismatched consignee details, unclear product descriptions, missing permits, HS code questions, valuation queries, inspection selection and late transport or warehouse arrangements after release."
+      "paragraphs": [
+        "Share the cargo type, origin, shipment documents, estimated value and final destination. Kenya Tradex will review the right clearance path and next steps."
+      ],
+      "links": [
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/254786850801?text=Hello%20Kenya%20Tradex%2C%20I%20need%20Mombasa%20customs%20clearance%20support"
+        }
+      ]
     }
   ],
   "form": {
@@ -142,5 +153,103 @@
         "required": true
       }
     ]
+  },
+  "head": {
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Kenya Tradex",
+      "og:title": "Mombasa Customs Clearance | Kenya Tradex",
+      "og:description": "Mombasa customs clearance: document review, KRA release, shipping-line delivery orders, terminal or CFS collection and storage-cost planning.",
+      "og:url": "https://kenyatradex.africa/mombasa-customs-clearance.html",
+      "og:image": "https://kenyatradex.africa/images/clearing-forwarding-hero-1200.webp"
+    },
+    "twitter": {},
+    "meta": {},
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://kenyatradex.africa/mombasa-customs-clearance.html#service",
+        "name": "Mombasa Customs Clearance Services",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://kenyatradex.africa/#organization",
+          "name": "Kenya Tradex"
+        },
+        "areaServed": [
+          "Mombasa",
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "DRC",
+          "South Sudan"
+        ],
+        "serviceType": [
+          "Mombasa port clearance",
+          "Customs clearance",
+          "Transit cargo clearance",
+          "Import documentation"
+        ],
+        "description": "Kenya Tradex coordinates the customs file, shipping-line release and terminal or CFS collection plan for cargo moving through Mombasa to Kenya and regional destinations. Content updated November 8, 2026."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When should clearance start?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Start before vessel arrival where possible. Check the Bill of Lading release method, invoice, packing list, IDF, permits and consignee authority before KPA/CFS storage or carrier demurrage/detention exposure grows."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you support transit cargo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We coordinate Mombasa release planning with transit bond, road manifest, corridor and border requirements for Uganda, Rwanda, DRC, South Sudan and other regional destinations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What causes delays?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Document mismatches, permits, valuation or inspection queries can hold customs release. An outstanding line delivery order, terminal/CFS charges or unavailable pickup instructions can separately hold collection."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kenyatradex.africa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Mombasa Customs Clearance",
+            "item": "https://kenyatradex.africa/mombasa-customs-clearance.html"
+          }
+        ]
+      }
+    ]
+  },
+  "sitemap": {
+    "include": true,
+    "lastmod": "2026-11-08",
+    "changefreq": "monthly",
+    "priority": "0.9",
+    "order": 22,
+    "image": "/images/clearing-forwarding-hero-1200.jpg",
+    "imageTitle": "Mombasa customs clearance support by Kenya Tradex"
   }
 }
