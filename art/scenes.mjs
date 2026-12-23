@@ -2,7 +2,7 @@ import { C, E, F, G, L, P, R, S, box, eye, glad, hat, look, pet, puff, wheel } f
 import { goOn, places } from "./places.mjs";
 /** Each scene: its size, how sharp to render it, and its parts from back to front. `at` is the point a part turns about; `on` is the part it's attached to. */
 const part = (name, art, at, on) => ({ name, art, at, on });
-const waves = (y, w, step, h, from = -60) => { let d = `M${from} ${y}`; for (let x = from; x < w + 60; x += step) d += `q${step / 2} ${-h} ${step} 0`; return `${d}V1100H${from}Z`; };
+const waves = (y, w, step, h, from = -60) => { let d = `M${from} ${y}`; for (let x = from; x < w + 60; x += step) d += `q${step / 2} ${-h} ${step} 0`; return `${d}V1300H${from}Z`; };
 const crest = (x, y, k = 1) => L(`M${x} ${y}q${12 * k} ${-9 * k} ${24 * k} 0t${24 * k} 0`, 3.5, "#fff");
 
 // ---- the cast
@@ -75,7 +75,37 @@ const plane = (x, y, k) => G(`translate(${x} ${y}) scale(${k})`,
 /** For windows wider than the scene is tall, the hero's sea goes on this far to the left, and the shore a little to the right (pages/index.vue). */
 const OPEN = 1080;
 const ASHORE = 180;
-const hero = { name: "hero", w: 1600, h: 1000, x: 1.3, parts: [
+/** The pier the trucks load on: rows of planks that widen towards you, a beam along the front, and legs standing in the sea, which shows between them. */
+const ROWS = [828, 848, 872, 902, 942, 1000];
+const planks = ROWS.slice(1).map((below, r) => {
+  const y = ROWS[r], h = below - y, joints = [];
+  for (let x = 1130 + ((r * 157) % 230); x < 1920; x += 236 + ((r * 41) % 60)) joints.push(x);
+  const from = [1040, ...joints];
+  return (
+    from.map((x, i) => F(R(x, y, (from[i + 1] || 1960) - x, h, 0), ["#dca671", "#d39a64", "#e3b27f", "#d8a06a"][(r * 3 + i * 2 + (i % 3)) % 4])).join("") +
+    // The grain, a line or two to a plank
+    from.map((x, i) => L(`M${x + 34 + ((i * 47 + r * 31) % 60)} ${y + h * 0.42}q34 ${-h * 0.12} 74 0M${x + 120 + ((i * 29 + r * 53) % 50)} ${y + h * 0.7}h38`, 2.2, "#b87f4c")).join("") +
+    L(`M1040 ${y}H1960`, 3.4, "#7a4f38") +
+    joints.map((x) => L(`M${x} ${y}v${h}`, 3.4, "#7a4f38") + F([x - 9, x + 9].map((n) => E(n, y + h * 0.3, 2.2) + E(n, y + h * 0.72, 2.2)).join(""), "#7a4f38")).join("")
+  );
+}).join("");
+const rope = (x, y, w) => [0, 9, 18].map((d) => L(`M${x} ${y + d}q${w / 2} 7 ${w} 0`, 6, "#f0cf8f") + L(`M${x} ${y + 5 + d}q${w / 2} 7 ${w} 0`, 1.8, C.brown)).join("");
+const ripple = (x, y, w) => L(`M${x - w} ${y}q${w * 0.5} 9 ${w} 9t${w} -9`, 4, "#fff") + L(`M${x - w * 0.6} ${y + 15}q${w * 0.6} 7 ${w * 1.2} 0`, 3, "#fff");
+const leg = (x, top, w, wet, fill = "#a86f43") => S(`M${x} ${top}h${w}V${wet}q${-w / 2} 9 ${-w} 0Z`, fill, { s: 8, inside: L(`M${x + w * 0.35} ${top + 20}v${(wet - top) * 0.4}M${x + w * 0.68} ${top + 34}v${(wet - top) * 0.3}`, 2.4, C.brown) + F(R(x, wet - 20, w, 40, 0), C.ink, 0.22) }) + ripple(x + w / 2, wet, w * 0.95);
+const cap = (x, y, w) => S(E(x + w / 2, y, w / 2, 7), "#dca671", { s: 0, w: 4 });
+const LEGS = [1230, 1400, 1570, 1740];
+const pier =
+  // Its shade on the water, the far legs, then the near ones
+  F("M1078 1020H1900V1054q-60 14-120 0t-120 0t-120 0t-120 0t-120 0t-120 0t-90-4Z", "#17525c", 0.45) +
+  LEGS.map((x) => leg(x - 74, 1014, 20, 1050, "#7a4f38")).join("") + LEGS.map((x) => leg(x, 1014, 32, 1078)).join("") +
+  L("M1118 1028L1226 1066M1266 1066L1396 1028", 8, "#7a4f38") +
+  leg(1040, 800, 30, 1010) + cap(1040, 802, 30) + rope(1040, 836, 30) +
+  S("M1062 828H1900V1000H1084Z", "#dca671", { s: 0, inside: planks }) +
+  S("M1082 998H1900V1028H1086Z", "#b87a4a", { s: 6, inside: L("M1150 1012h90M1330 1016h60M1480 1010h110M1690 1015h70", 2.4, C.brown) }) +
+  F([1240, 1410, 1580, 1750].map((x) => E(x, 1013, 4) + E(x + 14, 1013, 4)).join(""), C.ink) +
+  leg(1074, 950, 38, 1086) + cap(1074, 952, 38) + rope(1074, 974, 38) +
+  S("M1132 838v-20q-12-14 14-14t14 14v20Z", C.red, { s: 5 });
+const hero = { name: "hero", w: 1600, h: 1130, x: 1.3, parts: [
   part("cloud-a", puff(930, 150, 1.05, "#fff3e6"), [980, 150]), part("cloud-b", puff(1330, 330, 1.5, "#ffd9cf"), [1400, 330]), part("cloud-c", puff(640, 420, 0.8, "#fff3e6"), [700, 420]),
   part("plane", plane(1372, 160, 0.68), [1470, 185]),
   { right: ASHORE, ...part("land", F("M250 716q90-44 210-30q140-44 290-38q70-54 170-28q90-44 190 0q120-50 250 0q130-34 260 20q110-40 220 0v70H560Z", "#a6dcc0") + F("M700 712q120-64 260-30q160-54 330-8q160-28 340 12q110-26 220 0v40H700Z", "#7cc5a5") + palm(1140, 668, 0.62) + palm(1500, 640, 0.8) + palm(1560, 656, 0.6) +
@@ -85,10 +115,10 @@ const hero = { name: "hero", w: 1600, h: 1000, x: 1.3, parts: [
   part("ship", ship, [850, 830]),
   { left: OPEN, right: ASHORE, ...part("sea-mid", F(waves(806, 1640 + ASHORE, 120, 22, -60 - OPEN), "#4fbab8") + [-900, -640, -330, -140, 60, 250, 700, 860, 1010].map((x, i) => crest(x, 846 + (i % 3) * 16, 1.2)).join("")) },
   part("hippo", hippo, [470, 860]), part("mouth", hippoMouth, [474, 840], "hippo"), part("snout", hippoSnout, [474, 840], "hippo"), part("squint", F(E(490, 794, 11, 12), "#a88fc0") + L("M480 797q10 7 20 0", 4.5), [490, 796], "hippo"),
-  { left: OPEN, right: ASHORE, ...part("sea-front", F(waves(864, 1640 + ASHORE, 150, 24, -60 - 1050), "#2f9d9a") + [-960, -740, -460, -180, 90, 330, 560, 800, 980].map((x, i) => crest(x, 912 + (i % 2) * 30, 1.4)).join("")) },
-  { right: ASHORE, ...part("quay", S("M1056 828H1900V1100H1100Z", "#f8dcb4", { s: 0, inside: F(P(1050, 824, 1084, 824, 1128, 1100, 1050, 1100), "#d9a56c") + F([1190, 1290, 1390, 1490, 1590, 1690, 1790].map((x) => P(x, 978, x + 62, 978, x + 66, 990, x + 4, 990)).join(""), C.gold) }) + S("M1106 838v-20q-12-14 14-14t14 14v20Z", C.red, { s: 5 }) + S(E(1092, 916, 13, 26), "#453457", { s: 4 })) },
+  { left: OPEN, right: ASHORE, ...part("sea-front", F(waves(864, 1640 + ASHORE, 150, 24, -60 - 1050), "#2f9d9a") + [-960, -740, -460, -180, 90, 330, 560, 800, 980].map((x, i) => crest(x, 912 + (i % 2) * 30, 1.4)).join("") + [-860, -590, -280, 20, 300, 640, 890].map((x, i) => crest(x, 1014 + ((i * 2) % 3) * 17, 1.7)).join("")) },
+  { right: ASHORE, ...part("quay", pier) },
   part("giraffe", giraffeBody, [1330, 830]), part("neck", giraffeNeck, [1276, 570]), part("head", giraffeJaw + giraffePlank + giraffeBite, [1160, 250]), part("wink", F(E(1122, 232, 12, 14), C.gold) + L("M1111 236q11 8 22 0", 4.5), [1122, 234], "head"), part("rope", giraffeRope, [955, 292]),
-  ...[["a", C.butter, undefined], ["b", C.aqua, monkey(246, 46, 0.62)]].flatMap(([n, cab, driver]) => [part(`truck-${n}`, truck(1124, 840, "", { w: 150, cab, driver })), ...[1172, 1218, 1354].map((x, i) => part(`wheel-${n}${i}`, wheel(x, 950, 21), [x, 950]))]),
+  ...[["a", C.butter, undefined], ["b", C.aqua, monkey(246, 46, 0.62)]].flatMap(([n, cab, driver]) => [part(`truck-${n}`, F(E(1262, 949, 142, 9), "#7a4f38", 0.45) + truck(1124, 818, "", { w: 150, cab, driver })), ...[1172, 1218, 1354].map((x, i) => part(`wheel-${n}${i}`, wheel(x, 928, 21), [x, 928]))]),
   part("crate-a", crate(963, 618, C.blue), [963, 564]), part("crate-b", crate(963, 544, C.coral), [963, 490]), part("crate-c", crate(955, 404, C.teal), [955, 350]),
   part("crate-d", crate(805, 618, C.butter), [805, 564]), part("crate-e", crate(805, 544, C.aqua), [805, 490]), part("crate-f", crate(805, 470, C.red), [805, 416]), part("sling", sling, [955, 350]),
 ] };
