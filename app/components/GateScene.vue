@@ -2,7 +2,7 @@
 /** The customs gate: a truck pulls up, its papers are stamped, the bar goes up and it's on its way. The next one is behind it. */
 const scene = useTemplateRef("scene");
 const AWAY = 1400;
-const BEHIND = -700;
+const BEHIND = -1200;
 const WHEEL = 26;
 type Truck = "a" | "b";
 const now = { a: 0, b: BEHIND, arm: 0, stamp: 0, mark: 0 };
@@ -27,7 +27,7 @@ const { go, rest, move, show, part } = useStage(scene, [1600, 620], now, {
       void go("mark", 0, 0.3);
       await Promise.all([gone, go("arm", 0, 0.9)]);
       now[truck] = BEHIND;
-      await go(next, 0, 2.6, pullUp);
+      await go(next, 0, 3.4, pullUp);
       truck = next;
     }
   },

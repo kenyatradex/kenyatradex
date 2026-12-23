@@ -152,13 +152,13 @@ img {
   .looping:is(.highway, .drive) .truck { --move: drawn-idle; --for: 0.2s; }
   .looping:is(.highway, .drive) [class*="wheel"] { animation: drawn-roll 0.9s linear infinite paused; }
   .highway .dashes, .drive .dashes { animation: drawn-lane 0.55s linear infinite paused; }
-  .looping .pass-a { animation: drawn-pass 7s -3s linear infinite paused; }
-  .looping .pass-b { animation: drawn-pass 21s -4s linear infinite paused; }
-  .looping .pass-c { animation: drawn-pass 9s -7s linear infinite paused; }
+  .looping .pass-a { animation: drawn-pass 8.8s -3.8s linear infinite paused; }
+  .looping .pass-b { animation: drawn-pass 26s -5s linear infinite paused; }
+  .looping .pass-c { animation: drawn-pass 11.3s -8.8s linear infinite paused; }
   .sky .flyer { animation: drawn-climb 15s -3s linear infinite paused; }
-  .sky .tug { animation: drawn-tow 17s -5s linear infinite paused; }
+  .sky .tug { animation: drawn-tow 22s -10s linear infinite paused; }
   .sea .dolphin { animation: drawn-leap 7s 1s ease-in-out infinite both paused; }
-  .depot .ants { animation: drawn-tow 26s -9s linear infinite paused; }
+  .depot .ants { animation: drawn-tow 33.5s -16s linear infinite paused; }
   .desk .sheets { animation: drawn-belt 3.4s linear infinite paused; }
   .desk .press { animation: drawn-press 3.4s linear infinite paused; }
   .desk .fresh { animation: drawn-fresh 3.4s linear infinite paused; }
@@ -254,9 +254,9 @@ img {
 @keyframes drawn-lean { from { transform: rotate(-0.8deg); } to { transform: rotate(1.4deg); } }
 @keyframes drawn-fetch { 0%, 15% { transform: translateX(-7%); } 85%, 100% { transform: translateX(2%); } }
 @keyframes drawn-lane { to { transform: translateX(-10%); } }
-@keyframes drawn-pass { from { transform: translateX(62%); } to { transform: translateX(-66%); } }
+@keyframes drawn-pass { from { transform: translateX(62%); } to { transform: translateX(-98%); } }
 @keyframes drawn-climb { from { transform: translate(-38%, 16%); } to { transform: translate(44%, -24%); } }
-@keyframes drawn-tow { from { transform: translateX(-62%); } to { transform: translateX(100%); } }
+@keyframes drawn-tow { from { transform: translateX(-108%); } to { transform: translateX(100%); } }
 @keyframes drawn-leap { 0%, 60% { transform: rotate(-78deg); } 100% { transform: rotate(78deg); } }
 @keyframes drawn-belt { 0%, 46% { transform: none; } 100% { transform: translateX(20%); } }
 @keyframes drawn-press { 0%, 10% { transform: none; } 22%, 28% { transform: translateY(11.5%); } 42%, 100% { transform: none; } }
