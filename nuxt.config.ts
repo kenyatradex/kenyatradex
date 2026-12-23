@@ -118,6 +118,10 @@ export default defineNuxtConfig({
     ],
     serverAssets: [
       {
+        baseName: "release",
+        dir: resolve(".release"),
+      },
+      {
         baseName: "migrations",
         dir: resolve("server/db/migrations/postgresql"),
       },
