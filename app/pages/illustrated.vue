@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /** An experiment: the homepage as a storybook harbour. Same words, same data; kept out of search engines. The real homepage is index.vue. */
-definePageMeta({ content: () => ["pages", "home"] });
+definePageMeta({ layout: "storybook", content: () => ["pages", "home"] });
 
 const page = await usePageContent("pages", "home");
 useHead(getPageHead(page.value));
@@ -54,12 +54,12 @@ const replay = (event: PointerEvent, href = "") => {
     <WhatsAppButton v-bind="page.whatsapp" />
 
     <section class="harbour">
-      <div class="view"><DrawnScene name="hero" eager /></div>
+      <div class="view"><HarbourScene /><DrawnScene name="shore" eager /></div>
       <div class="site-container words">
         <p class="eyebrow">{{ page.hero?.eyebrow }}</p>
         <h1>{{ page.hero?.heading }}</h1>
         <p class="actions">
-          <a v-for="(link, index) in first" :key="link.label" class="pill" :class="{ light: index }" :href="link.href" target="_blank" rel="noopener">{{ link.label }}</a>
+          <a v-for="(link, index) in first" :key="link.label" class="inked" :class="{ plain: index }" :href="link.href" target="_blank" rel="noopener">{{ link.label }}</a>
         </p>
       </div>
     </section>
@@ -102,7 +102,7 @@ const replay = (event: PointerEvent, href = "") => {
       </div>
     </section>
 
-    <section v-if="founder" class="evening">
+    <section v-if="founder" class="evening wavy wavy-end">
       <div class="site-container">
         <div class="split">
           <div>
@@ -143,7 +143,7 @@ const replay = (event: PointerEvent, href = "") => {
       </div>
     </section>
 
-    <CoverageMap v-if="coverage" :id="coverage.id" class="region" :eyebrow="coverage.eyebrow" :title="coverage.title" :countries="coverage.paragraphs || []" />
+    <CoverageMap v-if="coverage" :id="coverage.id" class="region wavy wavy-end" :eyebrow="coverage.eyebrow" :title="coverage.title" :countries="coverage.paragraphs || []" />
 
     <section class="site-container reasons">
       <div v-for="block in reasons" :key="block.title">
@@ -161,24 +161,20 @@ const replay = (event: PointerEvent, href = "") => {
       <FaqList :items="faq.faq || []" />
     </section>
 
-    <section class="contact">
+    <section class="contact wavy">
       <div class="site-container">
         <div><ContentBlocks :blocks="contact" /></div>
         <div id="quote-form" class="scroll-mt-28"><QuoteForm v-if="page.form" v-bind="page.form" class="form" /></div>
       </div>
+      <DrawnScene name="foot" class="last" />
     </section>
   </div>
 </template>
 
 <style scoped>
 .storybook {
-  --ink: #2b1b3d;
-  --soft: #5d4d70;
-  --font-story: "Young Serif", Georgia, serif;
   margin-top: calc(var(--header-height) * -1);
   overflow-x: clip;
-  background: #fffaf3;
-  color: var(--ink);
 }
 .storybook :is(h1, h2, h3),
 .storybook :deep(.section-title) {
@@ -216,31 +212,15 @@ h3 {
   margin-top: 1rem;
   font-size: 0.95rem;
 }
-.pill {
-  display: inline-flex;
-  align-items: center;
-  min-height: 3.1rem;
-  border: 2.5px solid var(--ink);
-  border-radius: 2rem 1.8rem 2.1rem 1.7rem;
-  padding: 0.5rem 1.5rem;
-  background: #ff8a69;
-  box-shadow: 0 4px 0 var(--ink);
-  font-weight: 800;
-  text-decoration: none;
-  transition: translate 0.15s, box-shadow 0.15s;
-}
-.pill.light {
-  background: white;
-}
-.pill:hover {
-  box-shadow: 0 2px 0 var(--ink);
-  translate: 0 2px;
-}
 .more {
   color: #b3301f;
   font-weight: 800;
 }
 
+/* The harbour runs up onto a beach the colour of the page. */
+.view .shore {
+  margin-top: -3%;
+}
 /* Morning over the harbour */
 .harbour {
   position: relative;
@@ -268,7 +248,7 @@ h3 {
 @media (min-width: 48rem) {
   .harbour {
     display: block;
-    height: max(60vw, 38rem);
+    height: max(66.5vw, 44rem);
   }
   .harbour .view {
     position: absolute;
@@ -458,7 +438,7 @@ h3 {
     grid-template-columns: repeat(4, 1fr);
   }
   .evening .view {
-    margin-top: -3rem;
+    margin-top: 0;
   }
 }
 
@@ -526,18 +506,15 @@ h3 {
   stop-color: #b5e4ee;
 }
 .region :deep(.signs button) {
-  border: 2.5px solid var(--ink);
-  border-radius: 2rem 1.8rem 2.1rem 1.7rem;
-  background: white;
-  box-shadow: 0 3px 0 var(--ink);
-  color: var(--ink);
+  min-height: 2.9rem;
+  padding: 0.5rem 1.1rem;
   font-family: inherit;
   font-size: 1.05rem;
   font-weight: 700;
   font-stretch: 100%;
 }
 .region :deep(.signs button[aria-pressed="true"]) {
-  background: #ffd873;
+  --paint: #ffd873;
 }
 .region :deep(.land) {
   fill: #cfe8bf;
@@ -601,22 +578,26 @@ h3 {
 }
 
 .contact {
-  padding-block: clamp(4rem, 8vw, 7rem);
+  overflow: hidden;
+  padding-block: clamp(4.5rem, 9vw, 8rem) 0;
   background: linear-gradient(in oklch, #ffcdb9, #ffe3bf);
 }
-.contact > div {
+.contact > .site-container {
   display: grid;
   gap: 3rem;
 }
 .form {
-  border: 3px solid var(--ink);
-  border-radius: 1.8rem 1.5rem 1.9rem 1.4rem;
-  padding: clamp(1.4rem, 3vw, 2.4rem);
+  border: 2.5px solid var(--ink);
+  border-radius: var(--wonky);
+  padding: clamp(1.4rem, 3vw, 2.6rem);
   background: white;
-  box-shadow: 0 8px 0 var(--ink);
+}
+.last {
+  min-width: 60rem;
+  margin-top: -2rem;
 }
 @media (min-width: 64rem) {
-  .contact > div {
+  .contact > .site-container {
     grid-template-columns: 1fr 1.05fr;
     gap: 5rem;
   }

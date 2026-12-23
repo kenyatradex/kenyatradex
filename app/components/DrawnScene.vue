@@ -19,6 +19,7 @@ const picture = (part: Part) => ({
 
 const el = useTemplateRef("el");
 const on = ref(false);
+defineExpose({ el, on });
 onMounted(() => {
   const watcher = new IntersectionObserver(([entry]) => (on.value = !!entry?.isIntersecting), { threshold: props.eager ? 0 : 0.45 });
   if (el.value) watcher.observe(el.value);
@@ -29,11 +30,8 @@ onMounted(() => {
 <template>
   <div ref="el" class="scene" :class="[name, { on }]" :style="{ aspectRatio: scene.ratio }" aria-hidden="true">
     <div v-for="part in parts" :key="part.name" class="part" :class="part.name" :style="turn(part)">
-      <div v-for="held in part.held.filter(({ name: n }) => n === 'load')" :key="held.name" class="part" :class="held.name" :style="turn(held)">
-        <img v-bind="picture(held)" alt="" :style="place(held)" />
-      </div>
       <img v-bind="picture(part)" alt="" :style="place(part)" />
-      <div v-for="held in part.held.filter(({ name: n }) => n !== 'load')" :key="held.name" class="part" :class="held.name" :style="turn(held)">
+      <div v-for="held in part.held" :key="held.name" class="part" :class="held.name" :style="turn(held)">
         <img v-bind="picture(held)" alt="" :style="place(held)" />
       </div>
     </div>
@@ -56,6 +54,13 @@ img {
 .wink {
   opacity: 0;
 }
+/* Still: the first container on the hook and one truck waiting for it. HarbourScene.vue takes over from there. */
+.hero .rope {
+  transform: scaleY(0.52);
+}
+.hero :is(.truck-b, .wheel-b0, .wheel-b1, .wheel-b2) {
+  visibility: hidden;
+}
 .clearing .arm {
   transform: rotate(-58deg);
 }
@@ -65,10 +70,10 @@ img {
 
 @media (prefers-reduced-motion: no-preference) {
   /* The harbour keeps going gently for as long as it's on screen. */
-  :is(.hero, .night) .part {
+  :is(.hero, .night, .shore) .part {
     animation: var(--move, none) var(--for, 6s) var(--wait, 0s) ease-in-out infinite alternate paused;
   }
-  :is(.hero, .night).on .part {
+  :is(.hero, .night, .shore).on .part {
     animation-play-state: running;
   }
   .cloud-a { --move: drawn-drift; --for: 38s; }
@@ -78,18 +83,16 @@ img {
   .sea-back { --move: drawn-drift; --for: 7s; --far: 1.6%; }
   .sea-mid { --move: drawn-drift; --for: 6s; --far: -2.2%; }
   .sea-front { --move: drawn-drift; --for: 5s; --far: 2.4%; }
-  .hero .ship { --move: drawn-float; --for: 3.6s; }
   .hippo { --move: drawn-float; --for: 2.9s; --wait: -1s; }
-  .neck { --move: drawn-nod; --for: 4.2s; }
-  .load { --move: drawn-sway; --for: 2.6s; }
-  .hero .truck { --move: drawn-idle; --for: 0.35s; }
+  .shore .wash { --move: drawn-lap; --for: 3.4s; }
+  .shore .crab { --move: drawn-scuttle; --for: 9s; }
   .night .moon { --move: drawn-tilt; --for: 5s; }
   .night .beam { --move: drawn-sweep; --for: 7s; }
   .night .stars { --move: drawn-twinkle; --for: 2.4s; }
-  :is(.hero, .night) .wink { animation: drawn-wink 5.5s steps(1) infinite; }
+  :is(.hero, .night, .shore) .wink { animation: drawn-wink 5.5s steps(1) infinite; }
 
   /* The small ones tell their story once when they come into view, and again when pointed at. */
-  .on:not(.hero, .night) .part {
+  .on:not(.hero, .night, .shore, .foot) .part {
     animation: var(--act, none) var(--for, 1s) var(--wait, 0s) var(--ease, cubic-bezier(0.3, 0.8, 0.3, 1)) var(--times, 1) both;
   }
   .customs .stamp { --act: drawn-stamp; --for: 1.7s; --wait: 0.3s; --ease: ease-in-out; }
@@ -116,12 +119,28 @@ img {
 
 <!-- Not scoped: Vue renames scoped keyframes, but not where a variable names them. -->
 <style>
+/* The last truck drives in as the end of the page does. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .scene.foot {
+      view-timeline: --end;
+    }
+    .foot > :is(.truck, .wheel-0, .wheel-1, .wheel-2) {
+      animation: drawn-home linear both;
+      animation-timeline: --end;
+      animation-range: entry 0% exit 60%;
+    }
+    .foot [class*="wheel"] img {
+      animation: drawn-roll 1.6s linear infinite;
+    }
+  }
+}
+@keyframes drawn-home { from { translate: -26% 0; } to { translate: 58% 0; } }
 @keyframes drawn-drift { to { transform: translateX(var(--far, 5%)); } }
 @keyframes drawn-hover { from { transform: translate(-0.6%, 0.8%) rotate(1deg); } to { transform: translate(0.8%, -0.8%) rotate(-2deg); } }
 @keyframes drawn-float { from { transform: translateY(-0.5%) rotate(-0.7deg); } to { transform: translateY(0.9%) rotate(0.8deg); } }
-@keyframes drawn-nod { from { transform: rotate(0.8deg); } to { transform: rotate(-3deg); } }
-@keyframes drawn-sway { from { transform: rotate(-2deg); } to { transform: rotate(4.4deg); } }
-@keyframes drawn-idle { to { transform: translateY(0.22%); } }
+@keyframes drawn-lap { from { transform: translateY(5%); } to { transform: translateY(-7%); } }
+@keyframes drawn-scuttle { 0%, 20% { transform: none; } 24%, 32% { transform: translate(1.2%, -4%); } 28%, 36% { transform: translate(2.4%, 0); } 40%, 60% { transform: translateX(3.4%); } 64% { transform: translate(4.6%, -4%); } 68%, 100% { transform: translateX(6%); } }
 @keyframes drawn-tilt { from { transform: rotate(-5deg); } to { transform: rotate(5deg); } }
 @keyframes drawn-sweep { from { transform: rotate(-7deg); } to { transform: rotate(10deg); } }
 @keyframes drawn-twinkle { to { opacity: 0.45; } }
