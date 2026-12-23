@@ -101,7 +101,8 @@ function draw(dt: number, clock: number) {
   const nod = Math.sin(clock * 1.5) * 0.5 * now.free;
   const { head, mouth } = reach(now.neck + nod);
   move("neck", 0, 0, `rotate(${(now.neck + nod).toFixed(3)}deg)`);
-  move("head", head[0] - HEAD[0], head[1] - HEAD[1], `rotate(${((now.neck + nod) * 0.25).toFixed(3)}deg)`);
+  // The rope runs between them: behind the lip, over the jaw.
+  for (const half of ["head", "lip"]) move(half, head[0] - HEAD[0], head[1] - HEAD[1], `rotate(${((now.neck + nod) * 0.25).toFixed(3)}deg)`);
 
   // The load is a pendulum hung from the mouth.
   const was = mouthSpeed;

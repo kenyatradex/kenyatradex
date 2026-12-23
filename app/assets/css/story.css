@@ -123,12 +123,9 @@
   cursor: pointer;
 }
 .story main a.chat {
-  --paint: #8fd6a4;
   position: fixed;
   z-index: 40;
-  min-height: 3.4rem;
   border-radius: 2rem 1.8rem 0.5rem 2.1rem;
-  padding-inline: 1rem;
 }
 .story :is(.inked, .button, .signs button, form button[type="submit"], .chat)::before {
   position: absolute;
