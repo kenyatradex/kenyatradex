@@ -76,7 +76,7 @@ const plane = (x, y, k) => G(`translate(${x} ${y}) scale(${k})`,
 const OPEN = 1080;
 const ASHORE = 180;
 /** The pier the trucks load on: rows of planks that widen towards you, a beam along the front, and legs standing in the sea, which shows between them. */
-const ROWS = [828, 846, 868, 895, 930, 978];
+const ROWS = [828, 848, 872, 902, 942, 1000];
 const planks = ROWS.slice(1).map((below, r) => {
   const y = ROWS[r], h = below - y, joints = [];
   for (let x = 1130 + ((r * 157) % 230); x < 1920; x += 236 + ((r * 41) % 60)) joints.push(x);
@@ -96,14 +96,14 @@ const cap = (x, y, w) => S(E(x + w / 2, y, w / 2, 7), "#dca671", { s: 0, w: 4 })
 const LEGS = [1230, 1400, 1570, 1740];
 const pier =
   // Its shade on the water, the far legs, then the near ones
-  F("M1078 1000H1900V1040q-60 14-120 0t-120 0t-120 0t-120 0t-120 0t-120 0t-90-4Z", "#17525c", 0.45) +
-  LEGS.map((x) => leg(x - 74, 996, 20, 1034, "#7a4f38")).join("") + LEGS.map((x) => leg(x, 996, 32, 1064)).join("") +
-  L("M1118 1008L1226 1052M1266 1052L1396 1008", 8, "#7a4f38") +
+  F("M1078 1020H1900V1054q-60 14-120 0t-120 0t-120 0t-120 0t-120 0t-120 0t-90-4Z", "#17525c", 0.45) +
+  LEGS.map((x) => leg(x - 74, 1014, 20, 1050, "#7a4f38")).join("") + LEGS.map((x) => leg(x, 1014, 32, 1078)).join("") +
+  L("M1118 1028L1226 1066M1266 1066L1396 1028", 8, "#7a4f38") +
   leg(1040, 800, 30, 1010) + cap(1040, 802, 30) + rope(1040, 836, 30) +
-  S("M1062 828H1900V978H1084Z", "#dca671", { s: 0, inside: planks }) +
-  S("M1082 976H1900V1006H1086Z", "#b87a4a", { s: 6, inside: L("M1150 990h90M1330 994h60M1480 988h110M1690 993h70", 2.4, C.brown) }) +
-  F([1240, 1410, 1580, 1750].map((x) => E(x, 991, 4) + E(x + 14, 991, 4)).join(""), C.ink) +
-  leg(1074, 930, 38, 1072) + cap(1074, 932, 38) + rope(1074, 954, 38) +
+  S("M1062 828H1900V1000H1084Z", "#dca671", { s: 0, inside: planks }) +
+  S("M1082 998H1900V1028H1086Z", "#b87a4a", { s: 6, inside: L("M1150 1012h90M1330 1016h60M1480 1010h110M1690 1015h70", 2.4, C.brown) }) +
+  F([1240, 1410, 1580, 1750].map((x) => E(x, 1013, 4) + E(x + 14, 1013, 4)).join(""), C.ink) +
+  leg(1074, 950, 38, 1086) + cap(1074, 952, 38) + rope(1074, 974, 38) +
   S("M1132 838v-20q-12-14 14-14t14 14v20Z", C.red, { s: 5 });
 const hero = { name: "hero", w: 1600, h: 1130, x: 1.3, parts: [
   part("cloud-a", puff(930, 150, 1.05, "#fff3e6"), [980, 150]), part("cloud-b", puff(1330, 330, 1.5, "#ffd9cf"), [1400, 330]), part("cloud-c", puff(640, 420, 0.8, "#fff3e6"), [700, 420]),
@@ -118,7 +118,7 @@ const hero = { name: "hero", w: 1600, h: 1130, x: 1.3, parts: [
   { left: OPEN, right: ASHORE, ...part("sea-front", F(waves(864, 1640 + ASHORE, 150, 24, -60 - 1050), "#2f9d9a") + [-960, -740, -460, -180, 90, 330, 560, 800, 980].map((x, i) => crest(x, 912 + (i % 2) * 30, 1.4)).join("") + [-860, -590, -280, 20, 300, 640, 890].map((x, i) => crest(x, 1014 + ((i * 2) % 3) * 17, 1.7)).join("")) },
   { right: ASHORE, ...part("quay", pier) },
   part("giraffe", giraffeBody, [1330, 830]), part("neck", giraffeNeck, [1276, 570]), part("head", giraffeJaw + giraffePlank + giraffeBite, [1160, 250]), part("wink", F(E(1122, 232, 12, 14), C.gold) + L("M1111 236q11 8 22 0", 4.5), [1122, 234], "head"), part("rope", giraffeRope, [955, 292]),
-  ...[["a", C.butter, undefined], ["b", C.aqua, monkey(246, 46, 0.62)]].flatMap(([n, cab, driver]) => [part(`truck-${n}`, truck(1124, 840, "", { w: 150, cab, driver })), ...[1172, 1218, 1354].map((x, i) => part(`wheel-${n}${i}`, wheel(x, 950, 21), [x, 950]))]),
+  ...[["a", C.butter, undefined], ["b", C.aqua, monkey(246, 46, 0.62)]].flatMap(([n, cab, driver]) => [part(`truck-${n}`, F(E(1262, 949, 142, 9), "#7a4f38", 0.45) + truck(1124, 818, "", { w: 150, cab, driver })), ...[1172, 1218, 1354].map((x, i) => part(`wheel-${n}${i}`, wheel(x, 928, 21), [x, 928]))]),
   part("crate-a", crate(963, 618, C.blue), [963, 564]), part("crate-b", crate(963, 544, C.coral), [963, 490]), part("crate-c", crate(955, 404, C.teal), [955, 350]),
   part("crate-d", crate(805, 618, C.butter), [805, 564]), part("crate-e", crate(805, 544, C.aqua), [805, 490]), part("crate-f", crate(805, 470, C.red), [805, 416]), part("sling", sling, [955, 350]),
 ] };

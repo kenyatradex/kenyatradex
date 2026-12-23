@@ -28,7 +28,7 @@ const CRATES = [
 const PILES = [[2, 1, 0], [5, 4, 3]];
 /** How far the ship comes along to bring the second pile where the first was. */
 const ALONG = 158;
-const BED: Point = [1203, 860];
+const BED: Point = [1203, 838];
 const TRUCKS = ["a", "b"];
 const AWAY = 780;
 /** Out past the left edge of the window, which may be further than the drawing's. */
