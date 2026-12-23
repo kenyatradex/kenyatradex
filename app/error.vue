@@ -46,8 +46,13 @@ h1 {
 }
 @media (min-width: 48rem) {
   .view {
-    width: max(100%, 64rem);
+    width: max(64rem, 72vw, min(100%, 150svh));
     margin: -8vw 0 0;
+  }
+}
+@media (min-width: 64rem) {
+  .view {
+    margin-left: auto;
   }
 }
 </style>

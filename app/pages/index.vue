@@ -212,8 +212,10 @@ h1 {
 }
 @media (min-width: 48rem) {
   .harbour {
+    /* As wide as the window, unless that would push the truck below it: then it keeps to the right and the sea goes on to the left. */
+    --wide: max(60rem, 60vw, min(100vw, 162svh));
     display: block;
-    height: max(66.5vw, 44rem);
+    height: max(var(--wide) * 0.595 + 7vw, 44rem);
   }
   .harbour .view {
     position: absolute;
@@ -222,13 +224,17 @@ h1 {
     width: max(100%, 60rem);
     margin: 0;
   }
+  .harbour .hero {
+    width: min(100%, var(--wide));
+    margin-left: auto;
+  }
   h1 {
     max-width: 10.5em;
     font-size: clamp(2.3rem, 3.9vw, 4.4rem);
   }
   .words {
     padding-top: calc(var(--header-height) + clamp(3rem, 5.6vw, 5rem));
-    padding-left: clamp(1rem, 3vw, 3.5rem);
+    padding-left: clamp(0.5rem, 1.5vw, 1.75rem);
   }
   /* One above the other, clear of the ship. */
   .actions {
@@ -236,6 +242,12 @@ h1 {
     flex-direction: column;
     align-items: flex-start;
     gap: 0.7rem;
+  }
+}
+/* On a low window the WhatsApp button would sit on the truck, so the scene moves in from the corner. */
+@media (min-width: 64rem) and (min-aspect-ratio: 7 / 5) {
+  .harbour .hero {
+    margin-right: max(0px, 13rem - var(--wide) * 0.131);
   }
 }
 

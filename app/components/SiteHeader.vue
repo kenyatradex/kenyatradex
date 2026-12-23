@@ -87,7 +87,7 @@ header {
   border-inline: 3px solid var(--ink);
 }
 .afloat .board {
-  width: min(66rem, 100% - 3.4rem);
+  width: min(70rem, 100% - 3.4rem);
   transform: translateY(0.9rem);
 }
 .afloat .board::before,

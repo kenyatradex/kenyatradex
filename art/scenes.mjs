@@ -1,8 +1,8 @@
 import { C, E, F, G, L, P, R, S, box, eye, glad, hat, look, pet, puff, wheel } from "./pen.mjs";
-import { places } from "./places.mjs";
+import { goOn, places } from "./places.mjs";
 /** Each scene: its size, how sharp to render it, and its parts from back to front. `at` is the point a part turns about; `on` is the part it's attached to. */
 const part = (name, art, at, on) => ({ name, art, at, on });
-const waves = (y, w, step, h) => { let d = `M-60 ${y}`; for (let x = -60; x < w + 60; x += step) d += `q${step / 2} ${-h} ${step} 0`; return `${d}V1100H-60Z`; };
+const waves = (y, w, step, h, from = -60) => { let d = `M${from} ${y}`; for (let x = from; x < w + 60; x += step) d += `q${step / 2} ${-h} ${step} 0`; return `${d}V1100H${from}Z`; };
 const crest = (x, y, k = 1) => L(`M${x} ${y}q${12 * k} ${-9 * k} ${24 * k} 0t${24 * k} 0`, 3.5, "#fff");
 
 // ---- the cast
@@ -72,18 +72,21 @@ const plane = (x, y, k) => G(`translate(${x} ${y}) scale(${k})`,
   S("M10 4q90-22 200-10q52 8 54 34q-4 28-70 32H96Q22 54 10 4Z", C.cream, { s: 13, inside: F("M0 34q130 22 280 0v60H0Z", C.aqua) }), S("M216-2q30 4 38 20h-40Z", C.sky, { s: 0, w: 4 }),
   S("M104 34h62l-44 66H94Z", C.coral, { s: 8 }), S(R(108, 72, 34, 16, 8), C.butter, { s: 0, w: 4 }), [70, 98, 126, 154, 182].map((a) => F(R(a, 12, 11, 14, 5), C.ink)).join(""), L("M236 40q10 4 16-3", 3.5));
 
+/** For windows wider than the scene is tall, the hero's sea goes on this far to the left, and the shore a little to the right (pages/index.vue). */
+const OPEN = 1080;
+const ASHORE = 180;
 const hero = { name: "hero", w: 1600, h: 1000, x: 1.3, parts: [
   part("cloud-a", puff(930, 150, 1.05, "#fff3e6"), [980, 150]), part("cloud-b", puff(1330, 330, 1.5, "#ffd9cf"), [1400, 330]), part("cloud-c", puff(640, 420, 0.8, "#fff3e6"), [700, 420]),
   part("plane", plane(1372, 160, 0.68), [1470, 185]),
-  part("land", F("M250 716q90-44 210-30q140-44 290-38q70-54 170-28q90-44 190 0q120-50 250 0q130-34 260 20v70H560Z", "#a6dcc0") + F("M700 712q120-64 260-30q160-54 330-8q160-28 340 12v40H700Z", "#7cc5a5") + palm(1140, 668, 0.62) + palm(1500, 640, 0.8) + palm(1560, 656, 0.6) +
+  { right: ASHORE, ...part("land", F("M250 716q90-44 210-30q140-44 290-38q70-54 170-28q90-44 190 0q120-50 250 0q130-34 260 20q110-40 220 0v70H560Z", "#a6dcc0") + F("M700 712q120-64 260-30q160-54 330-8q160-28 340 12q110-26 220 0v40H700Z", "#7cc5a5") + palm(1140, 668, 0.62) + palm(1500, 640, 0.8) + palm(1560, 656, 0.6) +
     // The tusks over Moi Avenue
-    G("translate(-790 34)", S("M1176 672q-8-92 64-126q-36 60-40 126Z", "#fff", { s: 6, w: 4 }) + S("M1286 672q8-92-64-126q36 60 40 126Z", "#fff", { s: 6, w: 4 })) + palm(330, 700, 0.5) + palm(548, 700, 0.66)),
-  part("sea-back", F(waves(706, 1640, 90, 16), "#79d2cd") + [120, 300, 470, 1130].map((x, i) => crest(x, 738 + (i % 2) * 18)).join("")),
+    G("translate(-790 34)", S("M1176 672q-8-92 64-126q-36 60-40 126Z", "#fff", { s: 6, w: 4 }) + S("M1286 672q8-92-64-126q36 60 40 126Z", "#fff", { s: 6, w: 4 })) + palm(330, 700, 0.5) + palm(548, 700, 0.66)) },
+  { left: OPEN, right: ASHORE, ...part("sea-back", F(waves(706, 1640 + ASHORE, 90, 16, -60 - OPEN), "#79d2cd") + [-980, -690, -520, -230, 120, 300, 470, 1130].map((x, i) => crest(x, 738 + (i % 2) * 18)).join("")) },
   part("ship", ship, [850, 830]),
-  part("sea-mid", F(waves(806, 1640, 120, 22), "#4fbab8") + [60, 250, 700, 860, 1010].map((x, i) => crest(x, 846 + (i % 3) * 16, 1.2)).join("")),
+  { left: OPEN, right: ASHORE, ...part("sea-mid", F(waves(806, 1640 + ASHORE, 120, 22, -60 - OPEN), "#4fbab8") + [-900, -640, -330, -140, 60, 250, 700, 860, 1010].map((x, i) => crest(x, 846 + (i % 3) * 16, 1.2)).join("")) },
   part("hippo", hippo, [470, 860]), part("mouth", hippoMouth, [474, 840], "hippo"), part("snout", hippoSnout, [474, 840], "hippo"), part("squint", F(E(490, 794, 11, 12), "#a88fc0") + L("M480 797q10 7 20 0", 4.5), [490, 796], "hippo"),
-  part("sea-front", F(waves(864, 1640, 150, 24), "#2f9d9a") + [90, 330, 560, 800, 980].map((x, i) => crest(x, 912 + (i % 2) * 30, 1.4)).join("")),
-  part("quay", S("M1056 828H1720V1100H1100Z", "#f8dcb4", { s: 0, inside: F(P(1050, 824, 1084, 824, 1128, 1100, 1050, 1100), "#d9a56c") + F([1190, 1290, 1390, 1490, 1590].map((x) => P(x, 978, x + 62, 978, x + 66, 990, x + 4, 990)).join(""), C.gold) }) + S("M1106 838v-20q-12-14 14-14t14 14v20Z", C.red, { s: 5 }) + S(E(1092, 916, 13, 26), "#453457", { s: 4 })),
+  { left: OPEN, right: ASHORE, ...part("sea-front", F(waves(864, 1640 + ASHORE, 150, 24, -60 - 1050), "#2f9d9a") + [-960, -740, -460, -180, 90, 330, 560, 800, 980].map((x, i) => crest(x, 912 + (i % 2) * 30, 1.4)).join("")) },
+  { right: ASHORE, ...part("quay", S("M1056 828H1900V1100H1100Z", "#f8dcb4", { s: 0, inside: F(P(1050, 824, 1084, 824, 1128, 1100, 1050, 1100), "#d9a56c") + F([1190, 1290, 1390, 1490, 1590, 1690, 1790].map((x) => P(x, 978, x + 62, 978, x + 66, 990, x + 4, 990)).join(""), C.gold) }) + S("M1106 838v-20q-12-14 14-14t14 14v20Z", C.red, { s: 5 }) + S(E(1092, 916, 13, 26), "#453457", { s: 4 })) },
   part("giraffe", giraffeBody, [1330, 830]), part("neck", giraffeNeck, [1276, 570]), part("head", giraffeJaw + giraffePlank + giraffeBite, [1160, 250]), part("wink", F(E(1122, 232, 12, 14), C.gold) + L("M1111 236q11 8 22 0", 4.5), [1122, 234], "head"), part("rope", giraffeRope, [955, 292]),
   ...[["a", C.butter, undefined], ["b", C.aqua, monkey(246, 46, 0.62)]].flatMap(([n, cab, driver]) => [part(`truck-${n}`, truck(1124, 840, "", { w: 150, cab, driver })), ...[1172, 1218, 1354].map((x, i) => part(`wheel-${n}${i}`, wheel(x, 950, 21), [x, 950]))]),
   part("crate-a", crate(963, 618, C.blue), [963, 564]), part("crate-b", crate(963, 544, C.coral), [963, 490]), part("crate-c", crate(955, 404, C.teal), [955, 350]),
@@ -129,7 +132,7 @@ const foot = { name: "foot", w: 1600, h: 260, x: 1.3, parts: [
 ] };
 /** A truck stops at the gate, the papers are stamped, the bar goes up. GateScene.vue tells it; the truck is drawn where it stops. */
 const lorry = (c, cab, driver) => G("translate(255 356) scale(1.25)", truck(0, 0, c, { cab, driver }));
-const gate = { name: "gate", w: 1600, h: 620, x: 1.3, parts: [
+const gate = { name: "gate", w: 1600, h: 620, x: 1.3, parts: goOn([
   part("cloud-a", puff(1090, 60, 0.9, "#fff8ea"), [1150, 60]), part("cloud-b", puff(1380, 130, 0.7, "#fff8ea"), [1420, 130]),
   part("hills", F("M-60 420q160-90 360-60q200-90 420-20q240-80 460 0q240-90 500 10v160H-60Z", "#f9c98a") + F("M-60 446q260-64 520-20q300-60 560 6q300-60 640 6v80H-60Z", "#a9d597") + palm(70, 474, 0.9) + palm(150, 476, 0.65) + palm(1540, 474, 0.9)),
   part("giraffe", G("translate(780 58) scale(.5)", giraffeBody, giraffeNeck, giraffeJaw, giraffePlank, giraffeBite, giraffeRope, G("translate(0 48)", sling, crate(955, 404, C.teal))), [1440, 340]),
@@ -142,7 +145,7 @@ const gate = { name: "gate", w: 1600, h: 620, x: 1.3, parts: [
   part("mark", S("M978 168l-14-22q-46-6-44-50q6-44 60-44t58 46q-4 44-46 48Z", "#fff", { s: 8 }) + L("M954 98l18 19 32-39", 11, C.green), [978, 168]),
   ...[["a", C.coral, C.butter, undefined], ["b", C.aqua, C.pink, meerkat(246, 48).replace("translate(246 48)", "translate(246 52) scale(.62)")]].flatMap(([n, c, cab, driver]) => [part(`truck-${n}`, lorry(c, cab, driver)), ...[320, 382, 582].map((x, i) => part(`wheel-${n}${i}`, wheel(x, 494, 26), [x, 494]))]),
   part("arm", S(R(648, 372, 250, 17, 7), "#fff", { s: 0, inside: [670, 730, 790, 850].map((x) => F(P(x, 394, x + 16, 366, x + 44, 366, x + 28, 394), C.red)).join("") }), [896, 380]), part("post", S(R(882, 356, 30, 124, 6), C.butter, { s: 8 }) + S(E(897, 380, 9), C.steel, { s: 0, w: 4 })),
-] };
+]) };
 /** The truck from above, heading down the page (StoryRoad.vue). */
 const above = { name: "above", w: 120, h: 230, x: 2, parts: [part("truck", S(R(18, 12, 84, 146, 5), C.coral, { s: 10, inside: Array.from({ length: 9 }, (_, i) => L(`M26 ${26 + i * 15}h68`, 2.6)).join("") }) + S(R(22, 162, 76, 56, 14), C.butter, { s: 6 }) + S("M30 196q30 12 60 0l-4 13q-26 8-52 0Z", C.sky, { s: 0, w: 4 }) + S(R(10, 184, 12, 9, 4), C.butter, { s: 0, w: 4 }) + S(R(98, 184, 12, 9, 4), C.butter, { s: 0, w: 4 }))] };
 /** It lands on the WhatsApp button (WhatsAppButton.vue). Each wing folds about the body. */

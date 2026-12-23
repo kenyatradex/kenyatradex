@@ -3,7 +3,16 @@ import { C, E, F, G, L, P, R, S, box, eye, pet, puff, wheel } from "./pen.mjs";
 
 const W = 1600;
 const part = (name, art, at, on) => ({ name, art, at, on });
-const wide = (name, ...parts) => ({ name, w: W, h: 620, x: 1.3, parts });
+/** How far to the left the ground, hills and sea go on, for windows wider than the scene is tall (StoryHero.vue). */
+const OPEN = 700;
+/** What runs from edge to edge goes on past the left one, as its own reflection. */
+export const goOn = (parts) =>
+  parts.map((it) => {
+    if (!/^(hills|ground|sea-)/.test(it.name)) return it;
+    const half = (id, from, to, art) => `<clipPath id="${id}"><path d="M${from}-100H${to}V900H${from}Z"/></clipPath><g clip-path="url(#${id})">${art}</g>`;
+    return { ...it, left: OPEN, art: half("beyond", -OPEN - 60, 0, G("scale(-1 1)", it.art)) + half("within", -1, W + 60, it.art) };
+  });
+const wide = (name, ...parts) => ({ name, w: W, h: 620, x: 1.3, parts: goOn(parts) });
 const clouds = (...at) => at.map(([x, y, k], i) => part(`cloud-${"abc"[i]}`, puff(x, y, k, "#fff8ea"), [x, y]));
 const row = (from, step, n, draw) => Array.from({ length: n }, (_, i) => draw(from + i * step, i)).join("");
 const gull = (x, y, k = 1) => L(`M${x - 22 * k} ${y - 6 * k}q${12 * k} ${-12 * k} ${22 * k} ${6 * k}q${10 * k} ${-18 * k} ${22 * k} ${-6 * k}`, 4);
@@ -29,12 +38,13 @@ export const places = ({ palm, truck, plane, monkey, captain, meerkat, panda, an
   const sky = wide("sky", ...clouds([700, 90, 0.8], [1240, 60, 1.1], [1000, 210, 0.6]),
     part("flyer", plane(1000, 120, 0.42), [1060, 130]), hills(),
     part("tower", S(P(1392, 226, 1448, 226, 1462, 474, 1378, 474), C.cream, { s: 14, inside: F(R(1360, 330, 120, 34, 0), C.coral) }) + S(P(1356, 150, 1484, 150, 1462, 228, 1378, 228), C.sky, { s: 8 }) + captain(1420, 200, 0.8) + F(P(1366, 206, 1474, 206, 1466, 230, 1374, 230), C.sky) + S(R(1346, 134, 148, 20, 8), C.red, { s: 0 }) + L("M1420 134V96", 5) + F(E(1420, 92, 7), C.red)),
-    part("ground", tar("#8d86ad") + F(row(20, 200, 8, (x) => R(x, 584, 110, 9, 4)), C.cream) + L("M150 474V336", 6)),
+    part("ground", tar("#8d86ad") + F(row(20, 200, 8, (x) => R(x, 584, 110, 9, 4)), C.cream)),
+    part("pole", F(R(147.5, 334, 5.5, 142, 2), C.ink)),
     part("sock", S("M154 338l92 14v24l-92 14Z", C.coral, { s: 6, inside: F(R(180, 320, 22, 90, 0) + R(224, 320, 14, 90, 0), "#fff") }), [152, 364]),
     part("jet", G("", [650, 720, 990].map((x) => L(`M${x + 6} 440v34`, 8) + wheel(x, 486, 19)).join("")) + plane(570, 334, 1.85), [840, 480]),
     part("tug", [330, 160].map((x) => crate(x, 452, x === 330 ? C.teal : C.butter) + S(R(x - 84, 528, 182, 12, 4), C.steel, { s: 0 }) + wheel(x - 50, 546, 15) + wheel(x + 56, 546, 15)).join("") + L("M250 534h-14M424 534h40", 6) + S("M462 540v-54q0-10 10-10h40v-40h54q12 0 16 14l10 34q22 4 22 24v32Z", C.coral, { s: 10 }) + S("M524 484v-34h36q8 0 10 8l6 26Z", C.sky, { s: 0 }) + G("translate(538 462) scale(.42)", zebraHead) + F(P(518, 484, 580, 484, 582, 500, 518, 500), C.coral) + L("M522 484h58", 4) + wheel(494, 546, 19) + wheel(588, 546, 19), [460, 540]));
 
-  const sheets = [-160, 160, 480, 800, 1120, 1440];
+  const sheets = [-800, -480, -160, 160, 480, 800, 1120, 1440];
   const tick = (x) => L(`M${x - 24} 404l18 20 34-42`, 10, C.red) + L(E(x + 2, 402, 40), 5, C.red);
   const desk = wide("desk", ...clouds([1130, 60, 0.9], [1440, 150, 0.6]), hills(palm(80, 474, 0.9) + palm(1500, 474, 0.9)),
     part("shelf", crate(1330, 398, C.blue) + crate(1330, 324, C.aqua) + crate(1190, 398, C.butter) + S(R(236, 250, 200, 230, 7), "#c98d5a", { s: 12 }) + [264, 336, 408].map((y, r) => F(R(252, y, 168, 58, 3), "#7a4f38") + row(258, 27, 6, (x, i) => S(R(x, y + 6 + ((i + r) % 3) * 5, 21, 52 - ((i + r) % 3) * 5, 3), [C.coral, C.aqua, C.butter, C.cream, C.blue][(i + r * 2) % 5], { s: 0, w: 3 }))).join("")),
@@ -42,15 +52,15 @@ export const places = ({ palm, truck, plane, monkey, captain, meerkat, panda, an
     part("officer", S("M956 480q-6-110 62-116h28q64 6 60 116Z", C.teal, { s: 10 }) + captain(1032, 316, 1.9), [1032, 470]),
     part("lever", L("M936 470L956 372", 9) + S(E(957, 366, 14), C.red, { s: 4 }), [936, 470]),
     part("frame", S(R(694, 196, 26, 290, 5), C.butter, { s: 6 }) + S(R(884, 196, 26, 290, 5), C.butter, { s: 6 })),
-    part("sheets", sheets.map((x, i) => paper(x - 62, 322, i % 2 ? 1.5 : -1.5)).join(""), [800, 470]),
+    { left: OPEN, ...part("sheets", sheets.map((x, i) => paper(x - 62, 322, i % 2 ? 1.5 : -1.5)).join(""), [800, 470]) },
     part("ticks", tick(1120) + tick(1440), [800, 400], "sheets"), part("fresh", tick(800), [800, 400], "sheets"),
     part("press", S(R(788, 180, 26, 120, 4), C.steel, { s: 5 }) + S(R(746, 288, 110, 38, 8), C.red, { s: 7 }), [800, 300]),
     part("beam", S(R(676, 160, 252, 64, 10), C.cream, { s: 10, inside: F(R(660, 200, 300, 30, 0), C.coral) }) + F(E(716, 184, 7) + E(888, 184, 7), C.gold)),
-    part("ground", F("M-60 520h1720v200H-60Z", "#5b4a78") + S(R(-50, 470, 1700, 60, 20), "#453457", { s: 8 }) + row(10, 100, 17, (x) => S(E(x, 500, 17), C.steel, { s: 4, w: 4 }) + F(E(x, 500, 4), C.ink))));
+    part("ground", F("M-60 520h1720v200H-60Z", "#5b4a78") + S(R(-50, 470, 1700, 60, 20), "#453457", { s: 8 }) + row(50, 100, 16, (x) => S(E(x, 500, 17), C.steel, { s: 4, w: 4 }) + F(E(x, 500, 4), C.ink))));
 
   const road = (name, ...vehicle) => wide(name, ...clouds([1130, 70, 1], [1430, 180, 0.7]), hills(palm(330, 440, 0.4) + palm(1180, 446, 0.45)),
     part("pass-a", palm(800, 476, 1.05), [800, 470]), part("pass-b", giraffe("190 58"), [810, 470]), part("pass-c", palm(780, 474, 0.8) + palm(850, 478, 0.6), [800, 470]),
-    part("ground", tar()), part("dashes", F(row(-140, 160, 12, (x) => R(x, 562, 84, 9, 4)), C.cream)), ...vehicle);
+    part("ground", tar()), { left: OPEN, ...part("dashes", F(row(-780, 160, 16, (x) => R(x, 562, 84, 9, 4)), C.cream)) }, ...vehicle);
   const highway = road("highway", part("truck", G("translate(600 340) scale(1.4)", truck(0, 0, C.coral, { cab: C.butter })), [800, 500]), ...[672, 744, 966].map((x, i) => part(`wheel-${i}`, wheel(x, 496, 29), [x, 496])));
   const drive = road("drive", part("truck",
     S("M620 494q-14-60 22-78l74-14q40-60 90-62h112q50 4 88 60l70 16q34 12 26 78Z", C.red, { s: 20 }) + S("M738 402q30-44 66-44h34v44Z", C.sky, { s: 0 }) + S("M854 358h58q34 4 62 44H854Z", C.sky, { s: 0 }) + G("translate(888 388) scale(.62)", zebraHead) + F(P(850, 405, 980, 405, 980, 440, 850, 440), C.red) + L("M734 404h246M846 408v78", 5) + L("M866 428h24", 5) + S(E(1084, 440, 11, 13), "#ffe48f", { s: 0, w: 4 }) + S(R(614, 470, 490, 24, 9), C.steel, { s: 0 }) + S(R(760, 316, 130, 24, 5), "#e0a86c", { s: 6 }) + S(R(790, 288, 70, 30, 5), C.aqua, { s: 5 }), [850, 490]),

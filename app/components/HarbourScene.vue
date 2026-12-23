@@ -30,8 +30,13 @@ const PILES = [[2, 1, 0], [5, 4, 3]];
 const ALONG = 158;
 const BED: Point = [1203, 860];
 const TRUCKS = ["a", "b"];
-const AWAY = 600;
+const AWAY = 780;
+/** Out past the left edge of the window, which may be further than the drawing's. */
 const OUT = -1240;
+const out = () => {
+  const box = scene.value?.el?.getBoundingClientRect();
+  return OUT - (box?.width ? (Math.max(0, box.left) / box.width) * 1600 : 0);
+};
 
 const rad = Math.PI / 180;
 const spin = ([x, y]: Point, turn: number): Point => [x * Math.cos(turn * rad) - y * Math.sin(turn * rad), x * Math.sin(turn * rad) + y * Math.cos(turn * rad)];
@@ -102,10 +107,11 @@ async function work() {
     void go("neck", 0, 2);
     await truck;
     await go("hippo", -1, 0.5);
-    await go("ship", OUT, 8);
+    const far = out();
+    await go("ship", far, (8 * far) / OUT);
     place.fill("ship");
     await go("hippo", 1, 0.1);
-    await go("ship", 0, 8);
+    await go("ship", 0, (8 * far) / OUT);
   }
 }
 

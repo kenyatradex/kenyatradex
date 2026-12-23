@@ -115,12 +115,32 @@ h1 {
   margin: 1rem 0 0 calc(50vw - var(--focus) * 210vw);
 }
 @media (min-width: 48rem) {
-  .view {
-    width: max(100%, 64rem);
-    margin: -7vw 0 0;
+  /* The words and the whole scene fit in the window. The scene is as wide as the window unless that makes it too tall:
+     then it keeps to the right and its ground goes on to the left. The words may overlap the top quarter of it, which is sky. */
+  .front {
+    --wide: max(64rem, 72vw, min(100vw, 162svh));
+    min-height: min(100svh + var(--wide) * 0.02, 66vw);
   }
-  .long .view {
-    margin-top: -4vw;
+  .words {
+    padding-top: calc(var(--header-height) + clamp(2rem, min(5.6vw, 6.5svh), 7rem));
+    padding-bottom: calc(var(--wide) * 0.287);
+  }
+  h1 {
+    max-width: 18em;
+    font-size: clamp(2.1rem, min(3.7vw, 6.2svh), 4.2rem);
+  }
+  .view {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: var(--wide);
+    margin: 0;
+  }
+}
+@media (min-width: 64rem) {
+  .view {
+    right: 0;
+    left: auto;
   }
 }
 
