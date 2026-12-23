@@ -1,5 +1,5 @@
 <script setup lang="ts">
-definePageMeta({ layout: "blog", content: () => ["pages", "blog"] });
+definePageMeta({ content: () => ["pages", "blog"] });
 
 const page = await usePageContent("pages", "blog");
 
@@ -14,10 +14,8 @@ const newsletter = computed(() => page.value?.blocks?.find(isNewsletter));
 <template>
   <div v-if="page" :data-content-id="page.id">
     <WhatsAppButton v-bind="page.whatsapp" />
-    <PageHero :hero="page.hero" :title="page.title" />
-    <div class="site-container py-14 lg:py-24">
-      <ContentBlocks wide :blocks="blocks" />
-    </div>
-    <NewsletterForm :title="newsletter?.title" :body="newsletter?.paragraphs?.[0]" />
+    <StoryHero :hero="page.hero" :title="page.title" />
+    <StoryBlocks wide :blocks="blocks" />
+    <StoryContact><NewsletterForm :title="newsletter?.title" :body="newsletter?.paragraphs?.[0]" /></StoryContact>
   </div>
 </template>

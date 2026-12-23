@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /** Steps along a road. The truck is wherever you've read to, and each stop is painted in once it has passed. */
-const props = defineProps<{ steps: string[] }>();
+const props = defineProps<{ steps: Array<string | { title: string; body: string }> }>();
 const box = useTemplateRef("box");
 const road = useTemplateRef("road");
 const truck = useTemplateRef("truck");
@@ -88,7 +88,13 @@ onMounted(() => {
       <g ref="truck"><image href="/images/drawn/above-truck.webp" x="-35" y="-68" width="70" height="136" /></g>
     </svg>
     <ol>
-      <li v-for="(step, index) in steps" :key="step" :class="{ passed: index < passed }"><p><InlineText :text="step" /></p></li>
+      <li v-for="(step, index) in steps" :key="index" :class="{ passed: index < passed }">
+        <p v-if="typeof step === 'string'" class="card" :class="{ named: step.startsWith('**') }"><InlineText :text="step" /></p>
+        <div v-else class="card">
+          <h3><InlineText :text="step.title" /></h3>
+          <p><InlineText :text="step.body" /></p>
+        </div>
+      </li>
     </ol>
   </div>
 </template>
@@ -96,6 +102,7 @@ onMounted(() => {
 <style scoped>
 .journey {
   position: relative;
+  margin-top: 2rem;
 }
 svg {
   position: absolute;
@@ -132,10 +139,10 @@ li {
 li:nth-child(even) {
   justify-self: end;
 }
-li:nth-child(even) p {
+li:nth-child(even) .card {
   --lean: 1.2deg;
 }
-p {
+.card {
   --lean: -1.2deg;
   border: 2.5px solid var(--ink);
   border-radius: var(--wonky);
@@ -147,11 +154,11 @@ p {
     background 0.5s,
     rotate 0.6s cubic-bezier(0.3, 1.8, 0.5, 1);
 }
-.passed p {
+.passed .card {
   background: #ffe08f;
   rotate: 0deg;
 }
-p :deep(strong) {
+.named :deep(strong:first-child) {
   display: block;
   font-family: var(--font-story);
   font-size: 1.7rem;
@@ -177,11 +184,11 @@ p :deep(strong) {
     justify-self: end;
     width: calc(100% - 5rem);
   }
-  p {
+  .card {
     padding: 0.9rem 1.2rem 1rem;
     font-size: 1rem;
   }
-  p :deep(strong) {
+  .named :deep(strong:first-child) {
     font-size: 1.35rem;
   }
 }

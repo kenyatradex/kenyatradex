@@ -1,6 +1,4 @@
 <script setup lang="ts">
-definePageMeta({ layout: "default" });
-
 const route = useRoute();
 const token = computed(() => String(route.query.token || ""));
 const status = ref<"idle" | "sending" | "success" | "error">("idle");
@@ -23,7 +21,7 @@ useHead({ title: "Manage Newsletter Subscription | Kenya Tradex" });
 </script>
 
 <template>
-  <main
+  <div
     class="site-container flex min-h-[65vh] items-center justify-center py-16"
   >
     <section
@@ -59,5 +57,5 @@ useHead({ title: "Manage Newsletter Subscription | Kenya Tradex" });
         </p>
       </template>
     </section>
-  </main>
+  </div>
 </template>

@@ -19,7 +19,7 @@ onBeforeUnmount(() => removeEventListener("scroll", find));
 
 <template>
   <nav v-if="links?.length" class="guide" :aria-label="title">
-    <h2 v-if="title" class="text-xl font-extrabold">{{ title }}</h2>
+    <h2 v-if="title" class="name">{{ title }}</h2>
     <ul class="mt-3">
       <li v-for="link in links" :key="link.href">
         <a :href="link.href" :aria-current="here === link.href ? 'location' : undefined">{{ link.label }}</a>
@@ -30,46 +30,43 @@ onBeforeUnmount(() => removeEventListener("scroll", find));
 
 <style scoped>
 .guide {
-  padding: 1.5rem clamp(1.25rem, 3vw, 2rem);
-  background: var(--place, #ffc21a);
-  color: var(--color-ink);
+  border: 2.5px solid var(--ink);
+  border-radius: 5px 8px 4px 7px;
+  padding: 1.4rem clamp(1.1rem, 2vw, 1.6rem);
+  background: #fff3c9;
 }
-.guide h2 {
-  margin: 0;
-  border: 0;
-  padding: 0;
-  font-size: 1.5rem;
+.name {
+  font-size: 1.5rem !important;
 }
-.guide ul {
-  margin-bottom: 0;
-  padding: 0;
-  list-style: none;
+li + li {
+  border-top: 1.5px dashed rgb(43 27 61 / 0.35);
 }
-.guide li + li {
-  margin: 0;
-}
-.guide a {
+a {
   display: flex;
   align-items: center;
   min-height: 2.75rem;
   padding-block: 0.4rem;
-  border-top: 1px solid rgb(10 16 48 / 0.35);
-  color: inherit;
   font-weight: 700;
   line-height: 1.3;
   text-decoration: none;
 }
-.guide a {
-  padding-left: 0;
-  transition:
-    padding 0.25s,
-    box-shadow 0.25s;
-}
-.guide a[aria-current] {
-  padding-left: 0.9rem;
-  box-shadow: inset 0.35rem 0 var(--color-ink);
-}
-.guide a:hover {
+a:hover {
   text-decoration: underline;
+}
+/* A small hand-drawn dot beside where you are. */
+a::before {
+  flex: none;
+  width: 0;
+  height: 0.75rem;
+  border-radius: 52% 48% 55% 45%;
+  background: #e2473d;
+  content: "";
+  transition:
+    width 0.25s,
+    margin 0.25s;
+}
+a[aria-current]::before {
+  width: 0.75rem;
+  margin-right: 0.6rem;
 }
 </style>

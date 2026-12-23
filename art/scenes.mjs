@@ -1,4 +1,5 @@
 import { C, E, F, G, L, P, R, S, box, eye, hat, puff, wheel } from "./pen.mjs";
+import { places } from "./places.mjs";
 /** Each scene: its size, how sharp to render it, and its parts from back to front. `at` is the point a part turns about; `on` is the part it's attached to. */
 const part = (name, art, at, on) => ({ name, art, at, on });
 const waves = (y, w, step, h) => { let d = `M-60 ${y}`; for (let x = -60; x < w + 60; x += step) d += `q${step / 2} ${-h} ${step} 0`; return `${d}V1100H-60Z`; };
@@ -133,7 +134,9 @@ const logo = { name: "logo", w: 640, h: 640, x: 0.5, parts: [part("mark", G("tra
   F("M795 236Q826 300 826 368Q820 640 532 663Q250 640 238 398L253 306Q262 100 531 73Q720 80 795 236Z", "#fff"),
   S("M806 262Q826 320 826 368Q820 500 742 573Q650 663 532 663Q410 660 318 573H434L494 514Q520 506 541 496L619 573H742L619 453Q735 380 806 262Z", "#33224a", { w: 14, s: 18 }), S("M238 398Q250 505 361 525L317 571Q245 500 238 398Z", "#33224a", { w: 14, s: 0 }),
   S("M795 236Q710 73 531 73Q390 75 300 185Q253 245 253 306Q262 455 418 461Q620 462 795 236Z", C.red, { w: 14, s: 26 }), S("M315 268H434L526 360L619 268H738L640 367Q545 418 464 418Z", "#fff", { w: 12, s: 0 })))] };
+const openings = places({ palm, truck, plane, monkey, captain, meerkat, panda, ant, parcel, paper, zebraHead, crate, ship, hippo, hippoMouth, hippoSnout, giraffeBody, giraffeNeck, giraffeHead, waves, crest });
 export const scenes = [
+  ...Object.values(openings),
   hero, night, shore, foot, logo, gate, above,
   card("customs", part("ground", ground("#ffd3c4")), part("monkey", S("M292 222q-8-92 22-118h36q34 30 26 118Z", C.brown, { s: 10, inside: F(E(332, 186, 22, 44), "#ffdcb8") }) + monkey(332, 78, 1.25)), part("papers", paper(74, 66, -9) + paper(130, 60, 4)), part("mark", G("rotate(-12 200 172)", L(E(200, 172, 29), 6, C.red), L("M186 172l11 12 20-24", 7, C.red)), [200, 172]),
     part("stamp", G("translate(6 -34)", S("M206 134h34v-26q-16-8-12-30q-2-22-5-22t-6 22q4 22-11 30Z", "#c98d5a", { s: 6 }) + S(E(223, 58, 21, 18), "#c98d5a", { s: 6 }) + S(R(186, 130, 74, 22, 6), C.red, { s: 6 }) + S("M232 74q40 14 76 34l-8 30q-50-10-78-36q-8-22 10-28Z", C.brown, { s: 6 })), [310, 110])),

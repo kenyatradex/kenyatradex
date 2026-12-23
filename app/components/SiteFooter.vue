@@ -9,7 +9,6 @@ const credentials = computed(() => site.value?.credentials || ['KRA PIN: P051***
 
 <template>
   <footer class="text-white">
-    <FooterRoad />
     <div class="bg-[var(--color-ink)] py-14">
     <div class="site-container">
       <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-[1.2fr_1fr_2fr_1.1fr]">
@@ -19,23 +18,23 @@ const credentials = computed(() => site.value?.credentials || ['KRA PIN: P051***
             <span class="flex flex-col text-lg font-black leading-tight">{{ brand.name }}<small class="text-xs font-semibold text-white/85">{{ brand.tagline }}</small></span>
           </NuxtLink>
           <p class="text-white/85">Freight forwarding, customs clearance and logistics support for cargo moving through Kenya into regional East and Central African markets.</p>
-          <div class="grid gap-1 border-t-2 border-[#ffc21a] pt-3 text-xs font-semibold text-white/85" aria-label="Operating credentials">
+          <div class="grid gap-1 border-t-2 border-[#ffd873] pt-3 text-xs font-semibold text-white/85" aria-label="Operating credentials">
             <span v-for="credential in credentials" :key="credential">{{ credential }}</span>
           </div>
           <p v-if="site?.proof" class="font-bold text-white/85">{{ site.proof }}</p>
         </div>
         <div class="grid content-start gap-3">
-          <h4 class="font-[family-name:var(--font-paint)] text-2xl font-black text-white [font-stretch:75%]">Services</h4>
+          <h4>Services</h4>
           <NuxtLink v-for="service in primaryServices" :key="service.href" class="flex min-h-11 items-center py-1 leading-snug text-white/85 no-underline hover:text-white hover:underline" :to="service.href">{{ service.label }}</NuxtLink>
         </div>
         <div class="grid content-start gap-3">
-          <h4 class="font-[family-name:var(--font-paint)] text-2xl font-black text-white [font-stretch:75%]">More services</h4>
+          <h4>More services</h4>
           <div class="columns-2 gap-6 *:break-inside-avoid">
           <NuxtLink v-for="link in moreServices" :key="link.href" class="flex min-h-11 items-center py-1 leading-snug text-white/85 no-underline hover:text-white hover:underline" :to="link.href">{{ link.label }}</NuxtLink>
           </div>
         </div>
         <div class="grid content-start gap-3">
-          <h4 class="font-[family-name:var(--font-paint)] text-2xl font-black text-white [font-stretch:75%]">Contact</h4>
+          <h4>Contact</h4>
           <a class="inline-flex min-h-11 items-center gap-2 text-white/85 no-underline hover:text-white hover:underline" :href="`tel:${contact.phoneHref}`"><Icon class="h-[1.1em] w-[1.1em] shrink-0" name="lucide:phone" aria-hidden="true" /> {{ contact.phone }}</a>
           <a class="inline-flex min-h-11 items-center gap-2 text-white/85 no-underline hover:text-white hover:underline" :href="`${contact.whatsapp}?text=Track%20BL%20No%3A`" target="_blank" rel="noopener"><Icon class="h-[1.1em] w-[1.1em] shrink-0" name="lucide:crosshair" aria-hidden="true" /> Track cargo by BL</a>
           <a class="inline-flex min-h-11 items-center gap-2 text-white/85 no-underline hover:text-white hover:underline" href="https://maps.app.goo.gl/FgwAR5uw3TTwHLpTA" target="_blank" rel="noopener"><Icon class="h-[1.1em] w-[1.1em] shrink-0" name="lucide:map" aria-hidden="true" /> Find us on Google Maps</a>

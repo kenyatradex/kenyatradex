@@ -16,19 +16,44 @@ const credentials = computed(() => {
 </script>
 
 <template>
-  <div v-if="page" class="road" :data-content-id="page.id">
+  <div v-if="page" :data-content-id="page.id">
     <WhatsAppButton v-bind="page.whatsapp" />
-    <PageHero :hero="page.hero" :title="page.title" />
-    <div class="site-container grid gap-14 py-14 lg:grid-cols-[minmax(0,1fr)_23rem] lg:gap-16 lg:py-24">
-      <div class="min-w-0">
-        <ul class="mb-14 flex flex-wrap gap-2">
-          <li v-for="item in credentials" :key="item.text" class="flex min-h-14 items-center gap-3 rounded-md bg-white px-4 font-bold shadow-[inset_0_0_0_2px_var(--color-ink)]">
-            <img v-if="item.logo?.image" :src="item.logo.image" :alt="item.logo.imageAlt" class="h-9 w-auto" /><InlineText :text="item.text" />
+    <StoryHero :hero="page.hero" :title="page.title">
+      <template #intro>
+        <ul class="badges">
+          <li v-for="item in credentials" :key="item.text">
+            <img v-if="item.logo?.image" :src="item.logo.image" :alt="item.logo.imageAlt" /><InlineText :text="item.text" />
           </li>
         </ul>
-        <ContentBlocks :blocks="(page.blocks || []).slice(firstTitle)" />
-      </div>
-      <aside class="sheet lg:sticky lg:top-28 lg:self-start"><ContentBlocks :blocks="page.sidebar || []" /></aside>
-    </div>
+      </template>
+    </StoryHero>
+    <StoryBlocks :blocks="(page.blocks || []).slice(firstTitle)" />
+    <StoryContact :blocks="page.sidebar?.filter(({ title }) => title !== page?.form?.title)" :form="page.form" />
   </div>
 </template>
+
+<style scoped>
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.8rem;
+}
+.badges li {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  min-height: 3.5rem;
+  border-radius: var(--wonky);
+  padding: 0.4rem 1.1rem;
+  background: #fff0dc;
+  font-weight: 700;
+}
+.badges li:nth-child(even) {
+  background: #ddf1ea;
+}
+.badges img {
+  width: auto;
+  height: 2.4rem;
+}
+</style>

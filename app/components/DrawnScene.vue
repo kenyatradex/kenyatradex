@@ -4,6 +4,8 @@ import drawn from "~/data/drawn.json";
 
 type Part = { name: string; on?: string; box: number[]; size: number[]; at?: number[] };
 const props = defineProps<{ name: keyof typeof drawn; eager?: boolean }>();
+/** The big ones keep moving while they're on screen; the small ones tell their story once. */
+const LOOPS = ["hero", "night", "shore", "gate", "sea", "sky", "desk", "highway", "drive", "depot", "kiosk", "crew", "lost"];
 const scene = computed(() => drawn[props.name] as { ratio: number; parts: Part[] });
 const parts = computed(() =>
   scene.value.parts.filter(({ on }) => !on).map((part) => ({ ...part, held: scene.value.parts.filter(({ on }) => on === part.name) })),
@@ -28,7 +30,7 @@ onMounted(() => {
 </script>
 
 <template>
-  <div ref="el" class="scene" :class="[name, { on }]" :style="{ aspectRatio: scene.ratio }" aria-hidden="true">
+  <div ref="el" class="scene" :class="[name, { on, looping: LOOPS.includes(name) }]" :style="{ aspectRatio: scene.ratio }" aria-hidden="true">
     <div v-for="part in parts" :key="part.name" class="part" :class="part.name" :style="turn(part)">
       <img v-bind="picture(part)" alt="" :style="place(part)" />
       <div v-for="held in part.held" :key="held.name" class="part" :class="held.name" :style="turn(held)">
@@ -61,6 +63,9 @@ img {
 :is(.hero, .gate) :is(.truck-b, .wheel-b0, .wheel-b1, .wheel-b2) {
   visibility: hidden;
 }
+.looping .part {
+  will-change: transform;
+}
 .clearing .arm {
   transform: rotate(-58deg);
 }
@@ -70,10 +75,10 @@ img {
 
 @media (prefers-reduced-motion: no-preference) {
   /* The harbour keeps going gently for as long as it's on screen. */
-  :is(.hero, .night, .shore, .gate) .part {
+  .looping .part {
     animation: var(--move, none) var(--for, 6s) var(--wait, 0s) ease-in-out infinite alternate paused;
   }
-  :is(.hero, .night, .shore, .gate).on .part {
+  .looping.on .part {
     animation-play-state: running;
   }
   .cloud-a { --move: drawn-drift; --for: 38s; }
@@ -89,14 +94,43 @@ img {
   .night .moon { --move: drawn-tilt; --for: 5s; }
   .night .beam { --move: drawn-sweep; --for: 7s; }
   .night .stars { --move: drawn-twinkle; --for: 2.4s; }
-  :is(.hero, .night, .shore, .gate) .wink { animation: drawn-wink 5.5s steps(1) infinite; }
+  .looping .wink { animation: drawn-wink 5.5s steps(1) infinite; }
 
   .hippo > .snout { animation: drawn-yawn var(--every, 17s) 3s ease-in-out infinite; }
   .hippo > .squint { animation: drawn-squint 17s 3s infinite; }
   .night .hippo > .snout { --every: 9s; }
 
+  .gulls { --move: drawn-hover; --for: 5s; }
+  :is(.sea, .lost) .dhow { --move: drawn-drift; --for: 34s; --far: 9%; }
+  .looping.sea .ship { --move: drawn-float; --for: 3.6s; }
+  .lost .adrift { --move: drawn-list; --for: 3.2s; }
+  .sky .sock { --move: drawn-tilt; --for: 1.6s; }
+  .sky .jet { --move: drawn-idle; --for: 0.24s; }
+  .looping .officer, .looping .captain, .kiosk .meerkat, .crew .meerkat { --move: drawn-breathe; --for: 2.2s; }
+  .crew .panda { --move: drawn-tilt; --for: 2.6s; }
+  .crew .giraffe, .kiosk .giraffe { --move: drawn-lean; --for: 4s; }
+  .kiosk .page { --move: drawn-tilt; --for: 2.1s; }
+  .kiosk .news { --move: drawn-breathe; --for: 1.4s; }
+  .depot .lift { --move: drawn-fetch; --for: 6s; }
+  .looping:is(.highway, .drive) .truck { --move: drawn-idle; --for: 0.2s; }
+  .looping:is(.highway, .drive) [class*="wheel"] { animation: drawn-roll 0.9s linear infinite paused; }
+  .highway .dashes, .drive .dashes { animation: drawn-lane 0.55s linear infinite paused; }
+  .looping .pass-a { animation: drawn-pass 7s -3s linear infinite paused; }
+  .looping .pass-b { animation: drawn-pass 21s -4s linear infinite paused; }
+  .looping .pass-c { animation: drawn-pass 9s -7s linear infinite paused; }
+  .sky .flyer { animation: drawn-climb 15s -3s linear infinite paused; }
+  .sky .tug { animation: drawn-tow 17s -5s linear infinite paused; }
+  .sea .dolphin { animation: drawn-leap 7s 1s ease-in-out infinite both paused; }
+  .depot .ants { animation: drawn-tow 26s -9s linear infinite paused; }
+  .desk .sheets { animation: drawn-belt 3.4s linear infinite paused; }
+  .desk .press { animation: drawn-press 3.4s linear infinite paused; }
+  .desk .fresh { animation: drawn-fresh 3.4s linear infinite paused; }
+  .desk .lever { animation: drawn-pull 3.4s linear infinite paused; }
+  .depot .meerkat { animation: drawn-peek 8s 2s ease-in-out infinite paused; }
+  .looping.on :is(.pass-a, .pass-b, .pass-c, .flyer, .tug, .dolphin, .ants, .sheets, .press, .fresh, .lever, .dashes, .meerkat, [class*="wheel"]) { animation-play-state: running; }
+
   /* The small ones tell their story once when they come into view, and again when pointed at. */
-  .on:not(.hero, .night, .shore, .foot, .gate) .part {
+  .on:not(.looping, .foot) .part {
     animation: var(--act, none) var(--for, 1s) var(--wait, 0s) var(--ease, cubic-bezier(0.3, 0.8, 0.3, 1)) var(--times, 1) both;
   }
   .customs .stamp { --act: drawn-stamp; --for: 1.7s; --wait: 0.3s; --ease: ease-in-out; }
@@ -140,6 +174,21 @@ img {
   }
 }
 @keyframes drawn-home { from { translate: -26% 0; } to { translate: 58% 0; } }
+@keyframes drawn-list { from { transform: rotate(-3deg) translateY(0.6%); } to { transform: rotate(4deg) translateY(-1.4%); } }
+@keyframes drawn-idle { to { transform: translateY(0.35%); } }
+@keyframes drawn-breathe { to { transform: translateY(0.7%) scaleY(0.985); } }
+@keyframes drawn-lean { from { transform: rotate(-0.8deg); } to { transform: rotate(1.4deg); } }
+@keyframes drawn-fetch { 0%, 15% { transform: translateX(-7%); } 85%, 100% { transform: translateX(2%); } }
+@keyframes drawn-lane { to { transform: translateX(-10%); } }
+@keyframes drawn-pass { from { transform: translateX(62%); } to { transform: translateX(-66%); } }
+@keyframes drawn-climb { from { transform: translate(-38%, 16%); } to { transform: translate(44%, -24%); } }
+@keyframes drawn-tow { from { transform: translateX(-62%); } to { transform: translateX(100%); } }
+@keyframes drawn-leap { 0%, 60% { transform: rotate(-78deg); } 100% { transform: rotate(78deg); } }
+@keyframes drawn-belt { 0%, 46% { transform: none; } 100% { transform: translateX(20%); } }
+@keyframes drawn-press { 0%, 10% { transform: none; } 22%, 28% { transform: translateY(11.5%); } 42%, 100% { transform: none; } }
+@keyframes drawn-fresh { 0%, 23% { opacity: 0; } 24%, 100% { opacity: 1; } }
+@keyframes drawn-pull { 0%, 6% { transform: none; } 20%, 30% { transform: rotate(-26deg); } 46%, 100% { transform: none; } }
+@keyframes drawn-peek { 0%, 60%, 100% { transform: none; } 70%, 84% { transform: translateY(17%); } }
 @keyframes drawn-drift { to { transform: translateX(var(--far, 5%)); } }
 @keyframes drawn-hover { from { transform: translate(-0.6%, 0.8%) rotate(1deg); } to { transform: translate(0.8%, -0.8%) rotate(-2deg); } }
 @keyframes drawn-float { from { transform: translateY(-0.5%) rotate(-0.7deg); } to { transform: translateY(0.9%) rotate(0.8deg); } }

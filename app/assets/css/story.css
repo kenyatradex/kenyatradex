@@ -1,0 +1,425 @@
+/** The illustrated style: what every page shares. The drawings are in components/DrawnScene.vue. */
+.story {
+  --ink: #2b1b3d;
+  --wonky: 1.6rem 1.1rem 1.8rem 0.9rem / 1rem 1.7rem 1.1rem 1.6rem;
+  --wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 40' preserveAspectRatio='none'%3E%3Cpath d='M0 0H600V18C560 34 520 8 470 20S390 38 340 22 250 6 200 20 110 38 70 24 20 10 0 18Z'/%3E%3C/svg%3E");
+  min-height: 100vh;
+  background: #fffaf3;
+  color: var(--ink);
+}
+.story .skip {
+  position: absolute;
+  top: -6rem;
+  left: 50%;
+  z-index: 100;
+  translate: -50% 0;
+  border-radius: 0 0 1rem 1rem;
+  padding: 0.75rem 1.5rem;
+  background: var(--ink);
+  color: white;
+  font-weight: 700;
+}
+.story .skip:focus {
+  top: 0;
+}
+
+/* Lettering. :where keeps it easy for a page to overrule. */
+.story :where(h1, h2, h3, .section-title) {
+  font-family: var(--font-story);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.story .section-title {
+  font-family: var(--font-story);
+  font-weight: 400;
+  font-stretch: 100%;
+  letter-spacing: -0.02em;
+}
+.story :where(h2, .section-title),
+.story .section-title {
+  max-width: 18em;
+  font-size: clamp(2rem, 3.7vw, 3.5rem);
+  line-height: 1.1;
+}
+.story :where(h3, h4) {
+  font-family: var(--font-story);
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+.story .eyebrow {
+  margin-bottom: 0.7rem;
+  font-weight: 700;
+}
+.story .lead {
+  font-family: var(--font-story);
+  font-size: clamp(1.25rem, 1.9vw, 1.7rem);
+  line-height: 1.45;
+}
+.story .small {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+.story .middle {
+  display: grid;
+  justify-items: center;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+.story .middle > h2 ~ p {
+  max-width: 44em;
+  margin-top: 1rem;
+  font-size: 1.1rem;
+}
+.story .faq h3 {
+  font-family: inherit;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+/* Sections meet along a hand-cut edge. */
+.story .wavy {
+  position: relative;
+}
+.story .wavy::before,
+.story .wavy-end::after {
+  position: absolute;
+  top: -1px;
+  right: 0;
+  left: 0;
+  z-index: 1;
+  height: 2.6rem;
+  background: #fffaf3;
+  mask: var(--wave) 0 0 / 38rem 100% repeat-x;
+  content: "";
+  pointer-events: none;
+}
+.story .wavy-end::after {
+  top: auto;
+  bottom: -1px;
+  rotate: 180deg;
+}
+
+/* A button is an ink outline with the colour printed slightly off it. Pointing at it brings the two into line. */
+.story :is(.inked, .button, .signs button, form button[type="submit"], .chat) {
+  --paint: #ff8f70;
+  position: relative;
+  z-index: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 3.1rem;
+  border: 0;
+  border-radius: var(--wonky);
+  padding: 0.5rem 1.5rem;
+  box-shadow: none;
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+}
+.story main a.chat {
+  --paint: #8fd6a4;
+  position: fixed;
+  z-index: 40;
+  min-height: 3.4rem;
+  border-radius: 2rem 1.8rem 0.5rem 2.1rem;
+  padding-inline: 1rem;
+}
+.story :is(.inked, .button, .signs button, form button[type="submit"], .chat)::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: var(--paint);
+  content: "";
+  transform: translate(5px, 5px);
+  transition: transform 0.25s cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+/* The outline goes over the colour. */
+.story :is(.inked, .button, .signs button, form button[type="submit"], .chat)::after {
+  position: absolute;
+  inset: 0;
+  border: 2.5px solid var(--ink);
+  border-radius: inherit;
+  content: "";
+  pointer-events: none;
+}
+.story :is(.inked, .button, .signs button, form button[type="submit"], .chat):is(:hover, :focus-visible, [aria-pressed="true"])::before {
+  transform: none;
+}
+.story :is(.inked, .button, .signs button, form button[type="submit"], .chat):active {
+  translate: 0 2px;
+}
+.story :is(.inked.plain, .button.plain, .signs button) {
+  --paint: white;
+}
+/* The words need their own paper where the colour doesn't reach. */
+.story :is(.inked, .button, .signs button, form button[type="submit"], .chat) {
+  background: color-mix(in oklab, var(--paint) 55%, white);
+}
+
+/* The form is filled in by hand. */
+.story form :is(input:not([type="hidden"]), textarea, [role="combobox"]) {
+  min-height: 3rem;
+  border: 2px solid color-mix(in oklab, var(--ink) 70%, white);
+  border-radius: 0.9rem 0.6rem 1rem 0.5rem / 0.6rem 0.9rem 0.6rem 0.9rem;
+  background: #fffaf3;
+  box-shadow: none;
+  color: var(--ink);
+  font-size: 1rem;
+}
+.story form :is(input, textarea, [role="combobox"]):focus-visible {
+  border-color: var(--ink);
+  background: white;
+  outline: 3px solid #ffd873;
+  outline-offset: 0;
+}
+.story form h3 {
+  font-family: var(--font-story);
+  font-size: 1.7rem;
+  font-weight: 400;
+}
+
+.story .faq {
+  display: grid;
+  gap: 0.8rem;
+  border: 0;
+}
+.story .faq details {
+  border: 0;
+  border-radius: var(--wonky);
+  padding-inline: 1.4rem;
+  background: #fff0dc;
+  transition: background 0.25s;
+}
+.story .faq details[open] {
+  background: #ffe3bf;
+}
+.story .faq summary > i {
+  border: 2.5px solid var(--ink);
+  border-radius: 52% 48% 55% 45%;
+  background: #ff8f70;
+}
+.story .faq summary > i:is(::before, ::after) {
+  background: var(--ink);
+}
+.story .faq summary > i::before,
+.story .faq summary > i::after {
+  inset: calc(50% - 1.5px) 0.4rem;
+  background: var(--ink);
+}
+
+/* The last truck (scenes "foot") has already driven in above; this is the road it's on. */
+.story footer .footer-road {
+  display: none;
+}
+.story footer > div:last-child {
+  background: #33224a;
+  padding-top: 2.5rem;
+}
+.story footer h4 {
+  font-family: var(--font-story);
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #ffd873;
+}
+.story footer a > span:first-of-type {
+  font-family: var(--font-story);
+  font-size: 1.3rem;
+  font-weight: 400;
+}
+.story footer a small {
+  font-family: Inter, sans-serif;
+}
+.story footer img {
+  content: url("/images/drawn/logo-mark.webp");
+}
+
+.story .signs button {
+  font-family: var(--font-story);
+  font-size: 1.15rem;
+  font-weight: 400;
+}
+.story .signs button[aria-pressed="true"] {
+  --paint: #ff8f70;
+}
+.story [id] {
+  scroll-margin-top: 7rem;
+}
+
+/* A form is a sheet of paper on the counter. */
+.sheet {
+  border: 2.5px solid var(--color-ink);
+  border-radius: var(--wonky);
+  padding: clamp(1.4rem, 3vw, 2.6rem);
+  background: white;
+}
+
+/* Facts are rubber-stamped on. */
+.stamps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+.stamps > * {
+  border: 3px solid #b3301f;
+  border-radius: 0.5rem 0.8rem 0.4rem 0.7rem;
+  padding: 0.4rem 1rem;
+  color: #b3301f;
+  font-weight: 800;
+  rotate: -2deg;
+}
+.stamps > :nth-child(even) {
+  border-color: #1f716f;
+  color: #1f716f;
+  rotate: 1.5deg;
+}
+
+/* His photos are prints, taped on. */
+.print {
+  position: relative;
+  border: 2.5px solid var(--ink);
+  border-radius: 5px 8px 4px 7px;
+  padding: 0.7rem 0.7rem 2rem;
+  background: white;
+  rotate: -1.6deg;
+}
+.print img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  border-radius: 3px;
+  object-fit: cover;
+}
+.print::after {
+  position: absolute;
+  top: -0.9rem;
+  left: calc(50% - 3.2rem);
+  width: 6.4rem;
+  height: 1.7rem;
+  background: rgb(255 216 115 / 0.85);
+  clip-path: polygon(0 0, 3% 20%, 0 40%, 3% 60%, 0 80%, 3% 100%, 97% 100%, 100% 80%, 97% 60%, 100% 40%, 97% 20%, 100% 0);
+  content: "";
+  rotate: -3deg;
+}
+
+/* Figures are painted on containers. */
+.crates > * {
+  --paint: #c9342b;
+  display: grid;
+  align-content: end;
+  min-height: 8.2rem;
+  border: 3px solid var(--ink);
+  border-radius: 6px 9px 5px 8px;
+  padding: 0.9rem 1.1rem;
+  background:
+    linear-gradient(transparent 0.55rem, var(--paint) 0 calc(100% - 0.55rem), transparent 0),
+    repeating-linear-gradient(90deg, rgb(43 27 61 / 0.45) 0 2px, transparent 2px 1.1rem),
+    var(--paint);
+  color: white;
+  line-height: 1.25;
+}
+.crates > :nth-child(n + 2) {
+  color: var(--ink);
+}
+.crates > :nth-child(4n + 2) {
+  --paint: #ffd873;
+}
+.crates > :nth-child(4n + 3) {
+  --paint: #8bdcd3;
+}
+.crates > :nth-child(4n) {
+  --paint: #ffbfae;
+}
+.crates :is(strong, h3) {
+  font-family: var(--font-story);
+  font-size: clamp(1.5rem, 2.4vw, 2.1rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+.crates :is(span, p) {
+  font-weight: 700;
+}
+
+/* A page of the ledger. */
+.story :is(.content-table, .article-prose table) {
+  width: 100%;
+  border: 2.5px solid var(--ink);
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 1.1rem 0.8rem 1.2rem 0.7rem;
+  background: #fffdf8;
+  overflow: hidden;
+  text-align: left;
+}
+.story :is(.content-table, .article-prose table) :is(th, td) {
+  min-width: 8rem;
+  border: 0;
+  padding: 0.85rem 1.1rem;
+  vertical-align: top;
+}
+.story :is(.content-table, .article-prose table) :is(thead, tr:first-child) th {
+  background: #ffd873;
+  color: var(--ink);
+  font-family: var(--font-story);
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+.story :is(.content-table, .article-prose table) tbody tr:nth-child(even) td {
+  background: #fbf0df;
+}
+.story :is(.content-table, .article-prose table) td + td {
+  border-left: 1.5px dashed rgb(43 27 61 / 0.22);
+}
+
+.region .inner {
+  padding-block: clamp(5rem, 9vw, 8rem);
+}
+
+/* The duty calculator: three tabs in a folder. */
+.story .duty-calculator:is(section) {
+  border: 2.5px solid var(--ink);
+  border-radius: var(--wonky);
+  background: #fffdf8;
+  box-shadow: none;
+  overflow: hidden;
+}
+.story .duty-calculator [role="tablist"] {
+  border-bottom: 2.5px solid var(--ink);
+  background: #ffe3bf;
+}
+.story .duty-calculator [role="tab"] {
+  background: transparent;
+  color: var(--ink);
+}
+.story .duty-calculator [role="tab"][aria-selected="true"] {
+  background: #ff8f70;
+}
+.story .duty-calculator [role="tab"] + [role="tab"] {
+  border-left: 2.5px solid var(--ink);
+}
+.story .duty-calculator button.min-h-14:not([role="tab"]),
+.story .duty-calculator button.min-h-12 {
+  border: 2.5px solid var(--ink);
+  border-radius: var(--wonky);
+  background: #ff9f83;
+  color: var(--ink);
+}
+.story .duty-calculator button.min-h-12 {
+  background: white;
+}
+.story .duty-calculator [aria-live] {
+  border-radius: 1.2rem 0.8rem 1.3rem 0.7rem;
+}
+.story .duty-calculator .total {
+  border-radius: 0.8rem 0.5rem 0.9rem 0.5rem;
+  background: #ffd873;
+}
+.story .duty-calculator .total strong {
+  font-family: var(--font-story);
+  font-weight: 400;
+}
