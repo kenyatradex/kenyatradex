@@ -12,6 +12,7 @@ concurrency:
 
 env:
   NODE_VERSION: "24"
+  RELEASE_SHA: ${{ github.sha }}
   PNPM_VERSION: "11.6.0"
   PNPM_CONFIG_VERIFY_DEPS_BEFORE_RUN: "false"
   NUXT_PUBLIC_SITE_URL: https://kenyatradex.africa
@@ -121,6 +122,11 @@ jobs:
           fi
           exit "$status"
 
+      - name: Newsletter and release regression tests
+        run: |
+          pnpm run test:newsletter
+          pnpm run test:release
+
       - name: Typecheck
         run: |
           set -o pipefail
@@ -188,7 +194,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/failed-step-logs"
           log="$RUNNER_TEMP/docker-build.log"
 
-          docker build --build-arg NODE_VERSION=24-bookworm-slim -t kenyatradex:${GITHUB_SHA} . 2>&1 | tee "$log"
+          docker build --build-arg NODE_VERSION=24-bookworm-slim --build-arg RELEASE_SHA="$GITHUB_SHA" -t kenyatradex:${GITHUB_SHA} . 2>&1 | tee "$log"
 
           status=${PIPESTATUS[0]}
           if [ "$status" -ne 0 ]; then

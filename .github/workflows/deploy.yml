@@ -14,6 +14,9 @@ concurrency:
   group: deploy-main
   cancel-in-progress: false
 
+permissions:
+  contents: read
+
 jobs:
   # The server only downloads this. No secrets go into the build: the image is as public as the repository.
   image:
@@ -44,7 +47,9 @@ jobs:
           context: .
           push: true
           provenance: false
-          build-args: NODE_VERSION=24-bookworm-slim
+          build-args: |
+            NODE_VERSION=24-bookworm-slim
+            RELEASE_SHA=${{ env.IMAGE_SHA }}
           tags: |
             ${{ env.IMAGE }}:latest
             ${{ env.IMAGE }}:${{ env.IMAGE_SHA }}
@@ -69,7 +74,6 @@ jobs:
       DEPLOY_MESSAGE: ${{ github.event.workflow_run.display_title || github.event.head_commit.message || 'Deploy Kenya Tradex from GitHub Actions' }}
       DEPLOY_ENVIRONMENT: production
       SITE_URL: https://kenyatradex.africa
-      NEWSLETTER_PIPELINE_SECRET: ${{ secrets.NEWSLETTER_PIPELINE_SECRET }}
 
     steps:
       - uses: actions/checkout@v4
@@ -220,56 +224,24 @@ jobs:
           exit "$status"
 
       - uses: actions/setup-node@v4
-        if: env.NEWSLETTER_PIPELINE_SECRET != ''
         with:
           node-version: "24"
 
-      - name: Enable pnpm
-        if: env.NEWSLETTER_PIPELINE_SECRET != ''
+      - name: Verify the public website commit
+        env:
+          RELEASE_MANIFEST: ${{ runner.temp }}/verified-release/metadata.json
         run: |
-          corepack enable
-          corepack prepare pnpm@11.17.0 --activate
-          pnpm --version
+          set -o pipefail
+          mkdir -p "$RUNNER_TEMP/verified-release" "$RUNNER_TEMP/failed-step-logs"
+          node scripts/verify-release.mjs 2>&1 | tee "$RUNNER_TEMP/failed-step-logs/verify-public-release.log"
 
-      - name: Queue deployed newsletter publications
-        if: env.NEWSLETTER_PIPELINE_SECRET != ''
-        run: |
-          CI=true pnpm install --frozen-lockfile
-          body="$RUNNER_TEMP/newsletter-publications.json"
-          DEPLOY_SHA="$DEPLOY_SHA" node scripts/newsletter-publications.mjs > "$body"
-          for attempt in $(seq 1 60); do
-            timestamp=$(date +%s)
-            signature=$(BODY_FILE="$body" TIMESTAMP="$timestamp" python - <<'PY'
-            import base64
-            import hashlib
-            import hmac
-            import os
-
-            with open(os.environ["BODY_FILE"], "rb") as handle:
-                body = handle.read()
-            value = os.environ["TIMESTAMP"].encode() + b"." + body
-            digest = hmac.new(os.environ["NEWSLETTER_PIPELINE_SECRET"].encode(), value, hashlib.sha256).digest()
-            print(base64.urlsafe_b64encode(digest).decode().rstrip("="))
-            PY
-            )
-            if curl --fail-with-body --silent --show-error \
-              --connect-timeout 10 \
-              --max-time 30 \
-              -H "Content-Type: application/json" \
-              -H "x-newsletter-timestamp: $timestamp" \
-              -H "x-newsletter-signature: $signature" \
-              --data-binary "@$body" \
-              "$SITE_URL/api/newsletter/publications"; then
-              exit 0
-            fi
-            echo "Newsletter endpoint is not ready (attempt $attempt/60)."
-            sleep 10
-          done
-          exit 1
-
-      - name: Warn when newsletter pipeline is disabled
-        if: env.NEWSLETTER_PIPELINE_SECRET == ''
-        run: echo "::warning::NEWSLETTER_PIPELINE_SECRET is not configured; publication ingestion was skipped."
+      - name: Record the verified deployment for newsletter processing
+        uses: actions/upload-artifact@v4
+        with:
+          name: verified-release
+          path: ${{ runner.temp }}/verified-release/metadata.json
+          if-no-files-found: error
+          retention-days: 30
 
       - name: Email workflow result
         if: always()

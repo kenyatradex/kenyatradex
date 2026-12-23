@@ -1,0 +1,119 @@
+name: Newsletter Publications
+
+on:
+  workflow_run:
+    workflows: [Deploy]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: newsletter-publications
+  cancel-in-progress: false
+
+jobs:
+  publications:
+    if: github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SITE_URL: https://kenyatradex.africa
+      RELEASE_MANIFEST: ${{ github.workspace }}/verified-release/metadata.json
+    steps:
+      # Keep notification code available even if the deployment artifact is missing.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          path: website
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Download the exact verified deployment
+        uses: actions/download-artifact@v4
+        with:
+          name: verified-release
+          path: verified-release
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Read the verified commit
+        id: release
+        run: |
+          node --input-type=module -e '
+            import { readFileSync, appendFileSync } from "node:fs";
+            const release = JSON.parse(readFileSync(process.env.RELEASE_MANIFEST, "utf8"));
+            if (release.service !== "kenya-tradex" || release.commit?.length !== 40 || !/^[a-f0-9]{40}$/.test(release.commit)) throw new Error("Invalid verified release manifest");
+            appendFileSync(process.env.GITHUB_OUTPUT, `sha=${release.commit}\n`);
+          '
+
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.release.outputs.sha }}
+          path: website
+
+      - name: Capture commit author
+        id: commit
+        working-directory: website
+        run: |
+          {
+            echo "author_name=$(git log -1 --format='%an')"
+            echo "author_email=$(git log -1 --format='%ae')"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Validate newsletter configuration
+        env:
+          NEWSLETTER_PIPELINE_SECRET: ${{ secrets.NEWSLETTER_PIPELINE_SECRET }}
+        run: test -n "$NEWSLETTER_PIPELINE_SECRET"
+
+      - name: Prepare newsletter publications
+        working-directory: website
+        env:
+          DEPLOY_SHA: ${{ steps.release.outputs.sha }}
+        run: |
+          corepack enable
+          corepack prepare pnpm@11.17.0 --activate
+          CI=true pnpm install --frozen-lockfile
+          node scripts/newsletter-publications.mjs > "$RUNNER_TEMP/newsletter-publications.json"
+
+      - name: Verify the deployed commit and queue publications
+        working-directory: website
+        env:
+          DEPLOY_SHA: ${{ steps.release.outputs.sha }}
+          NEWSLETTER_PIPELINE_SECRET: ${{ secrets.NEWSLETTER_PIPELINE_SECRET }}
+          PUBLICATIONS_FILE: ${{ runner.temp }}/newsletter-publications.json
+        run: |
+          set -o pipefail
+          mkdir -p "$RUNNER_TEMP/failed-step-logs"
+          node scripts/verify-release.mjs 2>&1 | tee "$RUNNER_TEMP/failed-step-logs/newsletter-release-check.log"
+          node scripts/queue-newsletter.mjs 2>&1 | tee "$RUNNER_TEMP/failed-step-logs/newsletter-publications.log"
+
+      - name: Email newsletter result separately
+        if: always()
+        continue-on-error: true
+        working-directory: website
+        env:
+          SMTP_HOST: ${{ vars.SMTP_HOST }}
+          SMTP_PORT: ${{ vars.SMTP_PORT }}
+          SMTP_USERNAME: ${{ vars.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_FROM: ${{ vars.SMTP_FROM }}
+          SMTP_USE_SSL: ${{ vars.SMTP_USE_SSL }}
+          NOTIFY_EMAILS: ${{ vars.NOTIFY_EMAILS }}
+          AUTHOR_NAME: ${{ steps.commit.outputs.author_name }}
+          AUTHOR_EMAIL: ${{ steps.commit.outputs.author_email }}
+          WORKFLOW_NAME: Newsletter Publications (website deployment unchanged)
+          WORKFLOW_STATUS: ${{ job.status }}
+          BRANCH_NAME: main
+          COMMIT_SHA: ${{ steps.release.outputs.sha || github.event.workflow_run.head_sha }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          FAILURE_LOG_DIR: ${{ runner.temp }}/failed-step-logs
+        run: python .github/scripts/send_workflow_email.py
