@@ -37,7 +37,8 @@ function lay() {
 
 function put(y: number) {
   const path = road.value;
-  if (!path || !truck.value) return;
+  // A scroll can come in before the road is laid.
+  if (!path?.getAttribute("d") || !truck.value) return;
   let [low, high] = [0, path.getTotalLength()];
   const all = high;
   for (let i = 0; i < 18; i++) {
