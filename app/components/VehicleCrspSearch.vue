@@ -68,7 +68,7 @@ defineExpose({ open });
 <template>
   <dialog
     ref="dialog"
-    class="m-auto max-h-[90dvh] w-[min(44rem,calc(100%-2rem))] rounded-2xl p-5 text-[var(--color-text-primary)] backdrop:bg-black/60 sm:p-7"
+    class="m-auto max-h-[90dvh] w-[min(44rem,calc(100%-2rem))] rounded-3xl border-[2.5px] border-[var(--color-ink)] bg-[#fffaf3] p-5 text-[var(--color-text-primary)] backdrop:bg-black/60 sm:p-7"
     aria-labelledby="crsp-search-title"
     @click.self="dialog?.close()"
   >

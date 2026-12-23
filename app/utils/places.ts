@@ -1,16 +1,16 @@
-/**
- * Every page belongs somewhere on a shipment's way: at sea, in the air, at the customs desk, under the port crane, on the road
- * or in the warehouse. That decides its colour and the scene around its picture.
- */
-export type Place = "sea" | "sky" | "customs" | "port" | "road" | "store";
+/** Every kind of page opens on its own scene (art/places.mjs). */
+export type Place = "sea" | "sky" | "gate" | "desk" | "highway" | "drive" | "depot" | "kiosk" | "crew";
 
 const PLACES: Array<[RegExp, Place]> = [
+  [/jebel-ali/, "sea"],
   [/air-|jkia/, "sky"],
-  [/warehous|special-economic/, "store"],
-  [/clearing-forwarding|mombasa-customs|nairobi-icd|how-to-clear/, "port"],
-  [/^\/(customs|kra|import-duty|downloads|newsletter)|\/blog\/kenya-import|^\/blog\.html/, "customs"],
-  [/overland|transit|cross-border|project|about/, "road"],
+  [/warehous|special-economic/, "depot"],
+  [/vehicle|import-car/, "drive"],
+  [/clearing-forwarding|mombasa-c|nairobi-icd|how-to-clear/, "gate"],
+  [/^\/(customs|kra|import-duty|downloads|newsletter)|\/blog\/kenya-import/, "desk"],
+  [/overland|transit|cross-border|project/, "highway"],
+  [/^\/about/, "crew"],
+  [/^\/blog\.html/, "kiosk"],
 ];
 
-export const placeOf = (path: string): Place =>
-  /jebel-ali/.test(path) ? "sea" : PLACES.find(([pattern]) => pattern.test(path))?.[1] || "sea";
+export const placeOf = (path: string): Place => PLACES.find(([pattern]) => pattern.test(path))?.[1] || "sea";

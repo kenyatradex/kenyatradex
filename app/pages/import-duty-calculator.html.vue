@@ -8,22 +8,39 @@ const blocks = computed(() => (page.value?.blocks || []).filter((block) => block
 const disclaimer = computed(() =>
   (page.value?.blocks || []).find((block) => block.id === "quote-form")?.paragraphs?.find((p) => p.includes("Disclaimer")),
 );
+/** His contact details and quick links stand beside the form. */
+const contactAt = computed(() => blocks.value.findIndex(({ eyebrow, title }) => /^Contact/.test(`${title}${eyebrow}`)));
+const rest = computed(() => (contactAt.value < 0 ? blocks.value.slice(2) : blocks.value.slice(2, contactAt.value)));
 
 useHead(getPageHead(page.value));
 </script>
 
 <template>
-  <div v-if="page" class="customs" :data-content-id="page.id">
+  <div v-if="page" :data-content-id="page.id">
     <WhatsAppButton v-bind="page.whatsapp" />
-    <PageHero :hero="page.hero" :title="page.title" />
-    <div class="site-container grid gap-14 py-14 lg:grid-cols-[minmax(0,1fr)_23rem] lg:py-24">
-      <div class="min-w-0">
-        <ContentBlocks :blocks="blocks.slice(0, 2)" />
-        <ImportDutyCalculator class="my-8" />
-        <p v-if="disclaimer" class="content-text"><InlineText :text="disclaimer" /></p>
-        <ContentBlocks :blocks="blocks.slice(2)" class="mt-10" />
+    <StoryHero :hero="page.hero" :title="page.title" />
+    <section class="site-container counter">
+      <ContentBlocks :blocks="blocks.slice(0, 2)" />
+      <div>
+        <ImportDutyCalculator />
+        <p v-if="disclaimer" class="small"><InlineText :text="disclaimer" /></p>
       </div>
-      <aside id="quote-form" class="scroll-mt-28 lg:sticky lg:bottom-8 lg:self-end"><QuoteForm v-if="page.form" v-bind="page.form" class="sheet" /></aside>
-    </div>
+    </section>
+    <StoryBlocks :blocks="rest" />
+    <StoryContact :blocks="contactAt < 0 ? [] : blocks.slice(contactAt)" :form="page.form" />
   </div>
 </template>
+
+<style scoped>
+.counter {
+  display: grid;
+  gap: 2.5rem;
+  padding-block: 1rem clamp(3rem, 6vw, 5rem);
+}
+@media (min-width: 64rem) {
+  .counter {
+    grid-template-columns: 1fr 1.6fr;
+    gap: 4rem;
+  }
+}
+</style>

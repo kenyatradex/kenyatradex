@@ -13,7 +13,7 @@ const CODES: Array<[RegExp, Code]> = [
   [/Uganda/, "UG"],
   [/Rwanda/, "RW"],
   [/Burundi/, "BI"],
-  [/DRC/, "CD"],
+  [/DRC|Democratic Republic/, "CD"],
   [/South Sudan/, "SS"],
   [/Tanzania/, "TZ"],
 ];
@@ -33,7 +33,7 @@ const signs = computed(() =>
   }),
 );
 
-const picked = ref<Code>("UG");
+const picked = defineModel<Code>("picked", { default: "UG" });
 const way = computed(() => (map.routes as Partial<Record<Code, string>>)[picked.value]);
 const box = useTemplateRef("box");
 const seen = ref(false);
@@ -57,7 +57,7 @@ onMounted(() => {
       <div class="side">
         <p v-if="eyebrow" class="font-bold">{{ eyebrow }}</p>
         <h2 v-if="title" class="section-title mt-3">{{ title }}</h2>
-        <div class="signs">
+        <div v-if="signs.length" class="signs">
           <button
             v-for="sign in signs"
             :key="sign.code"
@@ -69,6 +69,7 @@ onMounted(() => {
             {{ sign.text }}
           </button>
         </div>
+        <slot />
       </div>
       <svg ref="box" class="map" :class="{ seen }" :viewBox="`0 0 ${map.size[0]} ${map.size[1]}`" aria-hidden="true">
         <path class="land" :d="map.land" />
@@ -83,8 +84,8 @@ onMounted(() => {
         <!-- The land fades out behind the words. -->
         <defs>
           <linearGradient id="map-fade">
-            <stop offset="0.45" stop-color="#9fd0ff" />
-            <stop offset="1" stop-color="#9fd0ff" stop-opacity="0" />
+            <stop offset="0.45" stop-color="#b5e4ee" />
+            <stop offset="1" stop-color="#b5e4ee" stop-opacity="0" />
           </linearGradient>
         </defs>
         <rect class="fade" x="-270" y="-70" width="430" :height="(map.size[1] ?? 0) + 140" fill="url(#map-fade)" />
@@ -95,7 +96,7 @@ onMounted(() => {
           <path class="dashes" :d="way" />
           <g class="truck" :style="{ offsetPath: `path('${way}')` }">
             <rect x="-15" y="-7" width="22" height="14" rx="1.5" fill="#d3131d" stroke="#fff" stroke-width="2" />
-            <rect x="9" y="-6" width="8" height="12" rx="2" fill="#fff" stroke="#0a1030" stroke-width="2" />
+            <rect x="9" y="-6" width="8" height="12" rx="2" fill="#fff" stroke="#2b1b3d" stroke-width="2" />
           </g>
         </g>
         <circle
@@ -116,7 +117,7 @@ onMounted(() => {
 .coverage {
   overflow: clip;
   background: var(--sea);
-  --sea: #9fd0ff;
+  --sea: #b5e4ee;
   color: var(--color-ink);
 }
 .inner {
@@ -138,28 +139,10 @@ onMounted(() => {
 }
 .signs button {
   min-height: 3rem;
-  border-radius: 0.5rem;
-  padding: 0.7rem 1.1rem;
-  background: #0b6f3a;
-  box-shadow:
-    inset 0 0 0 4px #0b6f3a,
-    inset 0 0 0 6px white;
-  color: white;
-  font-family: var(--font-paint);
+  font-family: var(--font-story);
   font-size: clamp(1.3rem, 2.1vw, 1.75rem);
-  font-weight: 900;
-  font-stretch: 75%;
   line-height: 1.1;
   cursor: pointer;
-  transition:
-    background 0.2s,
-    box-shadow 0.2s;
-}
-.signs button[aria-pressed="true"] {
-  background: #c8121c;
-  box-shadow:
-    inset 0 0 0 4px #c8121c,
-    inset 0 0 0 6px white;
 }
 .map {
   width: calc(100% + 2 * var(--site-gutter));
@@ -168,17 +151,17 @@ onMounted(() => {
   overflow: visible;
 }
 .land {
-  fill: #f7dcae;
+  fill: #cfe8bf;
 }
 .country {
-  fill: #fff6e2;
-  stroke: #e0b878;
-  stroke-width: 2;
+  fill: #fff5e0;
+  stroke: var(--ink);
+  stroke-width: 2.5;
   cursor: pointer;
   transition: fill 0.3s;
 }
 .country.picked {
-  fill: #ffc21a;
+  fill: #ffb08f;
 }
 .fade {
   display: none;
@@ -198,12 +181,12 @@ onMounted(() => {
   pointer-events: none;
 }
 .road {
-  stroke: rgb(10 16 48 / 0.28);
+  stroke: rgb(43 27 61 / 0.3);
   stroke-dasharray: 1 9;
   stroke-width: 4;
 }
 .way {
-  stroke: #262b42;
+  stroke: #33224a;
   stroke-width: 13;
 }
 .dashes {

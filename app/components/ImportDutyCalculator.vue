@@ -187,7 +187,7 @@ onMounted(() => {
 <template>
   <section class="duty-calculator bg-white shadow-[0.5rem_0.5rem_0_rgb(10_16_48/0.14)]">
     <div class="grid grid-cols-3 bg-[var(--color-ink)]" role="tablist" aria-label="Import duty calculator sections">
-      <button v-for="tab in tabs" :key="tab.value" type="button" role="tab" :aria-selected="activeTab === tab.value" class="inline-flex min-h-14 min-w-0 flex-col items-center justify-center gap-1 px-1 py-2 text-[.7rem] font-extrabold transition sm:flex-row sm:gap-2 sm:px-4 sm:py-3 sm:text-sm" :class="activeTab === tab.value ? 'bg-[#ffc21a] text-[var(--color-ink)]' : 'text-white hover:bg-white/10 hover:text-white'" @click="setTab(tab.value)">
+      <button v-for="tab in tabs" :key="tab.value" type="button" role="tab" :aria-selected="activeTab === tab.value" class="inline-flex min-h-14 min-w-0 flex-col items-center justify-center gap-1 px-1 py-2 text-[.7rem] font-extrabold transition sm:flex-row sm:gap-2 sm:px-4 sm:py-3 sm:text-sm" :class="activeTab === tab.value ? 'bg-[#ffd873] text-[var(--color-ink)]' : 'text-white hover:bg-white/10 hover:text-white'" @click="setTab(tab.value)">
         <Icon class="h-[1.1em] w-[1.1em] shrink-0" :name="tab.icon" aria-hidden="true" /> <span class="truncate">{{ tab.label }}</span>
       </button>
     </div>
@@ -210,7 +210,7 @@ onMounted(() => {
         <div v-if="vehicleResult" class="mt-3 grid bg-[var(--color-ink)] p-5 text-white lg:p-7" aria-live="polite">
           <h3 class="mb-3 text-xl font-black text-white">Tax Breakdown</h3>
           <p v-for="row in [['Customs Value', vehicleResult.customsValue], ['Import Duty (35%)', vehicleResult.importDuty], [`Excise Duty (${formatPercent(vehicleResult.exciseRate)})`, vehicleResult.exciseDuty], ['VAT (16%)', vehicleResult.vat], ['RDL (2%)', vehicleResult.rdl], ['IDF (2.5%)', vehicleResult.idf]]" :key="String(row[0])" class="m-0 grid gap-1 border-b border-white/10 py-3 sm:grid-cols-[1fr_auto] sm:gap-4"><span>{{ row[0] }}</span><strong class="break-words sm:text-right">{{ formatKes(Number(row[1])) }}</strong></p>
-          <div class="total mt-4 grid justify-items-center rounded-md bg-[#ffc21a] p-4 text-center font-bold text-[var(--color-ink)]"><span>Total Import Taxes</span><strong class="font-[family-name:var(--font-paint)] text-4xl font-black">{{ formatKes(vehicleResult.total) }}</strong></div>
+          <div class="total mt-4 grid justify-items-center rounded-md bg-[#ffd873] p-4 text-center font-bold text-[var(--color-ink)]"><span>Total Import Taxes</span><strong class=" text-4xl font-black">{{ formatKes(vehicleResult.total) }}</strong></div>
         </div>
       </div>
 
@@ -231,7 +231,7 @@ onMounted(() => {
         <div v-if="cargoResult" class="mt-3 grid bg-[var(--color-ink)] p-5 text-white lg:p-7" aria-live="polite">
           <h3 class="mb-3 text-xl font-black text-white">Tax Breakdown</h3>
           <p v-for="row in [['CIF Value (KES)', cargoResult.cifKes], [`Import Duty (${formatPercent(cargoResult.dutyRate)})`, cargoResult.importDuty], ['VAT (16%)', cargoResult.vat], ['RDL (2%)', cargoResult.rdl], ['IDF (2.5%)', cargoResult.idf]]" :key="String(row[0])" class="m-0 grid gap-1 border-b border-white/10 py-3 sm:grid-cols-[1fr_auto] sm:gap-4"><span>{{ row[0] }}</span><strong class="break-words sm:text-right">{{ formatKes(Number(row[1])) }}</strong></p>
-          <div class="total mt-4 grid justify-items-center rounded-md bg-[#ffc21a] p-4 text-center font-bold text-[var(--color-ink)]"><span>Total Import Taxes</span><strong class="font-[family-name:var(--font-paint)] text-4xl font-black">{{ formatKes(cargoResult.total) }}</strong></div>
+          <div class="total mt-4 grid justify-items-center rounded-md bg-[#ffd873] p-4 text-center font-bold text-[var(--color-ink)]"><span>Total Import Taxes</span><strong class=" text-4xl font-black">{{ formatKes(cargoResult.total) }}</strong></div>
         </div>
       </div>
 
@@ -253,7 +253,7 @@ onMounted(() => {
           <p class="m-0 grid gap-1 border-b border-white/10 py-3 sm:grid-cols-[1fr_auto] sm:gap-4"><span>Depreciation Used</span><strong class="sm:text-right">{{ formatPercent(crspResult.depreciation) }}</strong></p>
           <p class="m-0 grid gap-1 border-b border-white/10 py-3 sm:grid-cols-[1fr_auto] sm:gap-4"><span>Divisor Used</span><strong class="sm:text-right">{{ crspResult.divisor }}</strong></p>
           <p class="m-0 grid gap-1 border-b border-white/10 py-3 sm:grid-cols-[1fr_auto] sm:gap-4"><span>Verification (CV back)</span><strong class="break-words sm:text-right">{{ formatKes(crspResult.verificationCustomsValue) }}</strong></p>
-          <div class="total mt-4 grid justify-items-center rounded-md bg-[#ffc21a] p-4 text-center font-bold text-[var(--color-ink)]"><span>Original CRSP</span><strong class="font-[family-name:var(--font-paint)] text-4xl font-black">{{ formatKes(crspResult.crsp) }}</strong></div>
+          <div class="total mt-4 grid justify-items-center rounded-md bg-[#ffd873] p-4 text-center font-bold text-[var(--color-ink)]"><span>Original CRSP</span><strong class=" text-4xl font-black">{{ formatKes(crspResult.crsp) }}</strong></div>
           <p class="text-white/80">Use this CRSP value in the Vehicle Import tab to calculate taxes for similar vehicles of different ages.</p>
         </div>
       </div>

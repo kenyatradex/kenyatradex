@@ -46,13 +46,7 @@ export default defineNuxtConfig({
   fonts: {
     families: [
       { name: "Inter", provider: "google", weights: [300, 400, 500, 600, 700, 800, 900] },
-      // The lettering on the container. One narrow, heavy cut.
-      {
-        name: "Anybody",
-        provider: "google",
-        weights: [900],
-        providerOptions: { google: { experimental: { variableAxis: { wdth: ["75"] } } } },
-      },
+      { name: "Young Serif", provider: "google", weights: [400] },
     ],
   },
   image: {
